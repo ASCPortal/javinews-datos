@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28T07:30:00+01:00",
- "edicion": "Sábado 28 de noviembre de 2026",
+ "actualizado": "2026-11-29T07:30:00+01:00",
+ "edicion": "Domingo 29 de noviembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -307,11 +307,11 @@
    "id": "ormuz-el-estrecho-que-hace-temblar-al-mundo",
    "seccion": "int",
    "dibujo": "tanker",
-   "titular": "Ormuz: Irán ordena reforzar el cierre del estrecho hasta que EE. UU. acepte sus siete condiciones, mientras Catar busca reactivar el diálogo",
-   "entradilla": "El jefe del Ejército iraní lo ordenó, según la televisión estatal recogida por EFE, un día después de que Teherán dijera que reabriría el paso si Washington cedía.",
+   "titular": "Ormuz: Irán dice que dos petroleros chocaron con minas y reivindica el control del paso, mientras EE. UU. mantiene el bloqueo naval",
+   "entradilla": "EFE no pudo verificar la versión iraní; el Mando Central de EE. UU. dice que inutilizó un buque que intentaba eludir el bloqueo.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "El lunes 23 de noviembre, el portavoz de Exteriores iraní, Esmaeil Baghaei, dijo que reabriría Ormuz «en el menor tiempo posible» si Estados Unidos cumplía sus condiciones. Después, según la televisión estatal iraní recogida por EFE, el jefe del Ejército, Amir Hatami, ordenó a la Armada reforzar el cierre hasta que Washington acepte siete condiciones: levantar las sanciones y el [[bloqueo naval|bloqueo]], liberar fondos congelados y terminar la guerra en todos los frentes, incluido el Líbano. Advirtió de golpes más graves si EE. UU. actúa. Catar busca reactivar las negociaciones. El centro británico UKMTO contó 23 incidentes en el mar del 1 al 22 de noviembre. La [[Guardia Revolucionaria|guardiarev]] dice que tres petroleros chocaron con minas bajo escolta estadounidense; no está confirmado."
+    "El sábado 28 de noviembre, Irán informó de que dos petroleros habían explotado al chocar con minas en el estrecho de Ormuz. Según Teherán, intentaban cruzar «clandestinamente» por una ruta no autorizada y con los sistemas de localización apagados. La agencia EFE no pudo verificarlo y no hay datos sobre daños ni víctimas. Irán reivindica el control del paso. Por su parte, el Mando Central de Estados Unidos (Centcom) dijo que inutilizó en el golfo de Omán un buque comercial que, según afirma, intentaba eludir el [[bloqueo naval|bloqueo]]. El centro británico UKMTO ha contado en noviembre al menos 31 incidentes en la zona, 27 de ellos clasificados como ataques. Catar busca reactivar las conversaciones."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -373,19 +373,21 @@
     "Milenio",
     "Noticias de Navarra",
     "Estrella Digital",
-    "N+"
+    "N+",
+    "Centcom",
+    "Metro Puerto Rico"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-11-25",
-   "nota_actualizacion": "El 24 de noviembre el jefe del Ejército iraní ordenó reforzar el cierre de Ormuz hasta que EE. UU. acepte siete condiciones; Catar busca reactivar el diálogo.",
+   "actualizada": "2026-11-29",
+   "nota_actualizacion": "El 28 de noviembre Irán dijo que dos petroleros chocaron con minas en Ormuz y reivindicó el control del paso; EE. UU. dice que inutilizó un buque que eludía el bloqueo.",
    "en": {
-    "titular": "Hormuz: Iran orders the strait's closure tightened until the US accepts its seven conditions, as Qatar seeks to restart talks",
-    "entradilla": "The head of Iran's army gave the order, according to state television as relayed by EFE, a day after Tehran said it would reopen the passage if Washington gave way.",
+    "titular": "Hormuz: Iran says two tankers hit mines and claims control of the passage, as the US keeps its naval blockade",
+    "entradilla": "EFE could not verify the Iranian account; US Central Command says it disabled a ship trying to evade the blockade.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "On Monday 23 November, Iran's foreign ministry spokesman, Esmaeil Baghaei, said his country would reopen Hormuz 'as soon as possible' if the United States met its conditions. Afterwards, according to Iranian state television as relayed by EFE, the army chief, Amir Hatami, ordered the navy to tighten the closure until Washington accepts seven conditions: lifting sanctions and the [[naval blockade|bloqueo]], releasing frozen funds and ending the war on all fronts, including Lebanon. He warned of harsher blows if the US acts. Qatar is trying to restart negotiations. Britain's UKMTO centre counted 23 incidents at sea from 1 to 22 November. The [[Revolutionary Guard|guardiarev]] says three tankers hit mines while under US escort; this is unconfirmed."
+     "On Saturday 28 November, Iran reported that two tankers had exploded after hitting mines in the Strait of Hormuz. According to Tehran, they were trying to cross 'clandestinely' along an unauthorised route with their tracking systems switched off. The EFE agency could not verify this, and there is no information on damage or casualties. Iran claims control of the passage. For its part, US Central Command (Centcom) said it disabled a merchant ship in the Gulf of Oman that, it says, was trying to evade the [[naval blockade|bloqueo]]. Britain's UKMTO centre has counted at least 31 incidents in the area in November, 27 of them classed as attacks. Qatar is trying to restart talks."
     ],
-    "nota_actualizacion": "On 24 November the head of Iran's army ordered the closure of Hormuz tightened until the US accepts seven conditions; Qatar is seeking to restart talks."
+    "nota_actualizacion": "On 28 November Iran said two tankers hit mines in Hormuz and claimed control of the passage; the US says it disabled a ship evading the blockade."
    }
   },
   {
@@ -877,11 +879,11 @@
    "id": "arranca-campana-29n-cis-psoe-40db-pp",
    "seccion": "es",
    "dibujo": "ballot",
-   "titular": "Las elecciones del 29N, mañana: termina la campaña y hoy es jornada de reflexión, con PP y PSOE casi empatados en las encuestas",
-   "entradilla": "Tras el debate a cuatro del jueves, en el que cada bando dijo haber ganado, los españoles votan mañana domingo.",
+   "titular": "Hoy se vota en España: más de 38 millones de personas pueden elegir a los 350 diputados, con PP y PSOE casi empatados en las encuestas",
+   "entradilla": "Los colegios abren a las 9:00 y cierran a las 20:00; los primeros resultados provisionales llegarán por la noche.",
    "parrafos": [
     "El viernes 13 los partidos abrieron la campaña de las [[elecciones anticipadas|elecciones]] generales del 29 de noviembre, que dura 15 días. Se eligen los 350 diputados del Congreso y hacen falta 176 para la mayoría absoluta. El macrosondeo del [[CIS|cis]], el organismo público de estudios sociológicos, con más de 45.000 entrevistas, estimó que el PSOE ganaba con el 33,3 % de los votos, unos ocho puntos por delante del PP. Pero la última encuesta de seguimiento de 40dB para El País y la Cadena SER, publicada el 23 de noviembre, da el 31,8 % al PP y el 30,9 % al PSOE: menos de un punto de diferencia. Según 40dB, PP y Vox sumarían 187 escaños.",
-    "El jueves 19, [[Pedro Sánchez|sanchez]] y [[Alberto Núñez Feijóo|feijoo]] debatieron cara a cara y, según los medios, chocaron por la vivienda, la corrupción, la crisis de [[Ceuta|ceuta]] y los accidentes de tren de [[Adamuz|adamuz]] y Urda. El jueves 26 hubo un debate a cuatro, con Sánchez, Feijóo, Santiago Abascal (Vox) y Ada Colau, y cada partido dijo haberlo ganado; las encuestas abiertas de los medios no son representativas. La campaña terminó el viernes 27. Hoy, sábado, es la jornada de reflexión: no se permiten mítines ni pedir el voto. Mañana, domingo 29, se vota para elegir a los 350 diputados."
+    "El jueves 19, [[Pedro Sánchez|sanchez]] y [[Alberto Núñez Feijóo|feijoo]] debatieron cara a cara y, según los medios, chocaron por la vivienda, la corrupción, la crisis de [[Ceuta|ceuta]] y los accidentes de tren de [[Adamuz|adamuz]] y Urda. El jueves 26 hubo un debate a cuatro, con Sánchez, Feijóo, Santiago Abascal (Vox) y Ada Colau. Hoy, domingo 29, el censo electoral suma 38.728.356 personas, según el Gobierno, 2,8 millones de ellas residentes en el extranjero. Las mesas abren a las 9:00 y cierran a las 20:00; quien esté en la cola a esa hora aún puede votar. El recuento provisional se conocerá por la noche. El resultado es incierto: con un empate técnico, los pactos entre partidos decidirán quién gobierna."
    ],
    "busqueda_imagenes": "campaña electoral 29N encuestas CIS 40dB",
    "fuentes": [
@@ -904,19 +906,21 @@
     "Infobae",
     "El Español",
     "Telecinco",
-    "El Debate"
+    "El Debate",
+    "Moncloa.com",
+    "La Nación"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-11-28",
-   "nota_actualizacion": "Terminó la campaña el 27 de noviembre; hoy es jornada de reflexión y mañana se vota.",
+   "actualizada": "2026-11-29",
+   "nota_actualizacion": "Hoy, 29 de noviembre, es el día de las elecciones: las mesas abren a las 9:00 y cierran a las 20:00.",
    "en": {
-    "titular": "The 29 November election, tomorrow: the campaign is over and today is a day of reflection, with PP and PSOE almost level in the polls",
-    "entradilla": "After Thursday's four-way debate, in which each side said it had won, Spaniards vote tomorrow, Sunday.",
+    "titular": "Election day in Spain: more than 38 million people can choose the 350 members of Congress, with PP and PSOE almost level in the polls",
+    "entradilla": "Polling stations open at 9:00 and close at 20:00; the first provisional results will arrive tonight.",
     "parrafos": [
      "On Friday 13 the parties opened the campaign for the 29 November general [[early election|elecciones]], which lasts 15 days. The 350 members of Congress are elected and 176 are needed for an absolute majority. The [[CIS|cis]], the public sociological research body, published a large poll with more than 45,000 interviews, estimating that the PSOE would win with 33.3% of the vote, about eight points ahead of the PP. But the latest tracking poll by 40dB for El País and the Cadena SER, published on 23 November, gives 31.8% to the PP and 30.9% to the PSOE: less than one point apart. According to 40dB, the PP and Vox would add up to 187 seats.",
-     "On Thursday 19, [[Pedro Sánchez|sanchez]] and [[Alberto Núñez Feijóo|feijoo]] debated head-to-head and, according to the media, clashed over housing, corruption, the [[Ceuta|ceuta]] crisis and the train accidents at [[Adamuz|adamuz]] and Urda. On Thursday 26 there was a four-way debate, with Sánchez, Feijóo, Santiago Abascal (Vox) and Ada Colau, and each party said it had won; open polls by the media are not representative. The campaign ended on Friday 27. Today, Saturday, is the day of reflection: no rallies and no asking for votes are allowed. Tomorrow, Sunday 29, people vote to choose the 350 members of Congress."
+     "On Thursday 19, [[Pedro Sánchez|sanchez]] and [[Alberto Núñez Feijóo|feijoo]] debated head-to-head and, according to the media, clashed over housing, corruption, the [[Ceuta|ceuta]] crisis and the train accidents at [[Adamuz|adamuz]] and Urda. On Thursday 26 there was a four-way debate, with Sánchez, Feijóo, Santiago Abascal (Vox) and Ada Colau. Today, Sunday 29, the electoral roll totals 38,728,356 people, according to the Government, 2.8 million of them living abroad. Polling stations open at 9:00 and close at 20:00; anyone still in the queue at that time can vote. The provisional count will be known tonight. The result is uncertain: with a technical tie, deals between parties will decide who governs."
     ],
-    "nota_actualizacion": "The campaign ended on 27 November; today is the day of reflection and tomorrow is election day."
+    "nota_actualizacion": "Today, 29 November, is election day: polling stations open at 9:00 and close at 20:00."
    }
   },
   {
@@ -4245,9 +4249,9 @@
    }
   }
  },
- "edicion_en": "Saturday 28 November 2026",
+ "edicion_en": "Sunday 29 November 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-11-28"
+  "fecha": "2026-11-29"
  }
 }
