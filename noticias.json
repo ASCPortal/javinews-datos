@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-29T07:30:00+01:00",
- "edicion": "Domingo 29 de noviembre de 2026",
+ "actualizado": "2026-11-30T07:30:00+01:00",
+ "edicion": "Lunes 30 de noviembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -879,48 +879,36 @@
    "id": "arranca-campana-29n-cis-psoe-40db-pp",
    "seccion": "es",
    "dibujo": "ballot",
-   "titular": "Hoy se vota en España: más de 38 millones de personas pueden elegir a los 350 diputados, con PP y PSOE casi empatados en las encuestas",
-   "entradilla": "Los colegios abren a las 9:00 y cierran a las 20:00; los primeros resultados provisionales llegarán por la noche.",
+   "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
+   "entradilla": "Según el escrutinio provisional, el PSOE queda con 116 diputados y Vox sube a 52; la investidura de Feijóo aún no tiene fecha.",
    "parrafos": [
-    "El viernes 13 los partidos abrieron la campaña de las [[elecciones anticipadas|elecciones]] generales del 29 de noviembre, que dura 15 días. Se eligen los 350 diputados del Congreso y hacen falta 176 para la mayoría absoluta. El macrosondeo del [[CIS|cis]], el organismo público de estudios sociológicos, con más de 45.000 entrevistas, estimó que el PSOE ganaba con el 33,3 % de los votos, unos ocho puntos por delante del PP. Pero la última encuesta de seguimiento de 40dB para El País y la Cadena SER, publicada el 23 de noviembre, da el 31,8 % al PP y el 30,9 % al PSOE: menos de un punto de diferencia. Según 40dB, PP y Vox sumarían 187 escaños.",
-    "El jueves 19, [[Pedro Sánchez|sanchez]] y [[Alberto Núñez Feijóo|feijoo]] debatieron cara a cara y, según los medios, chocaron por la vivienda, la corrupción, la crisis de [[Ceuta|ceuta]] y los accidentes de tren de [[Adamuz|adamuz]] y Urda. El jueves 26 hubo un debate a cuatro, con Sánchez, Feijóo, Santiago Abascal (Vox) y Ada Colau. Hoy, domingo 29, el censo electoral suma 38.728.356 personas, según el Gobierno, 2,8 millones de ellas residentes en el extranjero. Las mesas abren a las 9:00 y cierran a las 20:00; quien esté en la cola a esa hora aún puede votar. El recuento provisional se conocerá por la noche. El resultado es incierto: con un empate técnico, los pactos entre partidos decidirán quién gobierna."
+    "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, con más del 99 % contado, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras exactas varían un poco entre medios y falta sumar el voto desde el extranjero. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
+    "Según los medios, PP y Vox sumarían entre 184 y 186 escaños, es decir, mayoría absoluta, por lo que Feijóo podría ser investido si ambos pactan. La [[investidura|investidura]] aún no tiene fecha. Esa noche Sánchez llamó a Feijóo, reconoció la derrota y prometió liderar una oposición firme; dijo que la «España progresista» no acaba ahí. Las encuestas daban un empate técnico, pero el resultado fue más claro. Los partidos de la izquierda perdieron escaños y Podemos se quedó sin representación, según los medios."
    ],
-   "busqueda_imagenes": "campaña electoral 29N encuestas CIS 40dB",
+   "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
-    "elDiario.es",
-    "Público",
-    "Euronews",
-    "Democrata",
-    "Yahoo Noticias",
-    "Infobae (agencias)",
-    "elDiario.es (Vertele)",
-    "Diario Crítico",
-    "La Voz del Sur",
-    "Demócrata",
-    "The Objective",
-    "101TV",
-    "Canal 4 Diario",
-    "El Boletín",
-    "OKDiario",
-    "40dB (El País / Cadena SER)",
     "Infobae",
-    "El Español",
-    "Telecinco",
-    "El Debate",
-    "Moncloa.com",
-    "La Nación"
+    "The Objective",
+    "Demócrata",
+    "El Independiente",
+    "Diario de Pontevedra",
+    "Hispanidad",
+    "El Nacional.cat",
+    "Heraldo de León",
+    "Granada Digital",
+    "El Mira"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-11-29",
-   "nota_actualizacion": "Hoy, 29 de noviembre, es el día de las elecciones: las mesas abren a las 9:00 y cierran a las 20:00.",
+   "actualizada": "2026-11-30",
+   "nota_actualizacion": "El PP ganó el 29N y, con Vox, suma mayoría absoluta según el escrutinio provisional; Sánchez reconoció la derrota.",
    "en": {
-    "titular": "Election day in Spain: more than 38 million people can choose the 350 members of Congress, with PP and PSOE almost level in the polls",
-    "entradilla": "Polling stations open at 9:00 and close at 20:00; the first provisional results will arrive tonight.",
+    "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
+    "entradilla": "According to the provisional count, the PSOE is left with 116 deputies and Vox rises to 52; Feijóo's investiture has no date yet.",
     "parrafos": [
-     "On Friday 13 the parties opened the campaign for the 29 November general [[early election|elecciones]], which lasts 15 days. The 350 members of Congress are elected and 176 are needed for an absolute majority. The [[CIS|cis]], the public sociological research body, published a large poll with more than 45,000 interviews, estimating that the PSOE would win with 33.3% of the vote, about eight points ahead of the PP. But the latest tracking poll by 40dB for El País and the Cadena SER, published on 23 November, gives 31.8% to the PP and 30.9% to the PSOE: less than one point apart. According to 40dB, the PP and Vox would add up to 187 seats.",
-     "On Thursday 19, [[Pedro Sánchez|sanchez]] and [[Alberto Núñez Feijóo|feijoo]] debated head-to-head and, according to the media, clashed over housing, corruption, the [[Ceuta|ceuta]] crisis and the train accidents at [[Adamuz|adamuz]] and Urda. On Thursday 26 there was a four-way debate, with Sánchez, Feijóo, Santiago Abascal (Vox) and Ada Colau. Today, Sunday 29, the electoral roll totals 38,728,356 people, according to the Government, 2.8 million of them living abroad. Polling stations open at 9:00 and close at 20:00; anyone still in the queue at that time can vote. The provisional count will be known tonight. The result is uncertain: with a technical tie, deals between parties will decide who governs."
+     "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, with more than 99% counted, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The exact figures differ slightly between media outlets and the vote from abroad is still to be added. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
+     "According to the media, the PP and Vox would add up to between 184 and 186 seats, an absolute majority, so Feijóo could be voted in if the two parties strike a deal. The [[investiture vote|investidura]] has no date yet. That night Sánchez phoned Feijóo, conceded defeat and promised to lead a firm opposition; he said the 'progressive Spain' does not end there. Polls had shown a technical tie, but the result was clearer. Left-wing parties lost seats and Podemos was left without representation, according to the media."
     ],
-    "nota_actualizacion": "Today, 29 November, is election day: polling stations open at 9:00 and close at 20:00."
+    "nota_actualizacion": "The PP won on 29 November and, with Vox, has an absolute majority according to the provisional count; Sánchez conceded defeat."
    }
   },
   {
@@ -4247,11 +4235,20 @@
     "n": "AWACS",
     "x": "A military aircraft with a large radar on top of its fuselage that watches the sky over long distances and gives early warning of aircraft, missiles or drones."
    }
+  },
+  "investidura": {
+   "t": "palabra",
+   "n": "Investidura",
+   "x": "Votación en el Congreso para elegir al presidente del Gobierno. El candidato necesita más votos a favor que en contra o la mayoría absoluta, según la ronda.",
+   "en": {
+    "n": "Investiture vote",
+    "x": "A vote in Congress to choose the Prime Minister. The candidate needs a majority, depending on the round, to take office."
+   }
   }
  },
- "edicion_en": "Sunday 29 November 2026",
+ "edicion_en": "Monday 30 November 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-11-29"
+  "fecha": "2026-11-30"
  }
 }
