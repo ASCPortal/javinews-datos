@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-30T07:30:00+01:00",
- "edicion": "Lunes 30 de noviembre de 2026",
+ "actualizado": "2026-12-01T07:30:00+01:00",
+ "edicion": "Martes 1 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -311,7 +311,7 @@
    "entradilla": "EFE no pudo verificar la versión iraní; el Mando Central de EE. UU. dice que inutilizó un buque que intentaba eludir el bloqueo.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "El sábado 28 de noviembre, Irán informó de que dos petroleros habían explotado al chocar con minas en el estrecho de Ormuz. Según Teherán, intentaban cruzar «clandestinamente» por una ruta no autorizada y con los sistemas de localización apagados. La agencia EFE no pudo verificarlo y no hay datos sobre daños ni víctimas. Irán reivindica el control del paso. Por su parte, el Mando Central de Estados Unidos (Centcom) dijo que inutilizó en el golfo de Omán un buque comercial que, según afirma, intentaba eludir el [[bloqueo naval|bloqueo]]. El centro británico UKMTO ha contado en noviembre al menos 31 incidentes en la zona, 27 de ellos clasificados como ataques. Catar busca reactivar las conversaciones."
+    "El sábado 28 de noviembre, Irán informó de que dos petroleros habían explotado al chocar con minas en el estrecho. Según Teherán, cruzaban «clandestinamente» por una ruta no autorizada y con la localización apagada. La agencia EFE no pudo verificarlo y no hay datos sobre daños ni víctimas. Irán reivindica el control del paso. El Mando Central de Estados Unidos (Centcom) dijo que inutilizó un buque comercial que intentaba eludir el [[bloqueo naval|bloqueo]] y, el fin de semana, que bombardeó una embarcación iraní que intentaba colocar minas y que fue destruida antes de lograrlo, según su versión. El centro británico UKMTO ha contado en noviembre al menos 31 incidentes en la zona, 27 de ellos ataques. Catar busca reactivar las conversaciones."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -375,19 +375,20 @@
     "Estrella Digital",
     "N+",
     "Centcom",
-    "Metro Puerto Rico"
+    "Metro Puerto Rico",
+    "La Jornada (Centcom)"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-11-29",
-   "nota_actualizacion": "El 28 de noviembre Irán dijo que dos petroleros chocaron con minas en Ormuz y reivindicó el control del paso; EE. UU. dice que inutilizó un buque que eludía el bloqueo.",
+   "actualizada": "2026-12-01",
+   "nota_actualizacion": "El fin de semana EE. UU. dijo que bombardeó una embarcación iraní que intentaba colocar minas; Irán sigue reivindicando el control del paso.",
    "en": {
     "titular": "Hormuz: Iran says two tankers hit mines and claims control of the passage, as the US keeps its naval blockade",
     "entradilla": "EFE could not verify the Iranian account; US Central Command says it disabled a ship trying to evade the blockade.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "On Saturday 28 November, Iran reported that two tankers had exploded after hitting mines in the Strait of Hormuz. According to Tehran, they were trying to cross 'clandestinely' along an unauthorised route with their tracking systems switched off. The EFE agency could not verify this, and there is no information on damage or casualties. Iran claims control of the passage. For its part, US Central Command (Centcom) said it disabled a merchant ship in the Gulf of Oman that, it says, was trying to evade the [[naval blockade|bloqueo]]. Britain's UKMTO centre has counted at least 31 incidents in the area in November, 27 of them classed as attacks. Qatar is trying to restart talks."
+     "On Saturday 28 November, Iran reported that two tankers had exploded after hitting mines in the strait. According to Tehran, they were crossing 'clandestinely' along an unauthorised route with their tracking switched off. The EFE agency could not verify this, and there is no information on damage or casualties. Iran claims control of the passage. US Central Command (Centcom) said it disabled a merchant ship that was trying to evade the [[naval blockade|bloqueo]] and, over the weekend, that it bombed an Iranian vessel trying to lay mines, which was destroyed before it managed to, according to its account. Britain's UKMTO centre has counted at least 31 incidents in the area in November, 27 of them attacks. Qatar is trying to restart talks."
     ],
-    "nota_actualizacion": "On 28 November Iran said two tankers hit mines in Hormuz and claimed control of the passage; the US says it disabled a ship evading the blockade."
+    "nota_actualizacion": "Over the weekend the US said it bombed an Iranian vessel trying to lay mines; Iran continues to claim control of the passage."
    }
   },
   {
@@ -569,11 +570,11 @@
    "id": "marquez-gana-en-motegi-y-queda-a-dos-puntos-de-martin",
    "seccion": "dep",
    "dibujo": "helmet",
-   "titular": "Marc Márquez se proclama campeón de MotoGP por octava vez al acabar octavo en Portugal, con una carrera aún por disputar",
+   "titular": "Marc Márquez, campeón de MotoGP por octava vez, termina el año con un segundo puesto en Valencia, donde ganó Raúl Fernández",
    "entradilla": "Aprilia copó el podio con Bezzecchi, Martín y Raúl Fernández; Márquez, con Ducati, iguala los ocho títulos de Agostini.",
    "parrafos": [
-    "El domingo 22 de noviembre, en Portimão, [[Marco Bezzecchi|bezzecchi]] ganó la carrera larga del Gran Premio de Portugal, con [[Jorge Martín|martin]] segundo y Raúl Fernández tercero: las tres motos del podio eran Aprilia. [[Marc Márquez|marquez]], de Ducati, acabó octavo, un resultado suficiente para proclamarse campeón del mundo de [[MotoGP|motogp]] con una carrera todavía por disputar, la de Valencia. El día anterior se había caído en la [[carrera sprint|sprint]] y su ventaja sobre Martín era de 55 puntos: en este campeonato el título se decide cuando nadie puede ya alcanzar al líder.",
-    "Es su octavo título en la categoría reina: supera los siete de Valentino Rossi e iguala los ocho de [[Giacomo Agostini|agostini]]; con las categorías menores suma diez mundiales. Ganó seis con Honda y dos con Ducati. Cierra una remontada histórica: tras el Gran Premio de Mugello iba 102 puntos por detrás de Bezzecchi, la mayor diferencia salvada en el campeonato, y se perdió dos carreras por operaciones de pie y de hombro. Con 33 años, según MotoGP.com, es el campeón más veterano desde 1974."
+    "Marc Márquez, de Ducati, se proclamó campeón del mundo de [[MotoGP|motogp]] el domingo 22 de noviembre en Portimão al acabar octavo en el Gran Premio de Portugal, con una carrera aún por disputar. Ganó [[Marco Bezzecchi|bezzecchi]], con [[Jorge Martín|martin]] segundo y Raúl Fernández tercero, los tres con Aprilia. Es su octavo título en la categoría reina: supera los siete de Valentino Rossi e iguala los ocho de [[Giacomo Agostini|agostini]]. Cerró una remontada histórica: tras el Gran Premio de Mugello iba 102 puntos por detrás de Bezzecchi, la mayor diferencia salvada en el campeonato, y se perdió dos carreras por operaciones de pie y de hombro.",
+    "El domingo 29 de noviembre, en el Gran Premio de la Comunitat Valenciana, la carrera que cerraba la temporada en Cheste, ganó Raúl Fernández con Aprilia. Marc Márquez, que ya era campeón, acabó segundo tras liderar al principio, y Pedro Acosta, de KTM, fue tercero: los tres puestos del podio fueron para pilotos españoles, algo poco habitual. Con esta carrera terminó el campeonato de 2026, que Márquez cierra como campeón del mundo tras una temporada marcada por las lesiones y por una remontada que muchos no esperaban."
    ],
    "busqueda_imagenes": "Marco Bezzecchi Qatar victoria Marc Márquez Lusail 2026",
    "fuentes": [
@@ -594,19 +595,22 @@
     "Infobae",
     "VAVEL España",
     "Informador",
-    "Radio EME"
+    "Radio EME",
+    "Eurosport",
+    "Motor Sport Magazine",
+    "MCNews"
    ],
    "publicada": "2026-10-06",
-   "actualizada": "2026-11-23",
-   "nota_actualizacion": "El 22 de noviembre Márquez acabó octavo en Portugal y se proclamó campeón de MotoGP por octava vez, con una carrera aún por disputar.",
+   "actualizada": "2026-12-01",
+   "nota_actualizacion": "El 29 de noviembre Raúl Fernández ganó en Valencia, con Márquez segundo y Acosta tercero, en la última carrera del año.",
    "en": {
-    "titular": "Marc Márquez is crowned MotoGP champion for the eighth time by finishing eighth in Portugal, with one race still to go",
+    "titular": "Marc Márquez, MotoGP champion for the eighth time, ends the year with second place in Valencia, where Raúl Fernández won",
     "entradilla": "Aprilia filled the podium with Bezzecchi, Martín and Raúl Fernández; Márquez, on a Ducati, equals Agostini's eight titles.",
     "parrafos": [
-     "On Sunday 22 November, at Portimão, [[Marco Bezzecchi|bezzecchi]] won the main race of the Portuguese Grand Prix, with [[Jorge Martín|martin]] second and Raúl Fernández third: all three bikes on the podium were Aprilias. [[Marc Márquez|marquez]], on a Ducati, finished eighth, enough to be crowned [[MotoGP|motogp]] world champion with one race still to go, the one in Valencia. The day before he had crashed in the [[sprint race|sprint]] and his lead over Martín was 55 points: in this championship the title is settled once nobody can catch the leader any more.",
-     "It is his eighth title in the premier class: he passes Valentino Rossi's seven and equals the eight of [[Giacomo Agostini|agostini]]; counting the smaller categories he has ten world titles. He won six with Honda and two with Ducati. It completes a historic comeback: after the Mugello Grand Prix he was 102 points behind Bezzecchi, the biggest gap ever overcome in the championship, and he missed two races because of foot and shoulder surgery. At 33, according to MotoGP.com, he is the oldest champion since 1974."
+     "Marc Márquez, on a Ducati, was crowned [[MotoGP|motogp]] world champion on Sunday 22 November in Portimão by finishing eighth in the Portuguese Grand Prix, with one race still to go. [[Marco Bezzecchi|bezzecchi]] won, with [[Jorge Martín|martin]] second and Raúl Fernández third, all on Aprilias. It is his eighth title in the premier class: he passes Valentino Rossi's seven and equals the eight of [[Giacomo Agostini|agostini]]. He completed a historic comeback: after the Mugello Grand Prix he was 102 points behind Bezzecchi, the biggest gap ever overcome in the championship, and he missed two races because of foot and shoulder operations.",
+     "On Sunday 29 November, in the Valencian Community Grand Prix, the race that closed the season at Cheste, Raúl Fernández won on an Aprilia. Marc Márquez, who was already champion, finished second after leading early on, and Pedro Acosta, on a KTM, was third: all three podium places went to Spanish riders, which is unusual. The race ended the 2026 championship, which Márquez closes as world champion after a season marked by injuries and by a comeback that many had not expected."
     ],
-    "nota_actualizacion": "On 22 November Márquez finished eighth in Portugal and was crowned MotoGP champion for the eighth time, with one race still to go."
+    "nota_actualizacion": "On 29 November Raúl Fernández won in Valencia, with Márquez second and Acosta third, in the last race of the year."
    }
   },
   {
@@ -880,10 +884,10 @@
    "seccion": "es",
    "dibujo": "ballot",
    "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
-   "entradilla": "Según el escrutinio provisional, el PSOE queda con 116 diputados y Vox sube a 52; la investidura de Feijóo aún no tiene fecha.",
+   "entradilla": "Según el escrutinio provisional, el PSOE queda con 116 diputados y Vox sube a 52; Vox no aclara si entrará en el Gobierno y el PP apunta a una investidura en enero.",
    "parrafos": [
     "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, con más del 99 % contado, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras exactas varían un poco entre medios y falta sumar el voto desde el extranjero. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
-    "Según los medios, PP y Vox sumarían entre 184 y 186 escaños, es decir, mayoría absoluta, por lo que Feijóo podría ser investido si ambos pactan. La [[investidura|investidura]] aún no tiene fecha. Esa noche Sánchez llamó a Feijóo, reconoció la derrota y prometió liderar una oposición firme; dijo que la «España progresista» no acaba ahí. Las encuestas daban un empate técnico, pero el resultado fue más claro. Los partidos de la izquierda perdieron escaños y Podemos se quedó sin representación, según los medios."
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido. Su líder, Santiago Abascal, valoró el lunes 30 los 52 diputados y no aclaró si apoyará a Feijóo desde fuera o querrá entrar en el Gobierno. El martes 1, Feijóo reúne a la dirección del PP para preparar la «reconstrucción»; según Última Hora, el PP calcula que la [[investidura|investidura]] sea a mediados de enero. Esa noche Sánchez llamó a Feijóo, reconoció la derrota y dijo que la «España progresista» no acaba ahí. Las cifras varían algo entre medios y falta el voto desde el extranjero."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -896,19 +900,22 @@
     "El Nacional.cat",
     "Heraldo de León",
     "Granada Digital",
-    "El Mira"
+    "El Mira",
+    "Última Hora",
+    "Perfil",
+    "El Constitucional"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-11-30",
-   "nota_actualizacion": "El PP ganó el 29N y, con Vox, suma mayoría absoluta según el escrutinio provisional; Sánchez reconoció la derrota.",
+   "actualizada": "2026-12-01",
+   "nota_actualizacion": "El 30 de noviembre Abascal no aclaró si Vox apoyará a Feijóo desde fuera o entrará en el Gobierno; el PP apunta a una investidura a mediados de enero.",
    "en": {
     "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
-    "entradilla": "According to the provisional count, the PSOE is left with 116 deputies and Vox rises to 52; Feijóo's investiture has no date yet.",
+    "entradilla": "According to the provisional count, the PSOE has 116 MPs and Vox rises to 52; Vox does not say whether it will join the Government and the PP is aiming for an investiture vote in January.",
     "parrafos": [
      "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, with more than 99% counted, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The exact figures differ slightly between media outlets and the vote from abroad is still to be added. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
-     "According to the media, the PP and Vox would add up to between 184 and 186 seats, an absolute majority, so Feijóo could be voted in if the two parties strike a deal. The [[investiture vote|investidura]] has no date yet. That night Sánchez phoned Feijóo, conceded defeat and promised to lead a firm opposition; he said the 'progressive Spain' does not end there. Polls had shown a technical tie, but the result was clearer. Left-wing parties lost seats and Podemos was left without representation, according to the media."
+     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be elected Prime Minister. Its leader, Santiago Abascal, assessed the 52 MPs on Monday 30 and did not say whether he will back Feijóo from outside or want to join the Government. On Tuesday 1, Feijóo is meeting the PP leadership to prepare the 'reconstruction'; according to Última Hora, the PP expects the [[investiture vote|investidura]] to take place in mid-January. That night Sánchez phoned Feijóo, conceded defeat and said the 'progressive Spain' does not end there. Figures vary slightly between outlets and the vote from abroad is still to be counted."
     ],
-    "nota_actualizacion": "The PP won on 29 November and, with Vox, has an absolute majority according to the provisional count; Sánchez conceded defeat."
+    "nota_actualizacion": "On 30 November Abascal did not say whether Vox will back Feijóo from outside or join the Government; the PP is aiming for an investiture vote in mid-January."
    }
   },
   {
@@ -4246,9 +4253,9 @@
    }
   }
  },
- "edicion_en": "Monday 30 November 2026",
+ "edicion_en": "Tuesday 1 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-11-30"
+  "fecha": "2026-12-01"
  }
 }
