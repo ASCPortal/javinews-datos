@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-01T07:30:00+01:00",
- "edicion": "Martes 1 de diciembre de 2026",
+ "actualizado": "2026-12-02T07:30:00+01:00",
+ "edicion": "Miércoles 2 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -884,10 +884,10 @@
    "seccion": "es",
    "dibujo": "ballot",
    "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
-   "entradilla": "Según el escrutinio provisional, el PSOE queda con 116 diputados y Vox sube a 52; Vox no aclara si entrará en el Gobierno y el PP apunta a una investidura en enero.",
+   "entradilla": "Según el escrutinio provisional, el PSOE queda con 116 diputados y Vox sube a 52; el Gobierno de Sánchez queda en funciones y PP y Vox abren la negociación.",
    "parrafos": [
     "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, con más del 99 % contado, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras exactas varían un poco entre medios y falta sumar el voto desde el extranjero. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
-    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido. Su líder, Santiago Abascal, valoró el lunes 30 los 52 diputados y no aclaró si apoyará a Feijóo desde fuera o querrá entrar en el Gobierno. El martes 1, Feijóo reúne a la dirección del PP para preparar la «reconstrucción»; según Última Hora, el PP calcula que la [[investidura|investidura]] sea a mediados de enero. Esa noche Sánchez llamó a Feijóo, reconoció la derrota y dijo que la «España progresista» no acaba ahí. Las cifras varían algo entre medios y falta el voto desde el extranjero."
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido. El martes 1, el BOE publicó el cese de Sánchez y de su Gobierno, que sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente, y Feijóo y Abascal, líder de Vox, tuvieron su primer contacto. Según varios medios, el PP no prevé la [[investidura|investidura]] antes de Reyes y prefiere un buen acuerdo a uno rápido; Vox no quiere precipitarse y reclama la [[prioridad nacional|prioridadnacional]]. Las cifras varían algo entre medios y falta el voto desde el extranjero."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -903,19 +903,23 @@
     "El Mira",
     "Última Hora",
     "Perfil",
-    "El Constitucional"
+    "El Constitucional",
+    "Moncloa.com",
+    "elDiario.es",
+    "Vozpópuli",
+    "Estrella Digital"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-12-01",
-   "nota_actualizacion": "El 30 de noviembre Abascal no aclaró si Vox apoyará a Feijóo desde fuera o entrará en el Gobierno; el PP apunta a una investidura a mediados de enero.",
+   "actualizada": "2026-12-02",
+   "nota_actualizacion": "El 1 de diciembre el Gobierno de Sánchez quedó en funciones y Feijóo y Abascal abrieron la negociación; el PP no ve la investidura antes de Reyes.",
    "en": {
     "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
-    "entradilla": "According to the provisional count, the PSOE has 116 MPs and Vox rises to 52; Vox does not say whether it will join the Government and the PP is aiming for an investiture vote in January.",
+    "entradilla": "According to the provisional count, the PSOE has 116 MPs and Vox rises to 52; Sánchez's Government is now caretaker and the PP and Vox have opened negotiations.",
     "parrafos": [
      "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, with more than 99% counted, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The exact figures differ slightly between media outlets and the vote from abroad is still to be added. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
-     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be elected Prime Minister. Its leader, Santiago Abascal, assessed the 52 MPs on Monday 30 and did not say whether he will back Feijóo from outside or want to join the Government. On Tuesday 1, Feijóo is meeting the PP leadership to prepare the 'reconstruction'; according to Última Hora, the PP expects the [[investiture vote|investidura]] to take place in mid-January. That night Sánchez phoned Feijóo, conceded defeat and said the 'progressive Spain' does not end there. Figures vary slightly between outlets and the vote from abroad is still to be counted."
+     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be elected Prime Minister. On Tuesday 1, the official gazette (BOE) published the dismissal of Sánchez and his Government, which stays on [[as a caretaker|gobiernoenfunciones]] until the new prime minister takes office, and Feijóo and Abascal, the Vox leader, had their first contact. According to several media outlets, the PP does not expect the [[investiture vote|investidura]] before 6 January and prefers a good deal to a quick one; Vox does not want to rush and demands '[[national priority|prioridadnacional]]'. Figures vary slightly between outlets and the vote from abroad is still to be counted."
     ],
-    "nota_actualizacion": "On 30 November Abascal did not say whether Vox will back Feijóo from outside or join the Government; the PP is aiming for an investiture vote in mid-January."
+    "nota_actualizacion": "On 1 December Sánchez's Government became a caretaker one and Feijóo and Abascal opened negotiations; the PP does not expect the investiture vote before Epiphany."
    }
   },
   {
@@ -4251,11 +4255,29 @@
     "n": "Investiture vote",
     "x": "A vote in Congress to choose the Prime Minister. The candidate needs a majority, depending on the round, to take office."
    }
+  },
+  "gobiernoenfunciones": {
+   "t": "palabra",
+   "n": "Gobierno en funciones",
+   "x": "Es el Gobierno que sigue trabajando para los asuntos urgentes después de unas elecciones, hasta que el nuevo presidente toma posesión. No puede hacer grandes cambios.",
+   "en": {
+    "n": "Caretaker government",
+    "x": "A government that carries on with urgent business after an election until the new prime minister takes office. It cannot make big changes."
+   }
+  },
+  "prioridadnacional": {
+   "t": "palabra",
+   "n": "Prioridad nacional",
+   "x": "Idea que defiende Vox: que los españoles tengan preferencia sobre los extranjeros en ayudas y servicios públicos. Todavía no se han concretado sus límites.",
+   "en": {
+    "n": "National priority",
+    "x": "An idea promoted by Vox: that Spanish citizens should get preference over foreigners for aid and public services. Its limits have not yet been spelled out."
+   }
   }
  },
- "edicion_en": "Tuesday 1 December 2026",
+ "edicion_en": "Wednesday 2 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-01"
+  "fecha": "2026-12-02"
  }
 }
