@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-03T07:30:00+01:00",
- "edicion": "Jueves 3 de diciembre de 2026",
+ "actualizado": "2026-12-05T07:30:00+01:00",
+ "edicion": "Sábado 5 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -259,10 +259,10 @@
    "id": "andalucia-sin-ave-con-madrid-tras-urda",
    "seccion": "and",
    "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><rect class=\"d-g\" x=\"0\" y=\"74\" width=\"120\" height=\"16\"/><path class=\"d-a\" d=\"M8 64 V44 Q8 32 22 32 H92 Q110 32 114 54 V64 Z\"/><rect class=\"d-w\" x=\"18\" y=\"40\" width=\"14\" height=\"10\"/><rect class=\"d-w\" x=\"38\" y=\"40\" width=\"14\" height=\"10\"/><rect class=\"d-w\" x=\"58\" y=\"40\" width=\"14\" height=\"10\"/><path class=\"d-w\" d=\"M80 40 H92 Q100 40 104 50 H80 Z\"/><rect class=\"d-y\" x=\"8\" y=\"55\" width=\"106\" height=\"4\"/><circle class=\"d-i\" cx=\"28\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"52\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"82\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"102\" cy=\"67\" r=\"6\"/><path class=\"d-l\" d=\"M8 64 V44 Q8 32 22 32 H92 Q110 32 114 54 V64 Z M0 74 H120\"/></svg>",
-   "titular": "Andalucía sigue sin AVE con Madrid: Adif ya inspecciona la vía de Urda, pero dice que es «imposible comprometer fechas»",
-   "entradilla": "Transportes asume, según los medios, que no funcionará en el puente de diciembre; Turismo Costa del Sol calcula pérdidas de 185,6 millones en Málaga.",
+   "titular": "Andalucía sigue sin AVE con Madrid: terminan las obras en Urda, pero Adif aún hace pruebas y no hay fecha de reapertura",
+   "entradilla": "El puente de diciembre pasará sin alta velocidad; Renfe, Iryo y Ouigo admiten reservas desde el 13, fecha que Adif no ha confirmado.",
    "parrafos": [
-    "La jueza que investiga el choque de Urda autorizó el jueves 19 de noviembre a [[Adif|adif]], el gestor de las vías, a reparar el tramo dañado de la línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía, cerrada desde el 28 de octubre, con dos condiciones: que detalle todos los elementos dañados antes de reconstruir y, al acabar, todo lo que repare o sustituya. El viernes 20, técnicos de Adif accedieron al punto kilométrico 118 para evaluar los daños. Adif dice que es «imposible comprometer fechas»; según los medios, el Ministerio de Transportes maneja unas dos semanas de obras y asume que no habrá servicio en el puente de diciembre. [[Renfe|renfe]] no vende billetes hasta el 13 de diciembre.",
+    "La jueza que investiga el choque de Urda autorizó el 19 de noviembre a [[Adif|adif]], el gestor de las vías, a reparar el tramo dañado de la línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía, cerrada desde el 28 de octubre. El jueves 3 de diciembre, el Ministerio de Transportes confirmó que las obras de reparación ya han terminado, pero no fijó cuándo se reanudará el servicio: Adif está haciendo pruebas geométricas, dinámicas y de ultrasonidos para comprobar que la vía es segura. El Debate apuntó, sin confirmación oficial, hacia el 10 o el 11 de diciembre. [[Renfe|renfe]] y otras operadoras admiten reservas desde el 13, y Ouigo canceló sus trenes al menos hasta el 12.",
     "En Andalucía el accidente también abre una polémica. [[Juanma Moreno|moreno]] dijo que no se montará en el AVE a Madrid «hasta que haya una auditoría y una revisión» y pidió auditar todo el corredor tras detectar los peritos de [[Adamuz|adamuz]], donde otro choque dejó 46 muertos el 18 de enero, nuevas «anomalías». Turismo Costa del Sol, de la Diputación de Málaga, calcula pérdidas de 185,6 millones y 1.974 empleos en la provincia entre el 28 de octubre y el 13 de diciembre, y la Junta avisa de que serán «importantes». Las causas de Urda siguen sin confirmarse."
    ],
    "busqueda_imagenes": "alta velocidad Madrid Andalucía suspendida Urda",
@@ -288,19 +288,21 @@
     "CMMedia",
     "esdiario",
     "Telecinco",
-    "El Constitucional"
+    "El Constitucional",
+    "Sevilla Actualidad",
+    "Estrella Digital"
    ],
    "publicada": "2026-10-29",
-   "actualizada": "2026-11-22",
-   "nota_actualizacion": "El 20 de noviembre Adif inspeccionó la vía de Urda y dijo que es «imposible comprometer fechas»; Transportes asume que no funcionará en el puente de diciembre.",
+   "actualizada": "2026-12-05",
+   "nota_actualizacion": "El 3 de diciembre Transportes confirmó que acabaron las obras en Urda, pero sigue sin fecha de reapertura mientras Adif hace pruebas.",
    "en": {
-    "titular": "Andalusia is still without an AVE link to Madrid: Adif is now inspecting the track at Urda, but says it is 'impossible to commit to dates'",
-    "entradilla": "Transport assumes, according to the media, that it will not be running for the December long weekend; Turismo Costa del Sol estimates losses of 185.6 million in Málaga.",
+    "titular": "Andalusia is still without an AVE link to Madrid: works at Urda are finished, but Adif is still testing and there is no reopening date",
+    "entradilla": "The December long weekend will pass without high-speed trains; Renfe, Iryo and Ouigo accept bookings from the 13th, a date Adif has not confirmed.",
     "parrafos": [
-     "The judge investigating the Urda crash authorised [[Adif|adif]], the track manager, on Thursday 19 November to repair the damaged section of the high-speed ([[AVE|ave]]) line between Madrid and Andalusia, closed since 28 October, with two conditions: that it list every damaged element before rebuilding and, when finished, everything it repairs or replaces. On Friday 20, Adif technicians reached kilometre point 118 to assess the damage. Adif says it is 'impossible to commit to dates'; according to the media, the Transport Ministry is working with about two weeks of works and assumes there will be no service over the December long weekend. [[Renfe|renfe]] is not selling tickets until 13 December.",
+     "The judge investigating the Urda crash authorised [[Adif|adif]], the track manager, on 19 November to repair the damaged section of the high-speed ([[AVE|ave]]) line between Madrid and Andalusia, closed since 28 October. On Thursday 3 December, the Transport Ministry confirmed that the repair works are now finished, but it did not say when service will resume: Adif is running geometric, dynamic and ultrasound tests to check that the track is safe. El Debate pointed, without official confirmation, to around 10 or 11 December. [[Renfe|renfe]] and other operators accept bookings from the 13th, and Ouigo has cancelled its trains until at least the 12th.",
      "In Andalusia the accident also opens a controversy. [[Juanma Moreno|moreno]] said he will not board the AVE to Madrid 'until there is an audit and a review' and called for an audit of the whole corridor after the experts at [[Adamuz|adamuz]], where another collision left 46 dead on 18 January, detected new 'anomalies'. Turismo Costa del Sol, part of Málaga's provincial council, estimates losses of 185.6 million and 1,974 jobs in the province between 28 October and 13 December, and the regional government warns they will be 'significant'. The causes of Urda remain unconfirmed."
     ],
-    "nota_actualizacion": "On 20 November Adif inspected the track at Urda and said it is 'impossible to commit to dates'; Transport assumes it will not be running for the December long weekend."
+    "nota_actualizacion": "On 3 December Transport confirmed the works at Urda are finished, but there is still no reopening date while Adif runs tests."
    }
   },
   {
@@ -311,7 +313,7 @@
    "entradilla": "EFE no pudo verificar la versión iraní; el Mando Central de EE. UU. dice que inutilizó un buque que intentaba eludir el bloqueo.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "El sábado 28 de noviembre, Irán informó de que dos petroleros habían explotado al chocar con minas en el estrecho. Según Teherán, cruzaban «clandestinamente» por una ruta no autorizada y con la localización apagada. La agencia EFE no pudo verificarlo y no hay datos sobre daños ni víctimas. Irán reivindica el control del paso. El Mando Central de Estados Unidos (Centcom) dijo que inutilizó un buque comercial que intentaba eludir el [[bloqueo naval|bloqueo]] y, el fin de semana, que bombardeó una embarcación iraní que intentaba colocar minas y que fue destruida antes de lograrlo, según su versión. El centro británico UKMTO ha contado en noviembre al menos 31 incidentes en la zona, 27 de ellos ataques. Catar busca reactivar las conversaciones."
+    "El sábado 28 de noviembre, Irán informó de que dos petroleros habían explotado al chocar con minas en el estrecho. La agencia EFE no pudo verificarlo. Irán reivindica el control del paso. El Mando Central de Estados Unidos (Centcom) dijo que inutilizó un buque que intentaba eludir el [[bloqueo naval|bloqueo]] y que destruyó una embarcación iraní con minas. El jueves 3 de diciembre afirmó que un avión suyo destruyó un segundo dron marítimo lanzado por la Guardia Revolucionaria para colocar minas. Ese día cayó un F-16 estadounidense cerca del estrecho: el piloto fue rescatado y se investiga si fue un misil o un fallo técnico. Irán pidió a la ONU que exija levantar el bloqueo."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -376,19 +378,21 @@
     "N+",
     "Centcom",
     "Metro Puerto Rico",
-    "La Jornada (Centcom)"
+    "La Jornada (Centcom)",
+    "The Objective",
+    "La Hora (EFE)"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-01",
-   "nota_actualizacion": "El fin de semana EE. UU. dijo que bombardeó una embarcación iraní que intentaba colocar minas; Irán sigue reivindicando el control del paso.",
+   "actualizada": "2026-12-05",
+   "nota_actualizacion": "El 3 de diciembre EE. UU. dijo que destruyó otro dron marítimo iraní que intentaba minar el estrecho; un F-16 estadounidense cayó cerca de la zona.",
    "en": {
     "titular": "Hormuz: Iran says two tankers hit mines and claims control of the passage, as the US keeps its naval blockade",
     "entradilla": "EFE could not verify the Iranian account; US Central Command says it disabled a ship trying to evade the blockade.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "On Saturday 28 November, Iran reported that two tankers had exploded after hitting mines in the strait. According to Tehran, they were crossing 'clandestinely' along an unauthorised route with their tracking switched off. The EFE agency could not verify this, and there is no information on damage or casualties. Iran claims control of the passage. US Central Command (Centcom) said it disabled a merchant ship that was trying to evade the [[naval blockade|bloqueo]] and, over the weekend, that it bombed an Iranian vessel trying to lay mines, which was destroyed before it managed to, according to its account. Britain's UKMTO centre has counted at least 31 incidents in the area in November, 27 of them attacks. Qatar is trying to restart talks."
+     "On Saturday 28 November, Iran reported that two tankers had exploded after hitting mines in the strait. The EFE agency could not verify this. Iran claims control of the passage. US Central Command (Centcom) said it disabled a ship trying to evade the [[naval blockade|bloqueo]] and that it destroyed an Iranian vessel carrying mines. On Thursday 3 December it said one of its aircraft destroyed a second naval drone launched by the Revolutionary Guard to lay mines. That day a US F-16 crashed near the strait: the pilot was rescued and it is being investigated whether it was a missile or a technical fault. Iran asked the UN to demand that the blockade be lifted."
     ],
-    "nota_actualizacion": "Over the weekend the US said it bombed an Iranian vessel trying to lay mines; Iran continues to claim control of the passage."
+    "nota_actualizacion": "On 3 December the US said it destroyed another Iranian naval drone trying to mine the strait; a US F-16 crashed near the area."
    }
   },
   {
@@ -886,10 +890,10 @@
    "seccion": "es",
    "dibujo": "ballot",
    "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
-   "entradilla": "Según el escrutinio provisional, el PSOE queda con 116 diputados y Vox sube a 52; el PP descarta que el PSOE facilite la investidura y pedirá a Vox un compromiso escrito sobre cuatro presupuestos.",
+   "entradilla": "Feijóo y Abascal ya negocian un pacto de legislatura; la inmigración es el principal obstáculo y la investidura se espera para la segunda quincena de enero.",
    "parrafos": [
     "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, con más del 99 % contado, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras exactas varían un poco entre medios y falta sumar el voto desde el extranjero. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
-    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido. El martes 1, el BOE publicó el cese de Sánchez y de su Gobierno, que sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente. El PP rechaza que el PSOE se abstenga para facilitar la [[investidura|investidura]] y, según El Español y Moncloa.com, Feijóo pedirá a Abascal un compromiso por escrito para aprobar cuatro presupuestos en la legislatura. En el PP no contemplan la investidura antes de Reyes; Vox debe decidir si entra en el Gobierno o lo apoya desde fuera, y reclama la [[prioridad nacional|prioridadnacional]]."
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido. El Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente. El miércoles 2, Feijóo y Abascal se reunieron en un hotel de Madrid y abrieron la negociación de un pacto de legislatura; según los medios, la inmigración es el principal escollo y el reparto de ministerios se deja para más tarde. Vox reclama la [[prioridad nacional|prioridadnacional]]. Las nuevas Cortes se constituirían el 23 de diciembre y el presidente del Senado confía en una [[investidura|investidura]] entre el 15 y el 20 de enero, un calendario que él mismo llama «ambicioso»."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -912,30 +916,33 @@
     "Estrella Digital",
     "El Español",
     "Mundiario",
-    "Capital"
+    "Capital",
+    "El Diario de Madrid",
+    "OKdiario",
+    "Que.es"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-12-03",
-   "nota_actualizacion": "El 2 de diciembre el PP descartó la abstención del PSOE y anunció que pedirá a Vox un compromiso escrito para aprobar cuatro presupuestos.",
+   "actualizada": "2026-12-05",
+   "nota_actualizacion": "El 2 de diciembre Feijóo y Abascal abrieron en Madrid la negociación de un pacto de legislatura; el PP cuenta con una investidura en enero.",
    "en": {
     "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
-    "entradilla": "According to the provisional count, the PSOE has 116 seats and Vox rises to 52; the PP rules out the PSOE helping the investiture and will ask Vox for a written commitment on four budgets.",
+    "entradilla": "Feijóo and Abascal are now negotiating a legislature pact; immigration is the main obstacle and the investiture is expected in the second half of January.",
     "parrafos": [
      "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, with more than 99% counted, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The exact figures differ slightly between media outlets and the vote from abroad is still to be added. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
-     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be voted in as prime minister. On Tuesday 1, the BOE (official gazette) published the dismissal of Sánchez and his Government, which stays [[caretaker|gobiernoenfunciones]] until the new prime minister takes office. The PP rejects the PSOE abstaining to ease the [[investiture|investidura]] and, according to El Español and Moncloa.com, Feijóo will ask Abascal for a written commitment to pass four budgets during the term. The PP does not foresee the investiture before Epiphany (6 January); Vox must decide whether to join the Government or back it from outside, and it demands '[[national priority|prioridadnacional]]'."
+     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be voted in as prime minister. Sánchez's Government stays [[caretaker|gobiernoenfunciones]] until the new prime minister takes office. On Wednesday 2, Feijóo and Abascal met in a Madrid hotel and opened talks on a legislature pact; according to the media, immigration is the main stumbling block and the sharing out of ministries is left for later. Vox demands '[[national priority|prioridadnacional]]'. The new Cortes would be constituted on 23 December and the Senate president hopes for an [[investiture|investidura]] between 15 and 20 January, a timetable he himself calls 'ambitious'."
     ],
-    "nota_actualizacion": "On 2 December the PP ruled out a PSOE abstention and announced it will ask Vox for a written commitment to pass four budgets."
+    "nota_actualizacion": "On 2 December Feijóo and Abascal opened talks in Madrid on a legislature pact; the PP expects an investiture in January."
    }
   },
   {
    "id": "barca-lider-madrid-gana-liga-clasico-25-octubre",
    "seccion": "dep",
    "dibujo": "wembley",
-   "titular": "El Barça remonta al Villarreal (3-2) y sigue líder de LaLiga con 36 puntos; el Madrid gana 2-1 al Celta y es segundo, a tres",
-   "entradilla": "En la jornada 13, el Betis empató 1-1 con el Sevilla en el derbi sevillano y es cuarto con 27 puntos.",
+   "titular": "El Barça gana 2-1 al Atlético y sigue líder de LaLiga; el Madrid golea 0-4 a la Real Sociedad y es segundo",
+   "entradilla": "Raphinha y Lamine Yamal marcaron para el Barcelona; Camavinga, Rüdiger, Arda Güler y Vinícius, para el Madrid.",
    "parrafos": [
     "El Real Madrid ganó 1-2 al Barcelona el domingo 25 de octubre en el Camp Nou, en el primer [[Clásico|clasico]] de la temporada, con dos goles de [[Kylian Mbappé|mbappe]]. Raphinha había empatado para el Barça. El Madrid jugó sin Vinícius, sancionado con cuatro partidos, y el Barcelona perdió así su primer partido de Liga tras nueve victorias seguidas. Una semana después, en la jornada 11, el Barça goleó 6-1 al Alavés, el Madrid ganó 0-3 al Racing de Santander y el Atlético venció 2-0 al Levante, y el Barcelona recuperó el liderato.",
-    "En la jornada 13 de [[LaLiga|laliga]], el Barcelona remontó al Villarreal en el Camp Nou y ganó 3-2, con lo que suma 36 puntos y mantiene el liderato. El Real Madrid derrotó 2-1 al Celta de Vigo y es segundo con 33, a tres puntos. En Andalucía, el Betis y el Sevilla empataron 1-1 en el derbi sevillano: el Betis es cuarto con 27 puntos y el Sevilla, sexto con 19. Quedan 25 jornadas: casi todo está por decidir."
+    "El miércoles 2 de diciembre, el Barcelona ganó 2-1 al Atlético de Madrid en el Camp Nou: Raphinha abrió el marcador de penalti en el minuto 27, Lamine Yamal amplió la ventaja tras el descanso y Jonathan David recortó para el Atlético ya en el tramo final. Con esa victoria, el Barça mantiene el liderato de [[LaLiga|laliga]]. Ese mismo día, el Real Madrid goleó 0-4 a la Real Sociedad, con goles de Camavinga, Rüdiger, Arda Güler y Vinícius Júnior, y se coloca segundo. Según los medios, el Atlético es tercero. La temporada sigue larga: queda más de la mitad de las jornadas por jugar y todo está por decidir."
    ],
    "busqueda_imagenes": "Atlético Barcelona Fermín López Metropolitano jornada 12",
    "fuentes": [
@@ -950,19 +957,20 @@
     "Marpensa TV",
     "El Periódico de Ceuta",
     "Emisoras Unidas",
-    "Bolavip"
+    "Bolavip",
+    "Diario Libre"
    ],
    "publicada": "2026-10-19",
-   "actualizada": "2026-11-24",
-   "nota_actualizacion": "En la jornada 13 el Barça remontó al Villarreal (3-2) y lidera con 36 puntos; el Madrid ganó 2-1 al Celta (33) y el derbi sevillano acabó 1-1.",
+   "actualizada": "2026-12-05",
+   "nota_actualizacion": "El 2 de diciembre el Barça ganó 2-1 al Atlético y el Madrid goleó 0-4 a la Real Sociedad.",
    "en": {
-    "titular": "Barça come from behind to beat Villarreal 3-2 and stay top of LaLiga on 36 points; Madrid beat Celta 2-1 and are second, three behind",
-    "entradilla": "In round 13, Betis drew 1-1 with Sevilla in the Seville derby and are fourth on 27 points.",
+    "titular": "Barça beat Atlético 2-1 and stay top of LaLiga; Madrid thrash Real Sociedad 4-0 away and are second",
+    "entradilla": "Raphinha and Lamine Yamal scored for Barcelona; Camavinga, Rüdiger, Arda Güler and Vinícius for Madrid.",
     "parrafos": [
      "Real Madrid won 2-1 away at Barcelona on Sunday 25 October, at the Camp Nou, in the first [[Clásico|clasico]] of the season, with two goals from [[Kylian Mbappé|mbappe]]. Raphinha had levelled for Barça. Madrid played without Vinícius, who is banned for four matches, and Barcelona thus lost their first league match after nine wins in a row. A week later, in round 11, Barça thrashed Alavés 6-1, Madrid won 3-0 at Racing de Santander and Atlético beat Levante 2-0, and Barcelona regained the lead.",
-     "In round 13 of [[LaLiga|laliga]], Barcelona came from behind to beat Villarreal 3-2 at the Camp Nou, reaching 36 points and keeping the lead. Real Madrid beat Celta de Vigo 2-1 and are second on 33, three points behind. In Andalusia, Betis and Sevilla drew 1-1 in the Seville derby: Betis are fourth on 27 points and Sevilla sixth on 19. There are 25 rounds left: almost everything is still to be decided."
+     "On Wednesday 2 December, Barcelona beat Atlético de Madrid 2-1 at the Camp Nou: Raphinha opened the scoring from the penalty spot in the 27th minute, Lamine Yamal extended the lead after the break and Jonathan David pulled one back for Atlético late on. With that win, Barça stay top of [[LaLiga|laliga]]. The same day, Real Madrid thrashed Real Sociedad 4-0 away, with goals from Camavinga, Rüdiger, Arda Güler and Vinícius Júnior, and move into second place. According to the media, Atlético are third. The season is still long: more than half the rounds remain and everything is still to be decided."
     ],
-    "nota_actualizacion": "In round 13 Barça came from behind to beat Villarreal 3-2 and lead on 36 points; Madrid beat Celta 2-1 (33) and the Seville derby ended 1-1."
+    "nota_actualizacion": "On 2 December Barça beat Atlético 2-1 and Madrid thrashed Real Sociedad 4-0 away."
    }
   },
   {
@@ -4279,9 +4287,9 @@
    }
   }
  },
- "edicion_en": "Thursday 3 December 2026",
+ "edicion_en": "Saturday 5 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-03"
+  "fecha": "2026-12-05"
  }
 }
