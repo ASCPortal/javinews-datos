@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-07T07:30:00+01:00",
- "edicion": "Lunes 7 de diciembre de 2026",
+ "actualizado": "2026-12-08T07:30:00+01:00",
+ "edicion": "Martes 8 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -260,9 +260,9 @@
    "seccion": "and",
    "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><rect class=\"d-g\" x=\"0\" y=\"74\" width=\"120\" height=\"16\"/><path class=\"d-a\" d=\"M8 64 V44 Q8 32 22 32 H92 Q110 32 114 54 V64 Z\"/><rect class=\"d-w\" x=\"18\" y=\"40\" width=\"14\" height=\"10\"/><rect class=\"d-w\" x=\"38\" y=\"40\" width=\"14\" height=\"10\"/><rect class=\"d-w\" x=\"58\" y=\"40\" width=\"14\" height=\"10\"/><path class=\"d-w\" d=\"M80 40 H92 Q100 40 104 50 H80 Z\"/><rect class=\"d-y\" x=\"8\" y=\"55\" width=\"106\" height=\"4\"/><circle class=\"d-i\" cx=\"28\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"52\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"82\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"102\" cy=\"67\" r=\"6\"/><path class=\"d-l\" d=\"M8 64 V44 Q8 32 22 32 H92 Q110 32 114 54 V64 Z M0 74 H120\"/></svg>",
    "titular": "Andalucía sigue sin AVE con Madrid: terminan las obras en Urda, pero Adif aún hace pruebas y no hay fecha de reapertura",
-   "entradilla": "El puente de diciembre pasará sin alta velocidad; Renfe, Iryo y Ouigo admiten reservas desde el 13, fecha que Adif no ha confirmado.",
+   "entradilla": "El Gobierno quiere reabrir antes de Navidad, pero Adif no confirma fecha; hay billetes a la venta desde el 13.",
    "parrafos": [
-    "La jueza que investiga el choque de Urda autorizó el 19 de noviembre a [[Adif|adif]], el gestor de las vías, a reparar el tramo dañado de la línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía, cerrada desde el 28 de octubre. El jueves 3 de diciembre, el Ministerio de Transportes confirmó que las obras de reparación ya han terminado, pero no fijó cuándo se reanudará el servicio: Adif está haciendo pruebas geométricas, dinámicas y de ultrasonidos para comprobar que la vía es segura. El Debate apuntó, sin confirmación oficial, hacia el 10 o el 11 de diciembre. [[Renfe|renfe]] y otras operadoras admiten reservas desde el 13, y Ouigo canceló sus trenes al menos hasta el 12.",
+    "La jueza que investiga el choque de Urda autorizó el 19 de noviembre a [[Adif|adif]], el gestor de las vías, a reparar el tramo dañado de la línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía, cerrada desde el 28 de octubre. El Ministerio de Transportes confirmó el 3 de diciembre que las obras habían terminado, pero Adif sigue haciendo pruebas geométricas, dinámicas y de ultrasonidos para comprobar que la vía es segura. El domingo 6, según Europa Press, Carlos Cuerpo dijo que el Gobierno en funciones quiere reabrir antes de Navidad, y varios medios señalan que falta el aval técnico. [[Renfe|renfe]] y otras operadoras venden billetes desde el 13, pero Adif no ha confirmado esa fecha.",
     "En Andalucía el accidente también abre una polémica. [[Juanma Moreno|moreno]] dijo que no se montará en el AVE a Madrid «hasta que haya una auditoría y una revisión» y pidió auditar todo el corredor tras detectar los peritos de [[Adamuz|adamuz]], donde otro choque dejó 46 muertos el 18 de enero, nuevas «anomalías». Turismo Costa del Sol, de la Diputación de Málaga, calcula pérdidas de 185,6 millones y 1.974 empleos en la provincia entre el 28 de octubre y el 13 de diciembre, y la Junta avisa de que serán «importantes». Las causas de Urda siguen sin confirmarse."
    ],
    "busqueda_imagenes": "alta velocidad Madrid Andalucía suspendida Urda",
@@ -290,30 +290,32 @@
     "Telecinco",
     "El Constitucional",
     "Sevilla Actualidad",
-    "Estrella Digital"
+    "Estrella Digital",
+    "El Boletín",
+    "Europa Press"
    ],
    "publicada": "2026-10-29",
-   "actualizada": "2026-12-05",
-   "nota_actualizacion": "El 3 de diciembre Transportes confirmó que acabaron las obras en Urda, pero sigue sin fecha de reapertura mientras Adif hace pruebas.",
+   "actualizada": "2026-12-08",
+   "nota_actualizacion": "El 6 de diciembre el Gobierno dijo que quiere reabrir antes de Navidad; Adif sigue con las pruebas y no da fecha.",
    "en": {
     "titular": "Andalusia is still without an AVE link to Madrid: works at Urda are finished, but Adif is still testing and there is no reopening date",
-    "entradilla": "The December long weekend will pass without high-speed trains; Renfe, Iryo and Ouigo accept bookings from the 13th, a date Adif has not confirmed.",
+    "entradilla": "The Government wants to reopen before Christmas, but Adif has not confirmed a date; tickets are on sale from the 13th.",
     "parrafos": [
-     "The judge investigating the Urda crash authorised [[Adif|adif]], the track manager, on 19 November to repair the damaged section of the high-speed ([[AVE|ave]]) line between Madrid and Andalusia, closed since 28 October. On Thursday 3 December, the Transport Ministry confirmed that the repair works are now finished, but it did not say when service will resume: Adif is running geometric, dynamic and ultrasound tests to check that the track is safe. El Debate pointed, without official confirmation, to around 10 or 11 December. [[Renfe|renfe]] and other operators accept bookings from the 13th, and Ouigo has cancelled its trains until at least the 12th.",
+     "The judge investigating the Urda crash authorised [[Adif|adif]], the track manager, on 19 November to repair the damaged section of the high-speed ([[AVE|ave]]) line between Madrid and Andalusia, closed since 28 October. The Transport Ministry confirmed on 3 December that the works were finished, but Adif is still running geometric, dynamic and ultrasound tests to check that the track is safe. On Sunday 6, according to Europa Press, Carlos Cuerpo said the caretaker Government wants to reopen before Christmas, and several media say the technical sign-off is still missing. [[Renfe|renfe]] and other operators sell tickets from the 13th, but Adif has not confirmed that date.",
      "In Andalusia the accident also opens a controversy. [[Juanma Moreno|moreno]] said he will not board the AVE to Madrid 'until there is an audit and a review' and called for an audit of the whole corridor after the experts at [[Adamuz|adamuz]], where another collision left 46 dead on 18 January, detected new 'anomalies'. Turismo Costa del Sol, part of Málaga's provincial council, estimates losses of 185.6 million and 1,974 jobs in the province between 28 October and 13 December, and the regional government warns they will be 'significant'. The causes of Urda remain unconfirmed."
     ],
-    "nota_actualizacion": "On 3 December Transport confirmed the works at Urda are finished, but there is still no reopening date while Adif runs tests."
+    "nota_actualizacion": "On 6 December the Government said it wants to reopen before Christmas; Adif is still testing and gives no date."
    }
   },
   {
    "id": "ormuz-el-estrecho-que-hace-temblar-al-mundo",
    "seccion": "int",
    "dibujo": "tanker",
-   "titular": "Ormuz: la Guardia Revolucionaria dice que cinco petroleros explotaron por navegar por rutas no autorizadas; EE. UU. mantiene el bloqueo",
-   "entradilla": "No hay confirmación independiente de la versión iraní; Teherán dice estar preparado «tanto para la guerra como para la paz».",
+   "titular": "Ormuz: EE. UU. admite que otro avión suyo derribó por error su propio F-16, e Irán dice que más petroleros han sido dañados; el bloqueo sigue",
+   "entradilla": "El piloto está a salvo; las cifras de petroleros dañados las da Irán y nadie las ha confirmado de forma independiente.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "El sábado 28 de noviembre, Irán informó de que dos petroleros habían explotado al chocar con minas en el estrecho; EFE no pudo verificarlo. El Mando Central de Estados Unidos (Centcom) dijo que inutilizó un buque que intentaba eludir el [[bloqueo naval|bloqueo]] y, el 3 de diciembre, que destruyó un dron marítimo iraní lanzado para colocar minas. Ese día cayó un F-16 estadounidense cerca del estrecho: el piloto está bien y se investiga si fue un misil o un fallo técnico; Irán sostiene que fue un misil de otro avión estadounidense. El 5 de diciembre, la Guardia Revolucionaria afirmó que cinco petroleros explotaron e incendiaron mientras transferían crudo por rutas no autorizadas; nadie lo ha confirmado de forma independiente."
+    "Irán asegura que varios petroleros han explotado o chocado con minas por salirse de la ruta que él fija: dos el 28 de noviembre, cinco el 5 de diciembre y otros tres el 7; ninguna de esas cifras está confirmada de forma independiente. El UKMTO, el centro británico de vigilancia marítima, sí informó el 7 de un petrolero golpeado por un proyectil de origen desconocido. Centcom, el mando militar de EE. UU. en la zona, dice que destruyó un dron marítimo iraní lanzado para colocar minas. A principios de diciembre cayó un F-16 estadounidense: Irán presumió de haberlo derribado, pero el 6 Centcom admitió, en una evaluación preliminar, que lo alcanzó otra aeronave propia por error."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -381,19 +383,20 @@
     "La Jornada (Centcom)",
     "The Objective",
     "La Hora (EFE)",
-    "KCH FM"
+    "KCH FM",
+    "El Comercio (Perú)"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-06",
-   "nota_actualizacion": "El 5 de diciembre la Guardia Revolucionaria iraní dijo que cinco petroleros explotaron en Ormuz; no hay confirmación independiente y EE. UU. investiga la caída de su F-16.",
+   "actualizada": "2026-12-08",
+   "nota_actualizacion": "El 6 de diciembre Centcom admitió que su F-16 fue derribado por error por otro avión de EE. UU.; Irán denuncia más petroleros dañados el 7, sin confirmación independiente.",
    "en": {
-    "titular": "Hormuz: Revolutionary Guard says five tankers exploded for sailing on unauthorised routes; US keeps its blockade",
-    "entradilla": "There is no independent confirmation of the Iranian account; Tehran says it is ready 'both for war and for peace'.",
+    "titular": "Hormuz: US admits another of its aircraft shot down its own F-16 by mistake, and Iran says more tankers have been damaged; the blockade continues",
+    "entradilla": "The pilot is safe; the figures for damaged tankers come from Iran and nobody has confirmed them independently.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "On Saturday 28 November, Iran reported that two tankers had exploded after hitting mines in the strait; EFE could not verify this. US Central Command (Centcom) said it disabled a ship trying to evade the [[naval blockade|bloqueo]] and, on 3 December, that it destroyed an Iranian naval drone launched to lay mines. That day a US F-16 crashed near the strait: the pilot is well and it is being investigated whether it was a missile or a technical fault; Iran claims it was a missile from another US aircraft. On 5 December, the Revolutionary Guard claimed that five tankers exploded and caught fire while transferring crude on unauthorised routes; nobody has confirmed this independently."
+     "Iran says several tankers have exploded or hit mines for straying from the route it sets: two on 28 November, five on 5 December and three more on the 7th; none of these figures has been independently confirmed. The UKMTO, the British centre that monitors shipping, did report on the 7th a tanker hit by a projectile of unknown origin. Centcom, the US military command in the region, says it destroyed an Iranian naval drone launched to lay mines. In early December a US F-16 went down: Iran boasted of having shot it down, but on the 6th Centcom admitted, in a preliminary assessment, that another US aircraft hit it by mistake."
     ],
-    "nota_actualizacion": "On 5 December Iran's Revolutionary Guard said five tankers exploded in Hormuz; there is no independent confirmation and the US is investigating the loss of its F-16."
+    "nota_actualizacion": "On 6 December Centcom admitted its F-16 was shot down by mistake by another US aircraft; Iran reports more tankers damaged on the 7th, without independent confirmation."
    }
   },
   {
@@ -893,10 +896,10 @@
    "seccion": "es",
    "dibujo": "ballot",
    "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
-   "entradilla": "Feijóo y Abascal ya negocian un pacto de legislatura; la inmigración es el principal obstáculo y la investidura se espera para la segunda quincena de enero.",
+   "entradilla": "Feijóo y Abascal negocian un pacto; la inmigración es el principal obstáculo y Feijóo ve la investidura después de Reyes.",
    "parrafos": [
     "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, con más del 99 % contado, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras exactas varían un poco entre medios y falta sumar el voto desde el extranjero. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
-    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido. El Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente. El miércoles 2, Feijóo y Abascal se reunieron en un hotel de Madrid y abrieron la negociación de un pacto de legislatura; según los medios, la inmigración es el principal escollo y el reparto de ministerios se deja para más tarde. Vox reclama la [[prioridad nacional|prioridadnacional]]. Las nuevas Cortes se constituirían el 23 de diciembre y el presidente del Senado confía en una [[investidura|investidura]] entre el 15 y el 20 de enero, un calendario que él mismo llama «ambicioso»."
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. El Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente. El miércoles 2, Feijóo y Abascal abrieron la negociación; según los medios, la inmigración es el principal escollo y Vox reclama la [[prioridad nacional|prioridadnacional]]. El 6 y el 7 de diciembre, Feijóo dijo que busca un pacto de programa antes del 23 de diciembre, cuando se constituyen las nuevas Cortes, y que ve «muy difícil» una [[investidura|investidura]] antes de Reyes, el 6 de enero; no descartó un Gobierno de coalición con Vox."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -922,19 +925,20 @@
     "Capital",
     "El Diario de Madrid",
     "OKdiario",
-    "Que.es"
+    "Que.es",
+    "COPE"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-12-05",
-   "nota_actualizacion": "El 2 de diciembre Feijóo y Abascal abrieron en Madrid la negociación de un pacto de legislatura; el PP cuenta con una investidura en enero.",
+   "actualizada": "2026-12-08",
+   "nota_actualizacion": "El 6 y 7 de diciembre Feijóo dijo que ve muy difícil la investidura antes de Reyes y busca un pacto de programa con Vox antes del 23 de diciembre.",
    "en": {
     "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
-    "entradilla": "Feijóo and Abascal are now negotiating a legislature pact; immigration is the main obstacle and the investiture is expected in the second half of January.",
+    "entradilla": "Feijóo and Abascal are negotiating a pact; immigration is the main obstacle and Feijóo sees the investiture coming after Epiphany.",
     "parrafos": [
      "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, with more than 99% counted, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The exact figures differ slightly between media outlets and the vote from abroad is still to be added. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
-     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be voted in as prime minister. Sánchez's Government stays [[caretaker|gobiernoenfunciones]] until the new prime minister takes office. On Wednesday 2, Feijóo and Abascal met in a Madrid hotel and opened talks on a legislature pact; according to the media, immigration is the main stumbling block and the sharing out of ministries is left for later. Vox demands '[[national priority|prioridadnacional]]'. The new Cortes would be constituted on 23 December and the Senate president hopes for an [[investiture|investidura]] between 15 and 20 January, a timetable he himself calls 'ambitious'."
+     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. Sánchez's Government stays [[caretaker|gobiernoenfunciones]] until the new prime minister takes office. On Wednesday 2, Feijóo and Abascal opened talks; according to the media, immigration is the main stumbling block and Vox demands '[[national priority|prioridadnacional]]'. On 6 and 7 December, Feijóo said he is seeking a programme deal before 23 December, when the new Cortes are constituted, and that he sees an [[investiture|investidura]] before Epiphany, on 6 January, as 'very difficult'; he did not rule out a coalition government with Vox."
     ],
-    "nota_actualizacion": "On 2 December Feijóo and Abascal opened talks in Madrid on a legislature pact; the PP expects an investiture in January."
+    "nota_actualizacion": "On 6 and 7 December Feijóo said he sees an investiture before Epiphany as very difficult and wants a programme deal with Vox before 23 December."
    }
   },
   {
@@ -4295,9 +4299,9 @@
    }
   }
  },
- "edicion_en": "Monday 7 December 2026",
+ "edicion_en": "Tuesday 8 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-07"
+  "fecha": "2026-12-08"
  }
 }
