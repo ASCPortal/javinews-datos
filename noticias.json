@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-09T07:30:00+01:00",
- "edicion": "Miércoles 9 de diciembre de 2026",
+ "actualizado": "2026-12-10T07:30:00+01:00",
+ "edicion": "Jueves 10 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -949,7 +949,7 @@
    "entradilla": "Raphinha marcó en ambos partidos; el Madrid empató 1-1 en San Mamés con diez jugadores tras la expulsión de Tchouaméni.",
    "parrafos": [
     "El Real Madrid ganó 1-2 al Barcelona el domingo 25 de octubre en el Camp Nou, en el primer [[Clásico|clasico]] de la temporada, con dos goles de [[Kylian Mbappé|mbappe]]. Raphinha había empatado para el Barça. El Madrid jugó sin Vinícius, sancionado con cuatro partidos, y el Barcelona perdió así su primer partido de Liga tras nueve victorias seguidas. Una semana después, en la jornada 11, el Barça goleó 6-1 al Alavés, el Madrid ganó 0-3 al Racing de Santander y el Atlético venció 2-0 al Levante, y el Barcelona recuperó el liderato.",
-    "El sábado 5 de diciembre, en la jornada 15, el Barcelona ganó 4-1 al Celta con goles de Gavi, Anthony Gordon y dos de Raphinha. Al día siguiente, el Madrid empató 1-1 en San Mamés: Laporte adelantó al Athletic y Huijsen igualó, pero el Madrid jugó casi una hora con diez por la expulsión de Tchouaméni. Con 45 puntos, el Barça lidera [[LaLiga|laliga]] con ocho de ventaja sobre el Madrid, que suma 37. El martes 8, en la sexta jornada de la fase de liga de la [[Champions League|champions]], el Barça venció 2-1 al Manchester City, con goles de Fermín López y Raphinha; Haaland marcó para los ingleses."
+    "El sábado 5 de diciembre, en la jornada 15, el Barcelona ganó 4-1 al Celta con goles de Gavi, Anthony Gordon y dos de Raphinha. Al día siguiente el Madrid empató 1-1 en San Mamés: Laporte adelantó al Athletic y Huijsen igualó, pero el Madrid jugó casi una hora con diez por la expulsión de Tchouaméni. Con 45 puntos, el Barça lidera [[LaLiga|laliga]] con ocho de ventaja sobre el Madrid, que suma 37. En la [[Champions League|champions]], el martes 8 el Barça venció 2-1 al Manchester City, con goles de Fermín López y Raphinha, y el miércoles 9 el Madrid ganó 4-2 en casa del Arsenal; con seis victorias en seis partidos, aseguró su pase a octavos."
    ],
    "busqueda_imagenes": "Atlético Barcelona Fermín López Metropolitano jornada 12",
    "fuentes": [
@@ -973,19 +973,21 @@
     "EFE",
     "BioBioChile",
     "El Desmarque",
-    "El Folio"
+    "El Folio",
+    "La Nación",
+    "Milenio"
    ],
    "publicada": "2026-10-19",
-   "actualizada": "2026-12-09",
-   "nota_actualizacion": "El 8 de diciembre el Barça ganó 2-1 al Manchester City en la Champions League.",
+   "actualizada": "2026-12-10",
+   "nota_actualizacion": "El 9 de diciembre el Madrid ganó 4-2 al Arsenal y aseguró su pase a octavos de la Champions.",
    "en": {
     "titular": "Barça thrash Celta, beat City 2-1 in the Champions League and lead Madrid by eight points",
     "entradilla": "Raphinha scored in both matches; Madrid drew 1-1 at San Mamés with ten men after Tchouaméni was sent off.",
     "parrafos": [
      "Real Madrid won 2-1 away at Barcelona on Sunday 25 October, at the Camp Nou, in the first [[Clásico|clasico]] of the season, with two goals from [[Kylian Mbappé|mbappe]]. Raphinha had levelled for Barça. Madrid played without Vinícius, who is banned for four matches, and Barcelona thus lost their first league match after nine wins in a row. A week later, in round 11, Barça thrashed Alavés 6-1, Madrid won 3-0 at Racing de Santander and Atlético beat Levante 2-0, and Barcelona regained the lead.",
-     "On Saturday 5 December, in matchday 15, Barcelona beat Celta 4-1 with goals from Gavi, Anthony Gordon and two from Raphinha. The next day, Madrid drew 1-1 at San Mamés: Laporte put Athletic ahead and Huijsen levelled, but Madrid played almost an hour with ten men because of Tchouaméni's red card. On 45 points, Barça lead [[LaLiga|laliga]] by eight over Madrid, who have 37. On Tuesday 8, in matchday 6 of the [[Champions League|champions]] league phase, Barça beat Manchester City 2-1, with goals from Fermín López and Raphinha; Haaland scored for the English side."
+     "On Saturday 5 December, in matchday 15, Barcelona beat Celta 4-1 with goals from Gavi, Anthony Gordon and two from Raphinha. The next day, Madrid drew 1-1 at San Mamés: Laporte put Athletic ahead and Huijsen levelled, but Madrid played almost an hour with ten men because of Tchouaméni's red card. On 45 points, Barça lead [[LaLiga|laliga]] by eight over Madrid, who have 37. In the [[Champions League|champions]], Barça beat Manchester City 2-1 on Tuesday 8, with goals from Fermín López and Raphinha, and on Wednesday 9 Madrid won 4-2 at Arsenal; with six wins in six games, they secured their place in the round of 16."
     ],
-    "nota_actualizacion": "On 8 December Barça beat Manchester City 2-1 in the Champions League."
+    "nota_actualizacion": "On 9 December Madrid won 4-2 at Arsenal and secured their place in the Champions League round of 16."
    }
   },
   {
@@ -4302,9 +4304,9 @@
    }
   }
  },
- "edicion_en": "Wednesday 9 December 2026",
+ "edicion_en": "Thursday 10 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-09"
+  "fecha": "2026-12-10"
  }
 }
