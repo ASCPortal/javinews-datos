@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-10T07:30:00+01:00",
- "edicion": "Jueves 10 de diciembre de 2026",
+ "actualizado": "2026-12-11T07:30:00+01:00",
+ "edicion": "Viernes 11 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -311,11 +311,11 @@
    "id": "ormuz-el-estrecho-que-hace-temblar-al-mundo",
    "seccion": "int",
    "dibujo": "tanker",
-   "titular": "Ormuz: EE. UU. admite que otro avión suyo derribó por error su propio F-16, e Irán dice que más petroleros han sido dañados; el bloqueo sigue",
-   "entradilla": "El piloto está a salvo; las cifras de petroleros dañados las da Irán y nadie las ha confirmado de forma independiente.",
+   "titular": "Ormuz: Irán prohibirá durante dos años el paso a los buques que hagan escala en Israel; el bloqueo y los incidentes siguen",
+   "entradilla": "La medida, que anunció la autoridad iraní del estrecho, empezaría el 1 de enero de 2027; las cifras de petroleros dañados las da Irán y nadie las ha confirmado.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "Irán asegura que varios petroleros han explotado o chocado con minas por salirse de la ruta que él fija: dos el 28 de noviembre, cinco el 5 de diciembre y otros tres el 7; ninguna de esas cifras está confirmada de forma independiente. El UKMTO, el centro británico de vigilancia marítima, sí informó el 7 de un petrolero golpeado por un proyectil de origen desconocido. Centcom, el mando militar de EE. UU. en la zona, dice que destruyó un dron marítimo iraní lanzado para colocar minas. A principios de diciembre cayó un F-16 estadounidense: Irán presumió de haberlo derribado, pero el 6 Centcom admitió, en una evaluación preliminar, que lo alcanzó otra aeronave propia por error."
+    "Irán asegura que varios petroleros han explotado o chocado con minas por salirse de la ruta que él fija; ninguna de esas cifras está confirmada de forma independiente. Centcom, el mando militar de EE. UU. en la zona, dice que destruyó un dron marítimo iraní lanzado para colocar minas, y el 6 de diciembre admitió, en una evaluación preliminar, que un F-16 estadounidense cayó por el disparo de otra aeronave propia, y no por un derribo iraní. El 10 de diciembre, la autoridad iraní que regula el paso por Ormuz anunció que, desde el 1 de enero de 2027 y durante 24 meses, no podrán cruzarlo los buques que hagan escala en puertos israelíes; los vinculados a Israel ya lo tenían prohibido."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -387,16 +387,16 @@
     "El Comercio (Perú)"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-08",
-   "nota_actualizacion": "El 6 de diciembre Centcom admitió que su F-16 fue derribado por error por otro avión de EE. UU.; Irán denuncia más petroleros dañados el 7, sin confirmación independiente.",
+   "actualizada": "2026-12-11",
+   "nota_actualizacion": "El 10 de diciembre Irán anunció que prohibirá durante 24 meses, desde el 1 de enero, el paso por Ormuz a los buques que hagan escala en puertos israelíes.",
    "en": {
-    "titular": "Hormuz: US admits another of its aircraft shot down its own F-16 by mistake, and Iran says more tankers have been damaged; the blockade continues",
-    "entradilla": "The pilot is safe; the figures for damaged tankers come from Iran and nobody has confirmed them independently.",
+    "titular": "Hormuz: Iran will ban ships that call at Israeli ports from the strait for two years; the blockade and the incidents continue",
+    "entradilla": "The measure, announced by Iran's strait authority, would start on 1 January 2027; the figures for damaged tankers come from Iran and nobody has confirmed them.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "Iran says several tankers have exploded or hit mines for straying from the route it sets: two on 28 November, five on 5 December and three more on the 7th; none of these figures has been independently confirmed. The UKMTO, the British centre that monitors shipping, did report on the 7th a tanker hit by a projectile of unknown origin. Centcom, the US military command in the region, says it destroyed an Iranian naval drone launched to lay mines. In early December a US F-16 went down: Iran boasted of having shot it down, but on the 6th Centcom admitted, in a preliminary assessment, that another US aircraft hit it by mistake."
+     "Iran says several tankers have exploded or hit mines for straying from the route it sets; none of these figures has been independently confirmed. Centcom, the US military command in the region, says it destroyed an Iranian naval drone launched to lay mines, and on 6 December it admitted, in a preliminary assessment, that a US F-16 went down because another American aircraft fired on it, not because Iran shot it down. On 10 December, the Iranian authority that regulates passage through Hormuz announced that, from 1 January 2027 and for 24 months, ships calling at Israeli ports will not be allowed through; those linked to Israel were already barred."
     ],
-    "nota_actualizacion": "On 6 December Centcom admitted its F-16 was shot down by mistake by another US aircraft; Iran reports more tankers damaged on the 7th, without independent confirmation."
+    "nota_actualizacion": "On 10 December Iran announced that, from 1 January, it will bar ships calling at Israeli ports from Hormuz for 24 months."
    }
   },
   {
@@ -896,10 +896,10 @@
    "seccion": "es",
    "dibujo": "ballot",
    "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
-   "entradilla": "Feijóo y Abascal negocian un pacto; la inmigración es el principal obstáculo y Feijóo ve la investidura después de Reyes.",
+   "entradilla": "Feijóo y Abascal negocian un pacto: ven «entendimiento total» y quieren cerrarlo antes del 23 de diciembre; la investidura no llegaría hasta después de Reyes.",
    "parrafos": [
     "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, con más del 99 % contado, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras exactas varían un poco entre medios y falta sumar el voto desde el extranjero. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
-    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. El Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente. El miércoles 2, Feijóo y Abascal abrieron la negociación; según los medios, la inmigración es el principal escollo y Vox reclama la [[prioridad nacional|prioridadnacional]]. El 6 y el 7 de diciembre, Feijóo dijo que busca un pacto de programa antes del 23 de diciembre, cuando se constituyen las nuevas Cortes, y que ve «muy difícil» una [[investidura|investidura]] antes de Reyes, el 6 de enero; no descartó un Gobierno de coalición con Vox."
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, más que la mayoría absoluta, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. El Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente. Feijóo y Abascal abrieron la negociación el 2 de diciembre; la inmigración es el principal escollo y Vox reclama la [[prioridad nacional|prioridadnacional]]. El 10 de diciembre, tras las primeras reuniones de sus equipos, ambos partidos hablaron de «entendimiento total» y de cerrar un pacto antes del 23, cuando se constituyen las nuevas Cortes; aún no han decidido si habrá coalición. Feijóo ve «muy difícil» una [[investidura|investidura]] antes de Reyes, el 6 de enero."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -929,16 +929,16 @@
     "COPE"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-12-08",
-   "nota_actualizacion": "El 6 y 7 de diciembre Feijóo dijo que ve muy difícil la investidura antes de Reyes y busca un pacto de programa con Vox antes del 23 de diciembre.",
+   "actualizada": "2026-12-11",
+   "nota_actualizacion": "El 10 de diciembre PP y Vox dijeron ver «entendimiento total» tras sus primeras reuniones y quieren cerrar un pacto antes del 23 de diciembre.",
    "en": {
     "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
-    "entradilla": "Feijóo and Abascal are negotiating a pact; immigration is the main obstacle and Feijóo sees the investiture coming after Epiphany.",
+    "entradilla": "Feijóo and Abascal are negotiating a pact: they see 'total understanding' and want to seal it before 23 December; the investiture would not come until after Epiphany.",
     "parrafos": [
      "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, with more than 99% counted, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The exact figures differ slightly between media outlets and the vote from abroad is still to be added. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
-     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. Sánchez's Government stays [[caretaker|gobiernoenfunciones]] until the new prime minister takes office. On Wednesday 2, Feijóo and Abascal opened talks; according to the media, immigration is the main stumbling block and Vox demands '[[national priority|prioridadnacional]]'. On 6 and 7 December, Feijóo said he is seeking a programme deal before 23 December, when the new Cortes are constituted, and that he sees an [[investiture|investidura]] before Epiphany, on 6 January, as 'very difficult'; he did not rule out a coalition government with Vox."
+     "According to the media, PP and Vox together have between 184 and 186 seats, more than an absolute majority, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. Sánchez's Government stays [[caretaker|gobiernoenfunciones]] until the new prime minister takes office. Feijóo and Abascal opened talks on 2 December; immigration is the main stumbling block and Vox demands '[[national priority|prioridadnacional]]'. On 10 December, after the first meetings between their teams, both parties spoke of 'total understanding' and of sealing a deal before the 23rd, when the new Cortes are constituted; they have not yet decided whether there will be a coalition. Feijóo sees an [[investiture|investidura]] before Epiphany, on 6 January, as 'very difficult'."
     ],
-    "nota_actualizacion": "On 6 and 7 December Feijóo said he sees an investiture before Epiphany as very difficult and wants a programme deal with Vox before 23 December."
+    "nota_actualizacion": "On 10 December PP and Vox said they see 'total understanding' after their first meetings and want to seal a deal before 23 December."
    }
   },
   {
@@ -4304,9 +4304,9 @@
    }
   }
  },
- "edicion_en": "Thursday 10 December 2026",
+ "edicion_en": "Friday 11 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-10"
+  "fecha": "2026-12-11"
  }
 }
