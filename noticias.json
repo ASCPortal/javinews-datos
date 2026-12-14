@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-13T07:30:00+01:00",
- "edicion": "Domingo 13 de diciembre de 2026",
+ "actualizado": "2026-12-14T07:30:00+01:00",
+ "edicion": "Lunes 14 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -317,11 +317,11 @@
    "id": "ormuz-el-estrecho-que-hace-temblar-al-mundo",
    "seccion": "int",
    "dibujo": "tanker",
-   "titular": "Ormuz: Irán prohibirá durante dos años el paso a los buques que hagan escala en Israel; el bloqueo y los incidentes siguen",
+   "titular": "Ormuz: un petrolero se incendia tras ser alcanzado por un proyectil y Irán prohibirá a los buques con escala en Israel el paso desde enero",
    "entradilla": "La medida, que anunció la autoridad iraní del estrecho, empezaría el 1 de enero de 2027; las cifras de petroleros dañados las da Irán y nadie las ha confirmado.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "Irán asegura que varios petroleros han explotado o chocado con minas por salirse de la ruta que él fija; ninguna de esas cifras está confirmada de forma independiente. Centcom, el mando militar de EE. UU. en la zona, dice que destruyó un dron marítimo iraní lanzado para colocar minas, y el 6 de diciembre admitió, en una evaluación preliminar, que un F-16 estadounidense cayó por el disparo de otra aeronave propia, y no por un derribo iraní. El 10 de diciembre, la autoridad iraní que regula el paso por Ormuz anunció que, desde el 1 de enero de 2027 y durante 24 meses, no podrán cruzarlo los buques que hagan escala en puertos israelíes; los vinculados a Israel ya lo tenían prohibido."
+    "Irán asegura que varios petroleros han chocado con minas por salirse de la ruta que él fija; nada de eso está confirmado de forma independiente y el mando militar de EE. UU., Centcom, lo niega. Este lunes 14, la agencia británica UKMTO informó de que un petrolero fue alcanzado por un proyectil de origen desconocido y se incendió, sin víctimas conocidas. El 6 de diciembre Centcom admitió, en una evaluación preliminar, que un F-16 estadounidense cayó por el disparo de otra aeronave propia. El 10 de diciembre, la autoridad iraní de Ormuz anunció que, desde el 1 de enero de 2027 y durante 24 meses, no podrán cruzarlo los buques que hagan escala en puertos israelíes."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -390,19 +390,20 @@
     "The Objective",
     "La Hora (EFE)",
     "KCH FM",
-    "El Comercio (Perú)"
+    "El Comercio (Perú)",
+    "UKMTO (14 dic)"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-11",
-   "nota_actualizacion": "El 10 de diciembre Irán anunció que prohibirá durante 24 meses, desde el 1 de enero, el paso por Ormuz a los buques que hagan escala en puertos israelíes.",
+   "actualizada": "2026-12-14",
+   "nota_actualizacion": "El 14 de diciembre la agencia UKMTO informó de que un petrolero fue alcanzado por un proyectil de origen desconocido en Ormuz y se incendió.",
    "en": {
-    "titular": "Hormuz: Iran will ban ships that call at Israeli ports from the strait for two years; the blockade and the incidents continue",
+    "titular": "Hormuz: a tanker catches fire after being hit by a projectile, and Iran will bar ships calling at Israel from January",
     "entradilla": "The measure, announced by Iran's strait authority, would start on 1 January 2027; the figures for damaged tankers come from Iran and nobody has confirmed them.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "Iran says several tankers have exploded or hit mines for straying from the route it sets; none of these figures has been independently confirmed. Centcom, the US military command in the region, says it destroyed an Iranian naval drone launched to lay mines, and on 6 December it admitted, in a preliminary assessment, that a US F-16 went down because another American aircraft fired on it, not because Iran shot it down. On 10 December, the Iranian authority that regulates passage through Hormuz announced that, from 1 January 2027 and for 24 months, ships calling at Israeli ports will not be allowed through; those linked to Israel were already barred."
+     "Iran says several tankers have hit mines for straying from the route it sets; none of this is independently confirmed and the US military command, Centcom, denies it. On Monday 14, the British agency UKMTO reported that a tanker was hit by a projectile of unknown origin and caught fire, with no known casualties. On 6 December Centcom admitted, in a preliminary assessment, that a US F-16 went down because another American aircraft fired on it. On 10 December, Iran's Hormuz authority announced that, from 1 January 2027 and for 24 months, ships calling at Israeli ports will not be allowed through."
     ],
-    "nota_actualizacion": "On 10 December Iran announced that, from 1 January, it will bar ships calling at Israeli ports from Hormuz for 24 months."
+    "nota_actualizacion": "On 14 December UKMTO reported that a tanker was hit by a projectile of unknown origin in Hormuz and caught fire."
    }
   },
   {
@@ -954,11 +955,11 @@
    "id": "barca-lider-madrid-gana-liga-clasico-25-octubre",
    "seccion": "dep",
    "dibujo": "wembley",
-   "titular": "El Barça golea 0-6 al Málaga y aventaja en once puntos al Madrid, que juega hoy contra el Osasuna",
-   "entradilla": "Fermín López y Gabriel Jesus marcaron dos goles cada uno en La Rosaleda; el Málaga es colista con cinco puntos.",
+   "titular": "El Madrid golea 5-0 al Osasuna y se queda a ocho puntos del Barça, líder de LaLiga",
+   "entradilla": "Mbappé abrió el marcador de penalti y Bernardo Silva, Güler, Vinícius y Espí completaron la goleada en el Bernabéu.",
    "parrafos": [
     "El Real Madrid ganó 1-2 al Barcelona el domingo 25 de octubre en el Camp Nou, en el primer [[Clásico|clasico]] de la temporada, con dos goles de [[Kylian Mbappé|mbappe]]. Raphinha había empatado para el Barça. El Madrid jugó sin Vinícius, sancionado con cuatro partidos, y el Barcelona perdió así su primer partido de Liga tras nueve victorias seguidas. Una semana después, el Barça goleó 6-1 al Alavés y recuperó el liderato. El 5 de diciembre ganó 4-1 al Celta; al día siguiente el Madrid empató 1-1 en San Mamés, con diez jugadores desde la expulsión de Tchouaméni.",
-    "En la [[Champions League|champions]], el martes 8 el Barça venció 2-1 al Manchester City y el miércoles 9 el Madrid ganó 4-2 en casa del Arsenal, con lo que aseguró su pase a octavos. El sábado 12, en La Rosaleda, el Barcelona goleó 0-6 al Málaga, colista: marcaron Fermín López y Gabriel Jesus, dos cada uno, Raphinha de penalti y Adeyemi. Con 48 puntos, lidera [[LaLiga|laliga]] con 11 de ventaja sobre el Madrid, que suma 37 con un partido menos y recibe hoy al Osasuna en el Bernabéu."
+    "En la [[Champions League|champions]], el martes 8 el Barça venció 2-1 al Manchester City y el miércoles 9 el Madrid ganó 4-2 en casa del Arsenal, con lo que aseguró su pase a octavos. El sábado 12, el Barcelona goleó 0-6 al Málaga, colista, y llegó a 48 puntos. El domingo 13, el Madrid respondió en el Bernabéu con un 5-0 al Osasuna: Mbappé marcó de penalti y después anotaron Bernardo Silva, Arda Güler, Vinícius Júnior y Carlos Espí. Fue también la vuelta de Ferland Mendy tras casi siete meses lesionado. Con 40 puntos, el Madrid está a ocho del líder de [[LaLiga|laliga]], aunque con un partido menos."
    ],
    "busqueda_imagenes": "Atlético Barcelona Fermín López Metropolitano jornada 12",
    "fuentes": [
@@ -986,19 +987,21 @@
     "La Nación",
     "Milenio",
     "beIN Sports",
-    "VAVEL"
+    "VAVEL",
+    "ESPN (crónica Real Madrid-Osasuna)",
+    "Eurosport (Real Madrid-Osasuna)"
    ],
    "publicada": "2026-10-19",
-   "actualizada": "2026-12-13",
-   "nota_actualizacion": "El 12 de diciembre el Barça ganó 0-6 al Málaga y amplió a once puntos su ventaja sobre el Madrid.",
+   "actualizada": "2026-12-14",
+   "nota_actualizacion": "El 13 de diciembre el Madrid ganó 5-0 al Osasuna y recortó a ocho puntos la ventaja del Barça.",
    "en": {
-    "titular": "Barça thrash Málaga 6-0 and lead Madrid by eleven points; Madrid host Osasuna today",
-    "entradilla": "Fermín López and Gabriel Jesus scored two each at La Rosaleda; Málaga are bottom with five points.",
+    "titular": "Madrid thrash Osasuna 5-0 and move within eight points of LaLiga leaders Barça",
+    "entradilla": "Mbappé opened the scoring from the penalty spot and Bernardo Silva, Güler, Vinícius and Espí completed the rout at the Bernabéu.",
     "parrafos": [
      "Real Madrid won 2-1 away at Barcelona on Sunday 25 October, at the Camp Nou, in the first [[Clásico|clasico]] of the season, with two goals from [[Kylian Mbappé|mbappe]]. Raphinha had levelled for Barça. Madrid played without Vinícius, who is banned for four matches, and Barcelona thus lost their first league match after nine wins in a row. A week later, Barça thrashed Alavés 6-1 and regained the lead. On 5 December they beat Celta 4-1; the next day Madrid drew 1-1 at San Mamés, with ten men after Tchouaméni was sent off.",
-     "In the [[Champions League|champions]], Barça beat Manchester City 2-1 on Tuesday 8 and on Wednesday 9 Madrid won 4-2 at Arsenal, securing their place in the round of 16. On Saturday 12, at La Rosaleda, Barcelona thrashed bottom side Málaga 6-0: Fermín López and Gabriel Jesus scored two each, with Raphinha from the penalty spot and Adeyemi adding the others. On 48 points, they lead [[LaLiga|laliga]] by 11 over Madrid, who have 37 with a game in hand and host Osasuna today at the Bernabéu."
+     "In the [[Champions League|champions]], Barça beat Manchester City 2-1 on Tuesday 8 and on Wednesday 9 Madrid won 4-2 at Arsenal, securing their place in the round of 16. On Saturday 12, Barcelona thrashed bottom side Málaga 6-0 to reach 48 points. On Sunday 13, Madrid answered at the Bernabéu with a 5-0 win over Osasuna: Mbappé scored from the penalty spot, followed by Bernardo Silva, Arda Güler, Vinícius Júnior and Carlos Espí. It was also the return of Ferland Mendy after almost seven months injured. On 40 points, Madrid are eight behind the leaders in [[LaLiga|laliga]], although with a game in hand."
     ],
-    "nota_actualizacion": "On 12 December Barça won 6-0 at Málaga and stretched their lead over Madrid to eleven points."
+    "nota_actualizacion": "On 13 December Madrid beat Osasuna 5-0 and cut Barça's lead to eight points."
    }
   },
   {
@@ -4315,9 +4318,9 @@
    }
   }
  },
- "edicion_en": "Sunday 13 December 2026",
+ "edicion_en": "Monday 14 December 2026",
  "destacada": {
   "id": "supremo-amnistia-puigdemont-archiva-causa-seis-dias-elecciones",
-  "fecha": "2026-12-13"
+  "fecha": "2026-12-14"
  }
 }
