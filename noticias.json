@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-14T07:30:00+01:00",
- "edicion": "Lunes 14 de diciembre de 2026",
+ "actualizado": "2026-12-16T07:30:00+01:00",
+ "edicion": "Miércoles 16 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -263,11 +263,11 @@
    "id": "andalucia-sin-ave-con-madrid-tras-urda",
    "seccion": "and",
    "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><rect class=\"d-g\" x=\"0\" y=\"74\" width=\"120\" height=\"16\"/><path class=\"d-a\" d=\"M8 64 V44 Q8 32 22 32 H92 Q110 32 114 54 V64 Z\"/><rect class=\"d-w\" x=\"18\" y=\"40\" width=\"14\" height=\"10\"/><rect class=\"d-w\" x=\"38\" y=\"40\" width=\"14\" height=\"10\"/><rect class=\"d-w\" x=\"58\" y=\"40\" width=\"14\" height=\"10\"/><path class=\"d-w\" d=\"M80 40 H92 Q100 40 104 50 H80 Z\"/><rect class=\"d-y\" x=\"8\" y=\"55\" width=\"106\" height=\"4\"/><circle class=\"d-i\" cx=\"28\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"52\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"82\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"102\" cy=\"67\" r=\"6\"/><path class=\"d-l\" d=\"M8 64 V44 Q8 32 22 32 H92 Q110 32 114 54 V64 Z M0 74 H120\"/></svg>",
-   "titular": "Andalucía sigue sin AVE con Madrid: Adif completa las pruebas de la vía, pero aún no hay fecha de reapertura",
-   "entradilla": "El Gobierno quiere reabrir antes de Navidad; Renfe, Iryo y Ouigo ofertan billetes desde el 17 de diciembre.",
+   "titular": "El AVE entre Madrid y Andalucía reabrirá este jueves tras 50 días cerrado, y Moreno exige los certificados de seguridad",
+   "entradilla": "Adif anuncia la vuelta de los trenes con limitaciones; la Junta dice que aún no ha recibido la documentación técnica.",
    "parrafos": [
-    "La jueza que investiga el choque de Urda autorizó el 19 de noviembre a [[Adif|adif]], el gestor de las vías, a reparar el tramo dañado de la línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía, cerrada desde el 28 de octubre. El Ministerio de Transportes confirmó el 3 de diciembre que las obras habían terminado. Según los medios, Adif ya ha pasado un tren de inspección en los dos sentidos y ha autorizado pruebas sin viajeros, pero no ha fijado fecha de reapertura, que sería gradual. El Gobierno en funciones, con Carlos Cuerpo, quiere reabrir antes de Navidad. [[Renfe|renfe]], Iryo y Ouigo ofertan billetes desde el 17 de diciembre, sin fecha oficial.",
-    "En Andalucía el accidente también abre una polémica. [[Juanma Moreno|moreno]] dijo que no se montará en el AVE a Madrid «hasta que haya una auditoría y una revisión» y pidió auditar todo el corredor tras detectar los peritos de [[Adamuz|adamuz]], donde otro choque dejó 46 muertos el 18 de enero, nuevas «anomalías». Turismo Costa del Sol, de la Diputación de Málaga, calcula pérdidas de 185,6 millones y 1.974 empleos en la provincia entre el 28 de octubre y el 13 de diciembre, y la Junta avisa de que serán «importantes». Las causas de Urda siguen sin confirmarse."
+    "[[Adif|adif]], el gestor de las vías, anunció el martes 15 de diciembre que la línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía volverá a funcionar desde este jueves 17, tras 50 días cerrada por el choque de Urda del 28 de octubre. Según los medios, la circulación se retomará con algunas limitaciones. [[Renfe|renfe]], Iryo y Ouigo ofertaban billetes desde esa fecha. El Gobierno en funciones, con Carlos Cuerpo, quería reabrir antes de Navidad. Las causas del accidente de Urda siguen sin confirmarse.",
+    "[[Juanma Moreno|moreno]] pidió el martes al Gobierno en funciones y a Adif los certificados técnicos que justifiquen que la reapertura es segura, y dijo que la Junta aún no los tiene; viajará en el tren, afirmó, cuando reciba esa documentación. Defiende que el sistema de seguridad [[LZB|lzb]] es eficiente, pero obsoleto, y ya había pedido auditar todo el corredor tras detectar los peritos de [[Adamuz|adamuz]], donde otro choque dejó 46 muertos el 18 de enero, nuevas «anomalías». Turismo Costa del Sol calculaba pérdidas de 185,6 millones de euros y 1.974 empleos en Málaga entre el 28 de octubre y el 13 de diciembre."
    ],
    "busqueda_imagenes": "alta velocidad Madrid Andalucía suspendida Urda",
    "fuentes": [
@@ -298,19 +298,24 @@
     "El Boletín",
     "Europa Press",
     "El Diario de Madrid",
-    "La Región"
+    "La Región",
+    "Cordópolis (elDiario.es)",
+    "Forbes España",
+    "Última Hora",
+    "Córdoba Hoy",
+    "Democrata"
    ],
    "publicada": "2026-10-29",
-   "actualizada": "2026-12-12",
-   "nota_actualizacion": "Adif ha completado las pruebas de la vía, pero sigue sin fecha de reapertura; las operadoras ofertan billetes desde el 17 de diciembre.",
+   "actualizada": "2026-12-16",
+   "nota_actualizacion": "Adif anunció que el AVE a Andalucía reabre el jueves 17 tras 50 días cerrado; Moreno pide los certificados de seguridad.",
    "en": {
-    "titular": "Andalusia is still without an AVE link to Madrid: Adif completes track tests, but there is no reopening date",
-    "entradilla": "The Government wants to reopen before Christmas; Renfe, Iryo and Ouigo are offering tickets from 17 December.",
+    "titular": "The AVE between Madrid and Andalusia reopens on Thursday after 50 days closed, and Moreno demands safety certificates",
+    "entradilla": "Adif announces trains will return with restrictions; the Junta says it has not yet received the technical documentation.",
     "parrafos": [
-     "The judge investigating the Urda crash authorised [[Adif|adif]], the track manager, on 19 November to repair the damaged section of the high-speed ([[AVE|ave]]) line between Madrid and Andalusia, closed since 28 October. The Transport Ministry confirmed on 3 December that the works were finished. According to the media, Adif has already run an inspection train in both directions and authorised tests without passengers, but has not set a reopening date, which would be gradual. The caretaker Government, with Carlos Cuerpo, wants to reopen before Christmas. [[Renfe|renfe]], Iryo and Ouigo are offering tickets from 17 December, with no official date.",
-     "In Andalusia the accident also opens a controversy. [[Juanma Moreno|moreno]] said he will not board the AVE to Madrid 'until there is an audit and a review' and called for an audit of the whole corridor after the experts at [[Adamuz|adamuz]], where another collision left 46 dead on 18 January, detected new 'anomalies'. Turismo Costa del Sol, part of Málaga's provincial council, estimates losses of 185.6 million and 1,974 jobs in the province between 28 October and 13 December, and the regional government warns they will be 'significant'. The causes of Urda remain unconfirmed."
+     "[[Adif|adif]], the track manager, announced on Tuesday 15 December that the high-speed ([[AVE|ave]]) line between Madrid and Andalusia will run again from this Thursday 17, after 50 days closed because of the Urda crash of 28 October. According to the media, services will resume with some restrictions. [[Renfe|renfe]], Iryo and Ouigo were offering tickets from that date. The caretaker Government, with Carlos Cuerpo, wanted to reopen before Christmas. The causes of the Urda accident remain unconfirmed.",
+     "[[Juanma Moreno|moreno]] asked the caretaker Government and Adif on Tuesday for the technical certificates showing that reopening is safe, and said the Junta does not yet have them; he said he will ride the train once he receives that documentation. He argues that the [[LZB|lzb]] safety system is efficient but outdated, and had already called for an audit of the whole corridor after experts at [[Adamuz|adamuz]], where another collision left 46 dead on 18 January, detected new 'anomalies'. Turismo Costa del Sol estimated losses of 185.6 million euros and 1,974 jobs in Málaga between 28 October and 13 December."
     ],
-    "nota_actualizacion": "Adif has completed the track tests but still gives no reopening date; operators are offering tickets from 17 December."
+    "nota_actualizacion": "Adif announced the AVE to Andalusia reopens on Thursday 17 after 50 days closed; Moreno asks for the safety certificates."
    }
   },
   {
@@ -1306,37 +1311,6 @@
    }
   },
   {
-   "id": "virus-nilo-sexta-muerte-andalucia-2026",
-   "seccion": "and",
-   "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><ellipse class=\"d-b\" cx=\"52\" cy=\"30\" rx=\"24\" ry=\"9\" transform=\"rotate(-30 52 30)\"/><ellipse class=\"d-l\" cx=\"52\" cy=\"30\" rx=\"24\" ry=\"9\" transform=\"rotate(-30 52 30)\"/><ellipse class=\"d-b\" cx=\"70\" cy=\"30\" rx=\"24\" ry=\"9\" transform=\"rotate(-8 70 30)\"/><ellipse class=\"d-l\" cx=\"70\" cy=\"30\" rx=\"24\" ry=\"9\" transform=\"rotate(-8 70 30)\"/><ellipse class=\"d-i\" cx=\"66\" cy=\"48\" rx=\"26\" ry=\"8\"/><circle class=\"d-i\" cx=\"34\" cy=\"50\" r=\"7\"/><path class=\"d-l\" d=\"M28 52 L10 66\"/><path class=\"d-l\" d=\"M50 55 L40 78 M64 56 L62 80 M78 55 L88 78 M90 50 L108 62\"/><circle class=\"d-a\" cx=\"8\" cy=\"68\" r=\"5\"/></svg>",
-   "titular": "Sexta muerte por virus del Nilo en Andalucía este año: 80 casos diagnosticados, 37 de ellos graves",
-   "entradilla": "La última víctima es una mujer de 88 años de La Rambla (Córdoba) con enfermedades previas; el virus lo transmiten los mosquitos.",
-   "parrafos": [
-    "Sanidad confirmó el viernes 6 de noviembre la sexta muerte por [[fiebre del Nilo Occidental|nilo]] en Andalucía esta temporada: una mujer de 88 años de La Rambla (Córdoba), con enfermedades previas, ingresada desde el 17 de octubre en el hospital de Montilla con un cuadro que afectaba al sistema nervioso. La primera muerte fue el 5 de agosto, en [[Dos Hermanas|doshermanas]] (Sevilla). En total hay 80 casos diagnosticados este año: 43 leves y 37 graves, según Sanidad; 41 personas han necesitado hospitalización y tres seguían ingresadas.",
-    "El virus vive en las aves y lo transmiten los mosquitos, sobre todo los del género [[Culex|culex]], con su picadura. En la mayoría de las personas pasa sin síntomas o con síntomas leves, pero en algunos casos llega al sistema nervioso y puede ser grave, sobre todo en personas mayores o con otras enfermedades. La [[Junta de Andalucía|junta]] ha hecho 3.052 verificaciones en 761 municipios y 3.180 acciones de control de mosquitos, y 72 municipios estuvieron en alerta."
-   ],
-   "busqueda_imagenes": "virus del Nilo Andalucía mosquito Culex 2026",
-   "fuentes": [
-    "The Objective",
-    "Teleprensa",
-    "101TV",
-    "101TV Sevilla",
-    "Moncloa.com"
-   ],
-   "publicada": "2026-11-07",
-   "actualizada": null,
-   "nota_actualizacion": null,
-   "en": {
-    "titular": "Sixth West Nile virus death in Andalusia this year: 80 diagnosed cases, 37 of them severe",
-    "entradilla": "The latest victim is an 88-year-old woman from La Rambla (Córdoba) with prior illnesses; the virus is spread by mosquitoes.",
-    "parrafos": [
-     "The health authorities confirmed on Friday 6 November the sixth death from [[West Nile fever|nilo]] in Andalusia this season: an 88-year-old woman from La Rambla (Córdoba), with prior illnesses, who had been in the Montilla hospital since 17 October with a condition affecting the nervous system. The first death was on 5 August, in [[Dos Hermanas|doshermanas]] (Seville). In total there are 80 diagnosed cases this year: 43 mild and 37 severe, according to the health authorities; 41 people have needed hospital care and three were still in hospital.",
-     "The virus lives in birds and is spread by mosquitoes, mainly those of the genus [[Culex|culex]], through their bite. In most people it causes no symptoms or only mild ones, but in some cases it reaches the nervous system and can be serious, especially in older people or those with other illnesses. The [[Junta de Andalucía|junta]] has carried out 3,052 checks in 761 municipalities and 3,180 mosquito-control actions, and 72 municipalities were on alert."
-    ],
-    "nota_actualizacion": null
-   }
-  },
-  {
    "id": "borrascas-bruna-charles-avisos-andalucia",
    "seccion": "and",
    "dibujo": "rain",
@@ -1530,6 +1504,39 @@
     "parrafos": [
      "The November figures, published on Wednesday 2 December, once again tell two stories. Registered [[unemployment|paro]], meaning people signed up as jobless with the public employment services, fell by 4,234 to 2,418,399. At the same time, [[Social Security enrolment|afiliacion]], which counts those who have a registered job, lost 11,036 people over the month, a drop the media attribute to hospitality, and stood at 22,613,129. Both figures can fall together because they do not measure the same thing: one counts people looking for work and the other, people who already have it.",
      "Looking back a year, enrolment keeps growing: 787,895 more people, or 3.61%. Unemployment, by contrast, falls by only 0.27% in twelve months. For a family, it means more people are in work, but joblessness is not falling at the same pace, and in months like November the end of the tourist season is usually felt. The figures come from the Public Employment Service and the Labour and Social Security ministries. They are data for a single month and it is best to wait for the next one, December's, to know whether it is a trend."
+    ],
+    "nota_actualizacion": null
+   }
+  },
+  {
+   "id": "sas-oferta-empleo-publico-2026-4867-plazas",
+   "seccion": "and",
+   "dibujo": "aid",
+   "titular": "La Junta aprueba hoy la oferta de empleo del SAS para 2026: 4.867 plazas, y en 2027 se convocarán más de 15.000",
+   "entradilla": "Moreno lo anunció al inaugurar un edificio del hospital Reina Sofía; casi 900 plazas son de Medicina de Familia.",
+   "parrafos": [
+    "El presidente [[Juanma Moreno|moreno]] anunció el martes 15 de diciembre que el Consejo de Gobierno de la [[Junta de Andalucía|junta]] aprobaría el miércoles 16 la [[oferta de empleo público|oep]] del [[SAS|sas]] de 2026: 4.867 plazas, según los medios. De ellas, 3.361 son de turno libre y 1.506 de promoción interna, para quienes ya trabajan en el sistema. Las categorías sanitarias suman 3.488 plazas, con 880 de Medicina de Familia en Atención Primaria y 809 de Enfermería, según Teleprensa. La oferta ya había pasado el 12 de noviembre por la Mesa Sectorial de Sanidad, donde se negocia con los sindicatos.",
+    "Sumada a la de 2025, la Junta calcula que en 2027 se convocarán 15.156 plazas, más de 15.000 según el anuncio de Moreno. Tras la aprobación, las bases deben publicarse en el BOJA, el boletín oficial andaluz, para que empiecen los procesos selectivos. Para una familia, esto importa porque más médicos y enfermeras con plaza fija pueden mejorar la atención en los centros de salud; la oposición suele criticar que las plazas tardan en cubrirse. Aquí damos las cifras del Gobierno andaluz, y la aprobación final aún debe confirmarse."
+   ],
+   "busqueda_imagenes": "SAS oferta empleo público Andalucía hospital",
+   "fuentes": [
+    "Teleprensa",
+    "Moncloa.com",
+    "Córdoba Hoy",
+    "Diario Avanza",
+    "El Pespunte",
+    "Andalucía Información",
+    "ConSalud"
+   ],
+   "publicada": "2026-12-16",
+   "actualizada": null,
+   "nota_actualizacion": null,
+   "en": {
+    "titular": "The Junta approves today the SAS job offer for 2026: 4,867 posts, and over 15,000 will be called in 2027",
+    "entradilla": "Moreno announced it while opening a building at the Reina Sofía hospital; almost 900 posts are for family medicine.",
+    "parrafos": [
+     "President [[Juanma Moreno|moreno]] announced on Tuesday 15 December that the Governing Council of the [[Junta de Andalucía|junta]] would approve on Wednesday 16 the 2026 [[public job offer|oep]] of the [[SAS|sas]]: 4,867 posts, according to the media. Of these, 3,361 are open competition and 1,506 internal promotion, for people already working in the system. The health categories total 3,488 posts, with 880 for Family Medicine in Primary Care and 809 for Nursing, according to Teleprensa. The offer had already gone through the Health Sectoral Board on 12 November, where it is negotiated with the unions.",
+     "Added to the 2025 offer, the Junta calculates that 15,156 posts will be called in 2027, more than 15,000 according to Moreno's announcement. After approval, the terms must be published in the BOJA, the Andalusian official gazette, for the selection processes to begin. For a family this matters because more doctors and nurses in permanent posts can improve care at health centres; the opposition often criticises that posts take a long time to fill. Here we give the Andalusian Government's figures, and final approval still has to be confirmed."
     ],
     "nota_actualizacion": null
    }
@@ -4316,11 +4323,29 @@
     "n": "National priority",
     "x": "An idea promoted by Vox: that Spanish citizens should get preference over foreigners for aid and public services. Its limits have not yet been spelled out."
    }
+  },
+  "sas": {
+   "t": "palabra",
+   "n": "SAS",
+   "x": "Es el Servicio Andaluz de Salud, el organismo de la Junta que gestiona los hospitales y centros de salud públicos de Andalucía.",
+   "en": {
+    "n": "SAS",
+    "x": "The Andalusian Health Service, the Junta body that runs Andalusia's public hospitals and health centres."
+   }
+  },
+  "oep": {
+   "t": "palabra",
+   "n": "oferta de empleo público",
+   "x": "Es la lista de plazas fijas que una administración se compromete a cubrir mediante oposiciones o concursos, en este caso en la sanidad pública.",
+   "en": {
+    "n": "public job offer",
+    "x": "The list of permanent posts an administration commits to filling through competitive exams, here in the public health service."
+   }
   }
  },
- "edicion_en": "Monday 14 December 2026",
+ "edicion_en": "Wednesday 16 December 2026",
  "destacada": {
-  "id": "supremo-amnistia-puigdemont-archiva-causa-seis-dias-elecciones",
-  "fecha": "2026-12-14"
+  "id": "andalucia-sin-ave-con-madrid-tras-urda",
+  "fecha": "2026-12-16"
  }
 }
