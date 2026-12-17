@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-16T07:30:00+01:00",
- "edicion": "Miércoles 16 de diciembre de 2026",
+ "actualizado": "2026-12-17T07:30:00+01:00",
+ "edicion": "Jueves 17 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -263,11 +263,11 @@
    "id": "andalucia-sin-ave-con-madrid-tras-urda",
    "seccion": "and",
    "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><rect class=\"d-g\" x=\"0\" y=\"74\" width=\"120\" height=\"16\"/><path class=\"d-a\" d=\"M8 64 V44 Q8 32 22 32 H92 Q110 32 114 54 V64 Z\"/><rect class=\"d-w\" x=\"18\" y=\"40\" width=\"14\" height=\"10\"/><rect class=\"d-w\" x=\"38\" y=\"40\" width=\"14\" height=\"10\"/><rect class=\"d-w\" x=\"58\" y=\"40\" width=\"14\" height=\"10\"/><path class=\"d-w\" d=\"M80 40 H92 Q100 40 104 50 H80 Z\"/><rect class=\"d-y\" x=\"8\" y=\"55\" width=\"106\" height=\"4\"/><circle class=\"d-i\" cx=\"28\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"52\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"82\" cy=\"67\" r=\"6\"/><circle class=\"d-i\" cx=\"102\" cy=\"67\" r=\"6\"/><path class=\"d-l\" d=\"M8 64 V44 Q8 32 22 32 H92 Q110 32 114 54 V64 Z M0 74 H120\"/></svg>",
-   "titular": "El AVE entre Madrid y Andalucía reabrirá este jueves tras 50 días cerrado, y Moreno exige los certificados de seguridad",
-   "entradilla": "Adif anuncia la vuelta de los trenes con limitaciones; la Junta dice que aún no ha recibido la documentación técnica.",
+   "titular": "El AVE entre Madrid y Andalucía reabre tras 50 días cerrado, con el 60 % de los trenes y críticas por su seguridad",
+   "entradilla": "Adif defiende que ha inspeccionado toda la línea; Moreno, Vox y varios alcaldes del PP piden garantías técnicas.",
    "parrafos": [
-    "[[Adif|adif]], el gestor de las vías, anunció el martes 15 de diciembre que la línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía volverá a funcionar desde este jueves 17, tras 50 días cerrada por el choque de Urda del 28 de octubre. Según los medios, la circulación se retomará con algunas limitaciones. [[Renfe|renfe]], Iryo y Ouigo ofertaban billetes desde esa fecha. El Gobierno en funciones, con Carlos Cuerpo, quería reabrir antes de Navidad. Las causas del accidente de Urda siguen sin confirmarse.",
-    "[[Juanma Moreno|moreno]] pidió el martes al Gobierno en funciones y a Adif los certificados técnicos que justifiquen que la reapertura es segura, y dijo que la Junta aún no los tiene; viajará en el tren, afirmó, cuando reciba esa documentación. Defiende que el sistema de seguridad [[LZB|lzb]] es eficiente, pero obsoleto, y ya había pedido auditar todo el corredor tras detectar los peritos de [[Adamuz|adamuz]], donde otro choque dejó 46 muertos el 18 de enero, nuevas «anomalías». Turismo Costa del Sol calculaba pérdidas de 185,6 millones de euros y 1.974 empleos en Málaga entre el 28 de octubre y el 13 de diciembre."
+    "La línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía volvió a funcionar este jueves 17 de diciembre, tras unos 50 días cerrada por el choque de Urda del 28 de octubre. Según los medios, reabre con el 60 % de los trenes habituales. [[Adif|adif]], el gestor de las vías, asegura que ha hecho inspecciones y pruebas en todo el trayecto y una revisión completa del sistema de seguridad [[LZB|lzb]], y que reforzará el control de la vía cuando se recupere el tráfico. [[Renfe|renfe]], Iryo y Ouigo vuelven a ofrecer billetes. Las causas del accidente de Urda siguen sin confirmarse.",
+    "La reapertura llega con dudas. [[Juanma Moreno|moreno]] pide los certificados técnicos que avalen que es seguro y dice que la Junta aún no los tiene; según Infobae, Vox y alcaldes del PP también muestran su desconfianza y alguno la calificó de «temeridad». Las víctimas del accidente de [[Adamuz|adamuz]], donde otro choque dejó 46 muertos el 18 de enero, consideran que faltan garantías. El Gobierno en funciones quería reabrir antes de Navidad. Turismo Costa del Sol calculaba pérdidas de 185,6 millones de euros y 1.974 empleos en Málaga entre el 28 de octubre y el 13 de diciembre."
    ],
    "busqueda_imagenes": "alta velocidad Madrid Andalucía suspendida Urda",
    "fuentes": [
@@ -303,19 +303,22 @@
     "Forbes España",
     "Última Hora",
     "Córdoba Hoy",
-    "Democrata"
+    "Democrata",
+    "CLM24",
+    "COPE",
+    "Infobae"
    ],
    "publicada": "2026-10-29",
-   "actualizada": "2026-12-16",
-   "nota_actualizacion": "Adif anunció que el AVE a Andalucía reabre el jueves 17 tras 50 días cerrado; Moreno pide los certificados de seguridad.",
+   "actualizada": "2026-12-17",
+   "nota_actualizacion": "El AVE a Andalucía reabrió el 17 de diciembre con el 60 % de los trenes; Moreno, Vox y alcaldes del PP piden garantías de seguridad.",
    "en": {
-    "titular": "The AVE between Madrid and Andalusia reopens on Thursday after 50 days closed, and Moreno demands safety certificates",
-    "entradilla": "Adif announces trains will return with restrictions; the Junta says it has not yet received the technical documentation.",
+    "titular": "The AVE between Madrid and Andalusia reopens after 50 days closed, with 60% of trains and criticism over safety",
+    "entradilla": "Adif says it has inspected the whole line; Moreno, Vox and several PP mayors ask for technical guarantees.",
     "parrafos": [
-     "[[Adif|adif]], the track manager, announced on Tuesday 15 December that the high-speed ([[AVE|ave]]) line between Madrid and Andalusia will run again from this Thursday 17, after 50 days closed because of the Urda crash of 28 October. According to the media, services will resume with some restrictions. [[Renfe|renfe]], Iryo and Ouigo were offering tickets from that date. The caretaker Government, with Carlos Cuerpo, wanted to reopen before Christmas. The causes of the Urda accident remain unconfirmed.",
-     "[[Juanma Moreno|moreno]] asked the caretaker Government and Adif on Tuesday for the technical certificates showing that reopening is safe, and said the Junta does not yet have them; he said he will ride the train once he receives that documentation. He argues that the [[LZB|lzb]] safety system is efficient but outdated, and had already called for an audit of the whole corridor after experts at [[Adamuz|adamuz]], where another collision left 46 dead on 18 January, detected new 'anomalies'. Turismo Costa del Sol estimated losses of 185.6 million euros and 1,974 jobs in Málaga between 28 October and 13 December."
+     "The high-speed ([[AVE|ave]]) line between Madrid and Andalusia ran again on Thursday 17 December, after about 50 days closed because of the Urda crash of 28 October. According to the media, it reopens with 60% of the usual trains. [[Adif|adif]], the track manager, says it has carried out inspections and tests along the whole route and a full review of the [[LZB|lzb]] safety system, and that it will tighten checks on the track once traffic recovers. [[Renfe|renfe]], Iryo and Ouigo are selling tickets again. The causes of the Urda accident remain unconfirmed.",
+     "The reopening comes with doubts. [[Juanma Moreno|moreno]] asks for technical certificates showing it is safe and says the Junta does not yet have them; according to Infobae, Vox and PP mayors also voice distrust and one called it 'reckless'. Victims of the accident at [[Adamuz|adamuz]], where another collision left 46 dead on 18 January, believe guarantees are missing. The caretaker Government wanted to reopen before Christmas. Turismo Costa del Sol estimated losses of 185.6 million euros and 1,974 jobs in Málaga between 28 October and 13 December."
     ],
-    "nota_actualizacion": "Adif announced the AVE to Andalusia reopens on Thursday 17 after 50 days closed; Moreno asks for the safety certificates."
+    "nota_actualizacion": "The AVE to Andalusia reopened on 17 December with 60% of trains; Moreno, Vox and PP mayors ask for safety guarantees."
    }
   },
   {
@@ -4343,9 +4346,9 @@
    }
   }
  },
- "edicion_en": "Wednesday 16 December 2026",
+ "edicion_en": "Thursday 17 December 2026",
  "destacada": {
   "id": "andalucia-sin-ave-con-madrid-tras-urda",
-  "fecha": "2026-12-16"
+  "fecha": "2026-12-17"
  }
 }
