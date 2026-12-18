@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17T07:30:00+01:00",
- "edicion": "Jueves 17 de diciembre de 2026",
+ "actualizado": "2026-12-18T07:30:00+01:00",
+ "edicion": "Viernes 18 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -325,11 +325,11 @@
    "id": "ormuz-el-estrecho-que-hace-temblar-al-mundo",
    "seccion": "int",
    "dibujo": "tanker",
-   "titular": "Ormuz: un petrolero se incendia tras ser alcanzado por un proyectil y Irán prohibirá a los buques con escala en Israel el paso desde enero",
-   "entradilla": "La medida, que anunció la autoridad iraní del estrecho, empezaría el 1 de enero de 2027; las cifras de petroleros dañados las da Irán y nadie las ha confirmado.",
+   "titular": "Ormuz: Irán afirma que tres petroleros chocaron con minas y que derribó un dron de EE. UU., sin confirmación independiente",
+   "entradilla": "Su autoridad del estrecho prohibirá el paso a buques con escala en Israel desde el 1 de enero de 2027; las negociaciones de paz siguen estancadas.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "Irán asegura que varios petroleros han chocado con minas por salirse de la ruta que él fija; nada de eso está confirmado de forma independiente y el mando militar de EE. UU., Centcom, lo niega. Este lunes 14, la agencia británica UKMTO informó de que un petrolero fue alcanzado por un proyectil de origen desconocido y se incendió, sin víctimas conocidas. El 6 de diciembre Centcom admitió, en una evaluación preliminar, que un F-16 estadounidense cayó por el disparo de otra aeronave propia. El 10 de diciembre, la autoridad iraní de Ormuz anunció que, desde el 1 de enero de 2027 y durante 24 meses, no podrán cruzarlo los buques que hagan escala en puertos israelíes."
+    "El jueves 17, la Guardia Revolucionaria y el Ejército iraníes afirmaron que tres petroleros sufrieron explosiones e incendios al este del estrecho y que derribaron un dron estadounidense cerca de la isla de Qeshm; la agencia EFE dice que no ha podido verificarlo de forma independiente. La agencia británica UKMTO cuenta al menos 16 incidentes marítimos en diciembre, diez en Ormuz y sus alrededores. El 10 de diciembre, la autoridad iraní de Ormuz anunció que, desde el 1 de enero de 2027 y durante 24 meses, no podrán cruzarlo los buques que hagan escala en puertos israelíes. Según EFE, las negociaciones de paz siguen estancadas."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -399,19 +399,21 @@
     "La Hora (EFE)",
     "KCH FM",
     "El Comercio (Perú)",
-    "UKMTO (14 dic)"
+    "UKMTO (14 dic)",
+    "Infobae (EFE)",
+    "Prensa Latina"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-14",
-   "nota_actualizacion": "El 14 de diciembre la agencia UKMTO informó de que un petrolero fue alcanzado por un proyectil de origen desconocido en Ormuz y se incendió.",
+   "actualizada": "2026-12-18",
+   "nota_actualizacion": "El 17 de diciembre Irán afirmó que tres petroleros chocaron con minas y que derribó un dron de EE. UU.; EFE no pudo verificarlo.",
    "en": {
-    "titular": "Hormuz: a tanker catches fire after being hit by a projectile, and Iran will bar ships calling at Israel from January",
-    "entradilla": "The measure, announced by Iran's strait authority, would start on 1 January 2027; the figures for damaged tankers come from Iran and nobody has confirmed them.",
+    "titular": "Hormuz: Iran claims three tankers hit mines and that it shot down a US drone, with no independent confirmation",
+    "entradilla": "Its strait authority will bar ships calling at Israel from 1 January 2027; peace talks remain stalled.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "Iran says several tankers have hit mines for straying from the route it sets; none of this is independently confirmed and the US military command, Centcom, denies it. On Monday 14, the British agency UKMTO reported that a tanker was hit by a projectile of unknown origin and caught fire, with no known casualties. On 6 December Centcom admitted, in a preliminary assessment, that a US F-16 went down because another American aircraft fired on it. On 10 December, Iran's Hormuz authority announced that, from 1 January 2027 and for 24 months, ships calling at Israeli ports will not be allowed through."
+     "On Thursday 17, Iran's Revolutionary Guard and army said three tankers suffered explosions and fires east of the strait and that they shot down a US drone near Qeshm island; the news agency EFE says it could not verify this independently. The British agency UKMTO counts at least 16 maritime incidents in December, ten in and around Hormuz. On 10 December, Iran's Hormuz authority announced that, from 1 January 2027 and for 24 months, ships calling at Israeli ports will not be allowed through. According to EFE, peace talks remain stalled."
     ],
-    "nota_actualizacion": "On 14 December UKMTO reported that a tanker was hit by a projectile of unknown origin in Hormuz and caught fire."
+    "nota_actualizacion": "On 17 December Iran said three tankers hit mines and that it shot down a US drone; EFE could not verify it."
    }
   },
   {
@@ -1253,34 +1255,31 @@
    "id": "inflacion-eurozona-4-octubre-bce-subida-tipos-diciembre-euribor",
    "seccion": "eco",
    "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><rect class=\"d-b\" x=\"14\" y=\"56\" width=\"16\" height=\"22\"/><rect class=\"d-b\" x=\"38\" y=\"46\" width=\"16\" height=\"32\"/><rect class=\"d-a\" x=\"62\" y=\"34\" width=\"16\" height=\"44\"/><rect class=\"d-a\" x=\"86\" y=\"22\" width=\"16\" height=\"56\"/><path class=\"d-l\" d=\"M8 78 H112 M14 56 H30 V78 H14 Z M38 46 H54 V78 H38 Z M62 34 H78 V78 H62 Z M86 22 H102 V78 H86 Z\"/><path class=\"d-l\" d=\"M12 42 L46 30 L70 18 M60 14 L72 17 L69 29\"/></svg>",
-   "titular": "La inflación de la eurozona sube al 4 % y el mercado espera que el BCE suba los tipos en diciembre",
-   "entradilla": "Eurostat sitúa los precios de octubre en su nivel más alto desde 2023, por la energía; el euríbor supera el 3,3 %, lo que encarece las hipotecas variables.",
+   "titular": "El BCE sube los tipos de interés al 2,75 % por tercera vez en 2026, por el encarecimiento de la energía",
+   "entradilla": "La subida de 0,25 puntos entra en vigor el 23 de diciembre y afecta a las hipotecas variables y al ahorro de las familias.",
    "parrafos": [
-    "El 4 de noviembre, [[Eurostat|eurostat]], la oficina europea de estadística, informó de que la [[inflación|inflacion]] en los países del euro fue del 4 % en octubre, dos décimas más que en septiembre (3,8 %) y el nivel más alto desde 2023. La energía, un 20,8 % más cara que hace un año, explica casi la mitad de esa cifra, y la subyacente, que la deja fuera, se mantiene en el 2,5 %. España, con un 4,9 % según el avance del INE, queda por encima de la media del euro. Detrás de la subida de la energía está, sobre todo, la guerra con Irán, que ha encarecido el petróleo.",
-    "Con unos precios que duplican el objetivo del [[Banco Central Europeo|bce]], del 2 %, los mercados dan por probable que suba los [[tipos de interés|tiposinteres]] en su reunión del 17 de diciembre; todavía no está decidido. A las familias les llega a través del [[euríbor|euribor]], que el viernes 20 subió al 3,372 % y sirve para calcular la cuota de muchas [[hipotecas|hipoteca]] variables: la media provisional de noviembre es del 3,300 %, frente al 2,217 % de hace un año. Subir los tipos ayuda a frenar los precios, pero también encarece los préstamos de personas y empresas."
+    "El jueves 17 de diciembre, el [[Banco Central Europeo|bce]] subió 25 puntos básicos sus tres [[tipos de interés|tiposinteres]] oficiales: el de depósito, el que más influye en el ahorro y los préstamos, queda en el 2,75 %; el de las operaciones principales, en el 2,90 %; y el de crédito marginal, en el 3,15 %. Los nuevos tipos entran en vigor el 23 de diciembre. Es la tercera subida de 2026. El banco explica que la perturbación energética que empezó en marzo ha resultado más persistente de lo previsto y quiere evitar que el encarecimiento de la energía se traslade al resto de los precios.",
+    "Para una familia, la decisión se nota sobre todo en el [[euríbor|euribor]], el índice que sirve para calcular la cuota de muchas [[hipotecas|hipoteca]] variables: si sube, la letra mensual se encarece, aunque los mercados ya esperaban esta subida. Los depósitos y las cuentas de ahorro, en cambio, pueden pagar algo más. El BCE sostiene que, hasta ahora, el efecto sobre la [[inflación|inflacion]] subyacente, la que deja fuera energía y alimentos, y sobre los salarios ha sido limitado: prevé un 2,4 % en 2026 y un 2,8 % en 2027. No promete más subidas: dependerán de la energía, la inflación subyacente y los salarios. Subir los tipos frena los precios, pero también encarece el crédito."
    ],
    "busqueda_imagenes": "inflación eurozona octubre 2026 Eurostat BCE",
    "fuentes": [
-    "Infobae (agencias)",
-    "Euronews",
-    "El Español",
-    "Moncloa.com",
+    "Banco Central Europeo",
     "Rankia",
     "Euribor.com.es",
-    "euribordiario.es",
-    "Economía Responsable"
+    "KCH FM",
+    "Informador"
    ],
    "publicada": "2026-11-06",
-   "actualizada": "2026-11-21",
-   "nota_actualizacion": "El euríbor subió el 20 de noviembre al 3,372 % y la media provisional de noviembre es del 3,300 %.",
+   "actualizada": "2026-12-18",
+   "nota_actualizacion": "El 17 de diciembre el BCE subió los tipos al 2,75 % (depósito), con efecto desde el 23 de diciembre.",
    "en": {
-    "titular": "Eurozone inflation rises to 4% and markets expect the ECB to raise rates in December",
-    "entradilla": "Eurostat puts October prices at their highest level since 2023, because of energy; the Euribor is above 3.3%, which makes variable-rate mortgages more expensive.",
+    "titular": "The ECB raises interest rates to 2.75% for the third time in 2026, because of more expensive energy",
+    "entradilla": "The 0.25-point rise takes effect on 23 December and affects variable-rate mortgages and families' savings.",
     "parrafos": [
-     "On 4 November, [[Eurostat|eurostat]], the European statistics office, reported that [[inflation|inflacion]] in the euro countries was 4% in October, two tenths more than in September (3.8%) and the highest level since 2023. Energy, 20.8% more expensive than a year ago, accounts for almost half of that figure, and core inflation, which leaves it out, stays at 2.5%. Spain, at 4.9% according to the INE flash estimate, is above the euro average. Behind the rise in energy is, above all, the war with Iran, which has made oil more expensive.",
-     "With prices at double the target of the [[European Central Bank|bce]], which is 2%, markets consider it likely that it will raise [[interest rates|tiposinteres]] at its meeting on 17 December; it has not yet been decided. It reaches families through the [[Euribor|euribor]], which on Friday 20 rose to 3.372% and is used to work out the payment on many variable-rate [[mortgages|hipoteca]]: the provisional November average is 3.300%, against 2.217% a year ago. Raising rates helps slow prices, but it also makes loans more expensive for people and companies."
+     "On Thursday 17 December, the [[European Central Bank|bce]] raised its three official [[interest rates|tiposinteres]] by 25 basis points: the deposit rate, the one that most affects savings and loans, is now 2.75%; the main refinancing rate, 2.90%; and the marginal lending rate, 3.15%. The new rates take effect on 23 December. It is the third rise of 2026. The bank explains that the energy shock that began in March has proved more persistent than expected, and it wants to stop dearer energy from spreading to other prices.",
+     "For a family, the decision is felt mainly through the [[Euribor|euribor]], the index used to work out the payment on many variable-rate [[mortgages|hipoteca]]: if it rises, the monthly payment goes up, although markets already expected this rise. Deposits and savings accounts, on the other hand, may pay a little more. The ECB argues that so far the effect on core [[inflation|inflacion]], which leaves out energy and food, and on wages has been limited: it forecasts 2.4% in 2026 and 2.8% in 2027. It promises no more rises: they will depend on energy, core inflation and wages. Raising rates slows prices, but it also makes credit more expensive."
     ],
-    "nota_actualizacion": "The Euribor rose to 3.372% on 20 November, and the provisional November average is 3.300%."
+    "nota_actualizacion": "On 17 December the ECB raised its deposit rate to 2.75%, effective 23 December."
    }
   },
   {
@@ -4346,9 +4345,9 @@
    }
   }
  },
- "edicion_en": "Thursday 17 December 2026",
+ "edicion_en": "Friday 18 December 2026",
  "destacada": {
-  "id": "andalucia-sin-ave-con-madrid-tras-urda",
-  "fecha": "2026-12-17"
+  "id": "inflacion-eurozona-4-octubre-bce-subida-tipos-diciembre-euribor",
+  "fecha": "2026-12-18"
  }
 }
