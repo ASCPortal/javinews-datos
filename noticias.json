@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18T07:30:00+01:00",
- "edicion": "Viernes 18 de diciembre de 2026",
+ "actualizado": "2026-12-19T07:30:00+01:00",
+ "edicion": "Sábado 19 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -267,7 +267,7 @@
    "entradilla": "Adif defiende que ha inspeccionado toda la línea; Moreno, Vox y varios alcaldes del PP piden garantías técnicas.",
    "parrafos": [
     "La línea de alta velocidad ([[AVE|ave]]) entre Madrid y Andalucía volvió a funcionar este jueves 17 de diciembre, tras unos 50 días cerrada por el choque de Urda del 28 de octubre. Según los medios, reabre con el 60 % de los trenes habituales. [[Adif|adif]], el gestor de las vías, asegura que ha hecho inspecciones y pruebas en todo el trayecto y una revisión completa del sistema de seguridad [[LZB|lzb]], y que reforzará el control de la vía cuando se recupere el tráfico. [[Renfe|renfe]], Iryo y Ouigo vuelven a ofrecer billetes. Las causas del accidente de Urda siguen sin confirmarse.",
-    "La reapertura llega con dudas. [[Juanma Moreno|moreno]] pide los certificados técnicos que avalen que es seguro y dice que la Junta aún no los tiene; según Infobae, Vox y alcaldes del PP también muestran su desconfianza y alguno la calificó de «temeridad». Las víctimas del accidente de [[Adamuz|adamuz]], donde otro choque dejó 46 muertos el 18 de enero, consideran que faltan garantías. El Gobierno en funciones quería reabrir antes de Navidad. Turismo Costa del Sol calculaba pérdidas de 185,6 millones de euros y 1.974 empleos en Málaga entre el 28 de octubre y el 13 de diciembre."
+    "La reapertura llega con dudas. [[Juanma Moreno|moreno]] pide los certificados técnicos que avalen que es seguro, dice que la Junta aún no los tiene y el 18 de diciembre lamentó que la renovación del sistema de seguridad LZB no llegue hasta casi 2028; según Infobae, Vox y alcaldes del PP también muestran su desconfianza y alguno la calificó de «temeridad». Las víctimas del accidente de [[Adamuz|adamuz]], donde otro choque dejó 46 muertos el 18 de enero, consideran que faltan garantías. El Gobierno en funciones quería reabrir antes de Navidad. Turismo Costa del Sol calculaba pérdidas de 185,6 millones de euros y 1.974 empleos en Málaga entre el 28 de octubre y el 13 de diciembre."
    ],
    "busqueda_imagenes": "alta velocidad Madrid Andalucía suspendida Urda",
    "fuentes": [
@@ -306,19 +306,22 @@
     "Democrata",
     "CLM24",
     "COPE",
-    "Infobae"
+    "Infobae",
+    "Infobae (EFE)",
+    "The Objective",
+    "Córdoba BN"
    ],
    "publicada": "2026-10-29",
-   "actualizada": "2026-12-17",
-   "nota_actualizacion": "El AVE a Andalucía reabrió el 17 de diciembre con el 60 % de los trenes; Moreno, Vox y alcaldes del PP piden garantías de seguridad.",
+   "actualizada": "2026-12-19",
+   "nota_actualizacion": "El 18 de diciembre Moreno lamentó que el sistema de seguridad LZB no se renueve hasta casi 2028 y siguió exigiendo los informes técnicos.",
    "en": {
     "titular": "The AVE between Madrid and Andalusia reopens after 50 days closed, with 60% of trains and criticism over safety",
     "entradilla": "Adif says it has inspected the whole line; Moreno, Vox and several PP mayors ask for technical guarantees.",
     "parrafos": [
      "The high-speed ([[AVE|ave]]) line between Madrid and Andalusia ran again on Thursday 17 December, after about 50 days closed because of the Urda crash of 28 October. According to the media, it reopens with 60% of the usual trains. [[Adif|adif]], the track manager, says it has carried out inspections and tests along the whole route and a full review of the [[LZB|lzb]] safety system, and that it will tighten checks on the track once traffic recovers. [[Renfe|renfe]], Iryo and Ouigo are selling tickets again. The causes of the Urda accident remain unconfirmed.",
-     "The reopening comes with doubts. [[Juanma Moreno|moreno]] asks for technical certificates showing it is safe and says the Junta does not yet have them; according to Infobae, Vox and PP mayors also voice distrust and one called it 'reckless'. Victims of the accident at [[Adamuz|adamuz]], where another collision left 46 dead on 18 January, believe guarantees are missing. The caretaker Government wanted to reopen before Christmas. Turismo Costa del Sol estimated losses of 185.6 million euros and 1,974 jobs in Málaga between 28 October and 13 December."
+     "The reopening comes with doubts. [[Juanma Moreno|moreno]] asks for technical certificates showing it is safe, says the Junta does not yet have them and on 18 December regretted that the renewal of the LZB safety system will not come until almost 2028; according to Infobae, Vox and PP mayors also voice distrust and one called it 'reckless'. Victims of the accident at [[Adamuz|adamuz]], where another collision left 46 dead on 18 January, believe guarantees are missing. The caretaker Government wanted to reopen before Christmas. Turismo Costa del Sol estimated losses of 185.6 million euros and 1,974 jobs in Málaga between 28 October and 13 December."
     ],
-    "nota_actualizacion": "The AVE to Andalusia reopened on 17 December with 60% of trains; Moreno, Vox and PP mayors ask for safety guarantees."
+    "nota_actualizacion": "On 18 December Moreno regretted that the LZB safety system will not be renewed until almost 2028 and kept demanding the technical reports."
    }
   },
   {
@@ -420,11 +423,11 @@
    "id": "gaza-un-alto-el-fuego-que-no-termina-de-llegar",
    "seccion": "int",
    "dibujo": "aid",
-   "titular": "Gaza: al menos tres muertos en dos ataques israelíes del lunes, entre ellos un trabajador de la UNRWA; el ejército dice que verifica el primero",
-   "entradilla": "El sábado, otro ataque mató a tres personas en una furgoneta que, según testigos, repartía comida; Israel dice que eran milicianos.",
+   "titular": "Gaza: Israel mata a dos adolescentes de 13 y 15 años en un ataque aéreo, y Sanidad cuenta 1.788 muertos desde la tregua",
+   "entradilla": "Según Sanidad de Gaza, controlada por Hamás, hay además 6.480 heridos desde octubre de 2025; el ejército israelí no se pronunció sobre este ataque.",
    "parrafos": [
-    "El miércoles 18 de noviembre, el ejército israelí inició una operación terrestre en el centro de Gaza, al oeste de la [[Línea Amarilla|lineaamarilla]], una zona de la que se retiró con el [[alto el fuego|altoelfuego]] de octubre de 2025. El jueves 19 anunció que la había terminado. Según los medios, es la primera acción de este tipo desde la tregua. Israel dice que buscaba desmantelar un túnel de [[Hamás|hamas]] que amenazaba a sus soldados y acusa a Hamás de haber violado antes el acuerdo; Hamás habla de «violación flagrante». Muchas familias, la mayoría ya desplazadas varias veces desde 2023, huyeron y el jueves volvieron a revisar sus casas, aunque seguían oyéndose disparos.",
-    "El sábado 21, un ataque israelí mató a tres personas en una furgoneta; según testigos, iba a repartir comida a familias desplazadas, y el ejército afirma que eran milicianos de la [[Yihad Islámica|yihadislamica]] que se hacían pasar por trabajadores humanitarios: las versiones no coinciden. El lunes 23 murieron al menos tres personas en dos ataques: Adel al-Helo, empleado de la UNRWA, la agencia de la ONU para los refugiados palestinos, abría un pozo de agua en el campo de Yabalia, y otro ataque contra un coche mató a dos personas. El ejército dijo que verificaba el primero. Sanidad de [[Gaza|gaza]], que controla Hamás, contaba el domingo 1.675 muertos desde la tregua."
+    "El alto el fuego de octubre de 2025 sigue vigente sobre el papel, pero los ataques continúan. El viernes 18 de diciembre, un ataque aéreo israelí en el este de la ciudad de [[Gaza|gaza]] mató a dos adolescentes palestinos, de 13 y 15 años, según un funcionario de Sanidad citado por EFE; un tercer hombre murió a causa de las heridas de otro ataque. Según EFE, el ejército israelí no se pronunció sobre este ataque. Las cifras de Sanidad, que controla [[Hamás|hamas]], no se han verificado de forma independiente.",
+    "Sanidad contabiliza 1.788 muertos y 6.480 heridos desde que entró en vigor la tregua. En noviembre, el ejército israelí lanzó una operación terrestre al oeste de la [[Línea Amarilla|lineaamarilla]], una zona de la que se retiró con el [[alto el fuego|altoelfuego]]; dijo que buscaba destruir un túnel de Hamás y acusó al grupo de haber violado antes el acuerdo, mientras Hamás habló de «violación flagrante». Muchas familias, desplazadas varias veces desde 2023, huyeron de la zona. El 23 de noviembre murió en otro ataque Adel al-Helo, empleado de la UNRWA, la agencia de la ONU para los refugiados palestinos."
    ],
    "busqueda_imagenes": "Gaza ayuda humanitaria",
    "fuentes": [
@@ -467,19 +470,21 @@
     "Reuters",
     "Hoy Tamaulipas",
     "Herqles",
-    "Enlace Judío (ejército israelí)"
+    "Enlace Judío (ejército israelí)",
+    "Noticias SIN",
+    "KCH FM"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-11-24",
-   "nota_actualizacion": "El 23 de noviembre al menos tres personas murieron en dos ataques israelíes en Gaza, entre ellas un trabajador de la UNRWA; el ejército dice que verifica el primero.",
+   "actualizada": "2026-12-19",
+   "nota_actualizacion": "El 18 de diciembre un ataque israelí mató a dos adolescentes en Gaza; Sanidad cuenta 1.788 muertos desde la tregua.",
    "en": {
-    "titular": "Gaza: at least three dead in two Israeli strikes on Monday, including a UNRWA worker; the army says it is checking the first",
-    "entradilla": "On Saturday, another strike killed three people in a van that, according to witnesses, was delivering food; Israel says they were militants.",
+    "titular": "Gaza: Israel kills two teenagers aged 13 and 15 in an air strike, and health officials count 1,788 dead since the truce",
+    "entradilla": "According to Gaza's Hamas-run health ministry, a further 6,480 people have been wounded since October 2025; the Israeli army did not comment on this strike.",
     "parrafos": [
-     "On Wednesday 18 November, the Israeli army began a ground operation in central Gaza, west of the [[Yellow Line|lineaamarilla]], an area it withdrew from under the October 2025 [[ceasefire|altoelfuego]]. On Thursday 19 it announced it had finished. According to the media, it is the first action of this kind since the truce. Israel says it aimed to dismantle a [[Hamas|hamas]] tunnel that threatened its soldiers and accuses Hamas of having broken the agreement first; Hamas speaks of a 'flagrant violation'. Many families, most of them already displaced several times since 2023, fled and on Thursday went back to check their homes, although gunfire could still be heard.",
-     "On Saturday 21, an Israeli strike killed three people in a van; according to witnesses, it was on its way to hand out food to displaced families, and the army says they were [[Islamic Jihad|yihadislamica]] militants posing as humanitarian workers: the accounts do not match. On Monday 23, at least three people died in two strikes: Adel al-Helo, an employee of UNRWA, the UN agency for Palestinian refugees, was opening a water well in the Jabalia camp, and another strike on a car killed two people. The army said it was checking the first. Health officials in [[Gaza|gaza]], where Hamas is in control, counted 1,675 dead since the truce on Sunday."
+     "The October 2025 ceasefire is still in force on paper, but the attacks go on. On Friday 18 December, an Israeli air strike in the east of [[Gaza|gaza]] city killed two Palestinian teenagers, aged 13 and 15, according to a health official quoted by EFE; a third man died of wounds from another strike. According to EFE, the Israeli army did not comment on this strike. The figures from the health ministry, which [[Hamas|hamas]] controls, have not been independently verified.",
+     "The ministry counts 1,788 dead and 6,480 wounded since the truce took effect. In November, the Israeli army launched a ground operation west of the [[Yellow Line|lineaamarilla]], an area it withdrew from under the [[ceasefire|altoelfuego]]; it said it aimed to destroy a Hamas tunnel and accused the group of having broken the agreement first, while Hamas spoke of a 'flagrant violation'. Many families, displaced several times since 2023, fled the area. On 23 November Adel al-Helo, an employee of UNRWA, the UN agency for Palestinian refugees, died in another strike."
     ],
-    "nota_actualizacion": "On 23 November at least three people died in two Israeli strikes in Gaza, including a UNRWA worker; the army says it is checking the first."
+    "nota_actualizacion": "On 18 December an Israeli strike killed two teenagers in Gaza; health officials count 1,788 dead since the truce."
    }
   },
   {
@@ -811,35 +816,34 @@
    }
   },
   {
-   "id": "bruselas-prevision-otono-espana-crecimiento-26-inflacion-39",
+   "id": "banco-espana-proyecciones-diciembre-2026-pib-paro-deficit",
    "seccion": "eco",
-   "dibujo": "eu",
-   "titular": "Bruselas eleva al 2,6 % el crecimiento previsto para España en 2026, pero dispara la inflación al 3,9 %",
-   "entradilla": "La Comisión Europea espera que el paro baje al 9,9 % este año; el encarecimiento de la energía explica sobre todo la subida de los precios.",
+   "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><rect class=\"d-b\" x=\"14\" y=\"56\" width=\"16\" height=\"22\"/><rect class=\"d-b\" x=\"38\" y=\"46\" width=\"16\" height=\"32\"/><rect class=\"d-a\" x=\"62\" y=\"34\" width=\"16\" height=\"44\"/><rect class=\"d-a\" x=\"86\" y=\"22\" width=\"16\" height=\"56\"/><path class=\"d-l\" d=\"M8 78 H112 M14 56 H30 V78 H14 Z M38 46 H54 V78 H38 Z M62 34 H78 V78 H62 Z M86 22 H102 V78 H86 Z\"/><path class=\"d-l\" d=\"M12 42 L46 30 L70 18 M60 14 L72 17 L69 29\"/></svg>",
+   "titular": "El Banco de España mantiene el crecimiento en el 2,6 % para 2026, rebaja la inflación y prevé que el paro siga por encima del 10 %",
+   "entradilla": "Sus proyecciones del 18 de diciembre estiman un PIB del 2,2 % en 2027 y un déficit público del 2,7 % este año.",
    "parrafos": [
-    "El martes 17 de noviembre, la [[Comisión Europea|comisioneuropea]] publicó sus previsiones económicas de otoño. Para España calcula que el [[PIB|pib]] crecerá un 2,6 % en 2026, dos décimas más que en su previsión de primavera, y más del doble que la zona euro, que crecería un 1,2 %. Es una buena noticia para una familia, porque una economía que crece suele crear más empleo y más ingresos. Pero son previsiones, no datos: dependen de cómo evolucionen la guerra con Irán, la energía y el comercio mundial, y pueden cambiar.",
-    "El lado malo son los precios: Bruselas prevé una [[inflación|inflacion]] media del 3,9 % este año, nueve décimas más que en primavera y por encima del 2,7 % de 2025, sobre todo por la energía, que poco a poco encarece también los alimentos y otros productos. El paro bajaría del 10,5 % de 2025 al 9,9 % este año, aunque seguiría siendo el segundo más alto de la UE, tras Finlandia. A una familia le llega con una cesta de la compra y unas facturas más caras, y con un [[euríbor|euribor]] en torno al 3,3 %, que encarece las hipotecas variables."
+    "El viernes 18 de diciembre, el [[Banco de España|bancodeespana]] publicó sus proyecciones macroeconómicas, es decir, su cálculo de cómo evolucionará la economía. Mantiene que el [[PIB|pib]] crecerá un 2,6 % en 2026 y un 2,2 % en 2027, igual que en octubre. Es una buena noticia para una familia, porque una economía que crece suele crear empleo. Pero son previsiones, no datos: dependen de la energía, de la guerra en Oriente Próximo y del comercio mundial, y pueden cambiar. Según la prensa, el [[déficit público|deficit]] subirá al 2,7 % del PIB en 2026 y bajaría al 2,3 % en 2027.",
+    "Los precios dan algo de alivio: según el IPC, la [[inflación|inflacion]] media sería del 3,6 % en 2026 y del 3,1 % en 2027, dos y cinco décimas menos que en la previsión de octubre. Según los medios, la rebaja de 2027 se debe sobre todo a la energía y a la prórroga de los descuentos al transporte público durante todo ese año. El empleo, en cambio, empeora: la [[tasa de paro|tasaparo]] sería del 10,2 % en 2026 y solo bajaría al 10,1 % en 2027, en parte porque hay más gente buscando trabajo. Para una familia, precios algo más contenidos, pero un mercado laboral que mejora despacio."
    ],
-   "busqueda_imagenes": "Comisión Europea previsiones otoño España economía",
+   "busqueda_imagenes": "Banco de España proyecciones macroeconómicas diciembre 2026",
    "fuentes": [
-    "Infobae",
-    "Euronews",
-    "ON Economía",
-    "Que!",
-    "Moncloa.com",
-    "Forbes España",
-    "Euribor.com.es",
-    "Rankia"
+    "Madrid Actual",
+    "idealista/news",
+    "Press Digital",
+    "NX Noticias",
+    "The Objective",
+    "COPE",
+    "ON Economía"
    ],
-   "publicada": "2026-11-18",
+   "publicada": "2026-12-19",
    "actualizada": null,
    "nota_actualizacion": null,
    "en": {
-    "titular": "Brussels raises Spain's 2026 growth forecast to 2.6%, but pushes inflation up to 3.9%",
-    "entradilla": "The European Commission expects unemployment to fall to 9.9% this year; the rising cost of energy is the main reason prices are going up.",
+    "titular": "Bank of Spain keeps 2026 growth at 2.6%, lowers its inflation forecast and expects unemployment to stay above 10%",
+    "entradilla": "Its 18 December projections put GDP growth at 2.2% in 2027 and the public deficit at 2.7% this year.",
     "parrafos": [
-     "On Tuesday 17 November, the [[European Commission|comisioneuropea]] published its autumn economic forecasts. For Spain it calculates that [[GDP|pib]] will grow by 2.6% in 2026, two tenths more than in its spring forecast, and more than double the euro area, which would grow by 1.2%. It is good news for a family, because an economy that grows tends to create more jobs and more income. But these are forecasts, not data: they depend on how the war with Iran, energy and world trade develop, and they can change.",
-     "The downside is prices: Brussels forecasts average [[inflation|inflacion]] of 3.9% this year, nine tenths more than in spring and above the 2.7% of 2025, mainly because of energy, which is gradually making food and other goods dearer too. Unemployment would fall from 10.5% in 2025 to 9.9% this year, although it would still be the second highest in the EU, after Finland. For a family it means a dearer shopping basket and dearer bills, and a [[Euribor|euribor]] of around 3.3%, which makes variable-rate mortgages more expensive."
+     "On Friday 18 December, the [[Bank of Spain|bancodeespana]] published its macroeconomic projections, that is, its estimate of how the economy will develop. It keeps its forecast that [[GDP|pib]] will grow by 2.6% in 2026 and 2.2% in 2027, the same as in October. It is good news for a family, because an economy that grows tends to create jobs. But these are forecasts, not data: they depend on energy, the war in the Middle East and world trade, and they can change. According to the press, the [[public deficit|deficit]] will rise to 2.7% of GDP in 2026 and would fall to 2.3% in 2027.",
+     "Prices bring some relief: according to the CPI, average [[inflation|inflacion]] would be 3.6% in 2026 and 3.1% in 2027, two and five tenths lower than in the October forecast. According to the media, the 2027 cut is mainly down to energy and to the extension of public transport discounts throughout that year. Jobs, by contrast, look worse: the [[unemployment rate|tasaparo]] would be 10.2% in 2026 and would only fall to 10.1% in 2027, partly because more people are looking for work. For a family, prices a little more contained, but a labour market that improves slowly."
     ],
     "nota_actualizacion": null
    }
@@ -913,10 +917,10 @@
    "seccion": "es",
    "dibujo": "ballot",
    "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
-   "entradilla": "Feijóo y Abascal aceleran las negociaciones; la Junta Electoral rechazó los recursos de Vox sobre el voto exterior y la investidura no llegaría hasta después de Reyes.",
+   "entradilla": "PP y Vox negocian un pacto de gobierno antes de que se constituyan las Cortes el 23 de diciembre; el Gobierno en funciones les envió 2.200 páginas para el traspaso de poderes.",
    "parrafos": [
     "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras pueden variar algo: el 12 de diciembre la Junta Electoral Central rechazó los recursos de Vox sobre el voto desde el extranjero y ordenó proclamar a los electos. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
-    "Según los medios, PP y Vox suman entre 184 y 186 escaños, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. El Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente. Feijóo y Abascal abrieron la negociación el 2 de diciembre; la inmigración es el principal escollo y Vox reclama la [[prioridad nacional|prioridadnacional]]. Según EFE, aceleran las conversaciones y esperan cerrar algún acuerdo esta semana, antes del 23, cuando se constituyen las nuevas Cortes; aún no han decidido si habrá coalición. Feijóo ve «muy difícil» una [[investidura|investidura]] antes de Reyes."
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. El Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]] hasta que tome posesión el nuevo presidente. Feijóo y Abascal abrieron la negociación el 2 de diciembre; la inmigración es el principal escollo y Vox reclama la [[prioridad nacional|prioridadnacional]]. Según EFE, esperan cerrar algún acuerdo antes del 23, cuando se constituyen las nuevas Cortes; aún no han decidido si habrá coalición. El Gobierno en funciones ha enviado a PP y Vox 2.200 páginas de documentación para el traspaso de poderes, aunque sin los informes del CNI, el servicio de inteligencia. Feijóo ve «muy difícil» una [[investidura|investidura]] antes de Reyes."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -949,16 +953,16 @@
     "EFE"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-12-13",
-   "nota_actualizacion": "El 12 de diciembre la Junta Electoral Central rechazó los recursos de Vox sobre el voto exterior; PP y Vox aceleran su negociación.",
+   "actualizada": "2026-12-19",
+   "nota_actualizacion": "El Gobierno en funciones envió a PP y Vox 2.200 páginas para el traspaso de poderes; las nuevas Cortes se constituyen el 23 de diciembre.",
    "en": {
     "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
-    "entradilla": "Feijóo and Abascal are speeding up talks; the Electoral Board rejected Vox's appeals over the vote from abroad and the investiture would not come until after Epiphany.",
+    "entradilla": "PP and Vox are negotiating a government deal before the new Cortes are constituted on 23 December; the caretaker Government sent them 2,200 pages for the handover of power.",
     "parrafos": [
      "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The figures may change slightly: on 12 December the Central Electoral Board rejected Vox's appeals over the vote from abroad and ordered the winners to be proclaimed. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
-     "According to the media, PP and Vox together have between 184 and 186 seats, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. Sánchez's Government stays [[caretaker|gobiernoenfunciones]] until the new prime minister takes office. Feijóo and Abascal opened talks on 2 December; immigration is the main stumbling block and Vox demands '[[national priority|prioridadnacional]]'. According to EFE, they are speeding up the talks and hope to close some agreement this week, before the 23rd, when the new Cortes are constituted; they have not yet decided whether there will be a coalition. Feijóo sees an [[investiture|investidura]] before Epiphany as 'very difficult'."
+     "According to the media, PP and Vox together have between 184 and 186 seats, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. Sánchez's Government stays [[caretaker|gobiernoenfunciones]] until the new prime minister takes office. Feijóo and Abascal opened talks on 2 December; immigration is the main stumbling block and Vox demands '[[national priority|prioridadnacional]]'. According to EFE, they hope to close some agreement before the 23rd, when the new Cortes are constituted; they have not yet decided whether there will be a coalition. The caretaker Government has sent PP and Vox 2,200 pages of documents for the handover of power, although without the reports of the CNI, the intelligence service. Feijóo sees an [[investiture|investidura]] before Epiphany as 'very difficult'."
     ],
-    "nota_actualizacion": "On 12 December the Central Electoral Board rejected Vox's appeals over the vote from abroad; PP and Vox are speeding up their talks."
+    "nota_actualizacion": "The caretaker Government sent PP and Vox 2,200 pages for the handover of power; the new Cortes are constituted on 23 December."
    }
   },
   {
@@ -4343,11 +4347,29 @@
     "n": "public job offer",
     "x": "The list of permanent posts an administration commits to filling through competitive exams, here in the public health service."
    }
+  },
+  "bancodeespana": {
+   "t": "palabra",
+   "n": "Banco de España",
+   "x": "El banco central de España: vigila los bancos y publica previsiones sobre cómo irá la economía. No es lo mismo que el Gobierno.",
+   "en": {
+    "n": "Bank of Spain",
+    "x": "Spain's central bank: it supervises the banks and publishes forecasts on how the economy will do. It is not the same thing as the Government."
+   }
+  },
+  "deficit": {
+   "t": "palabra",
+   "n": "Déficit público",
+   "x": "Lo que el Estado gasta de más sobre lo que ingresa en un año. Para cubrirlo, tiene que pedir dinero prestado.",
+   "en": {
+    "n": "Public deficit",
+    "x": "The amount by which the State spends more than it takes in during a year. To cover it, it has to borrow money."
+   }
   }
  },
- "edicion_en": "Friday 18 December 2026",
+ "edicion_en": "Saturday 19 December 2026",
  "destacada": {
-  "id": "inflacion-eurozona-4-octubre-bce-subida-tipos-diciembre-euribor",
-  "fecha": "2026-12-18"
+  "id": "arranca-campana-29n-cis-psoe-40db-pp",
+  "fecha": "2026-12-19"
  }
 }
