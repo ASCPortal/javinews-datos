@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-19T07:30:00+01:00",
- "edicion": "Sábado 19 de diciembre de 2026",
+ "actualizado": "2026-12-21T07:30:00+01:00",
+ "edicion": "Lunes 21 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -328,95 +328,38 @@
    "id": "ormuz-el-estrecho-que-hace-temblar-al-mundo",
    "seccion": "int",
    "dibujo": "tanker",
-   "titular": "Ormuz: Irán afirma que tres petroleros chocaron con minas y que derribó un dron de EE. UU., sin confirmación independiente",
-   "entradilla": "Su autoridad del estrecho prohibirá el paso a buques con escala en Israel desde el 1 de enero de 2027; las negociaciones de paz siguen estancadas.",
+   "titular": "Ormuz: dos buques arden tras ser alcanzados por proyectiles; Irán dice que chocaron con minas",
+   "entradilla": "La agencia británica UKMTO no atribuye el ataque a nadie y no informa de heridos; las negociaciones de paz siguen estancadas.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "El jueves 17, la Guardia Revolucionaria y el Ejército iraníes afirmaron que tres petroleros sufrieron explosiones e incendios al este del estrecho y que derribaron un dron estadounidense cerca de la isla de Qeshm; la agencia EFE dice que no ha podido verificarlo de forma independiente. La agencia británica UKMTO cuenta al menos 16 incidentes marítimos en diciembre, diez en Ormuz y sus alrededores. El 10 de diciembre, la autoridad iraní de Ormuz anunció que, desde el 1 de enero de 2027 y durante 24 meses, no podrán cruzarlo los buques que hagan escala en puertos israelíes. Según EFE, las negociaciones de paz siguen estancadas."
+    "El domingo 20 de diciembre, dos buques se incendiaron al navegar por el estrecho tras ser alcanzados por proyectiles, según la agencia británica UKMTO, que no señaló a ningún responsable y dijo que no hubo heridos ni daño ambiental. La Armada iraní sostiene que los barcos chocaron con minas navales en la zona restringida al este del estrecho. Tres días antes, Irán había afirmado que tres petroleros sufrieron explosiones y que derribó un dron estadounidense, algo que EFE no pudo verificar. El 10 de diciembre, la autoridad iraní de Ormuz anunció que, desde el 1 de enero de 2027 y durante 24 meses, no podrán cruzarlo los buques que hagan escala en puertos israelíes. Según EFE, las negociaciones de paz siguen estancadas."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
+    "AFP",
+    "UKMTO",
+    "EFE",
+    "Unitel",
+    "Teleprensa",
+    "El Diario Alerta",
     "Cadena 3",
     "Todonea",
     "Audacy",
     "Euronews",
     "Infobae",
-    "Moncloa.com",
-    "Emol",
-    "El Debate",
-    "El Universal (Colombia)",
-    "CNN en Español",
-    "Democracy Now",
-    "France 24",
-    "Infobae (agencias)",
-    "Total News Agency",
-    "El Destape",
-    "Resumen Latinoamericano",
-    "CENTCOM",
-    "ABC Color",
-    "Proceso",
-    "NX Noticias",
-    "Al Jazeera",
-    "Times Live",
-    "The Hill",
-    "Herqles",
-    "El Imparcial",
-    "Prensa Latina",
-    "CGTN",
-    "Deia",
-    "Diario Libre",
-    "El Heraldo (Colombia)",
-    "Expansión",
-    "La Jornada",
-    "Quartz en español",
-    "Infobae (EFE)",
-    "Democrata",
-    "UKMTO",
-    "Reuters",
-    "ABC News",
-    "Telemundo",
-    "Informador",
-    "La Patilla",
-    "PanAm Post (EFE)",
-    "Libertad Digital",
-    "Yahoo Noticias",
-    "Diario Las Américas",
-    "ANI",
-    "Tehran Times",
-    "The New Arab",
-    "El Tiempo",
-    "teleSUR",
-    "Primicias",
-    "Perfil",
-    "Bloomberg",
-    "Diario Panorama",
-    "n.com.do",
-    "Milenio",
-    "Noticias de Navarra",
-    "Estrella Digital",
-    "N+",
-    "Centcom",
-    "Metro Puerto Rico",
-    "La Jornada (Centcom)",
-    "The Objective",
-    "La Hora (EFE)",
-    "KCH FM",
-    "El Comercio (Perú)",
-    "UKMTO (14 dic)",
-    "Infobae (EFE)",
-    "Prensa Latina"
+    "Moncloa.com"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-18",
-   "nota_actualizacion": "El 17 de diciembre Irán afirmó que tres petroleros chocaron con minas y que derribó un dron de EE. UU.; EFE no pudo verificarlo.",
+   "actualizada": "2026-12-21",
+   "nota_actualizacion": "El 20 de diciembre dos buques se incendiaron tras ser alcanzados por proyectiles; Irán atribuye los incendios a minas.",
    "en": {
-    "titular": "Hormuz: Iran claims three tankers hit mines and that it shot down a US drone, with no independent confirmation",
-    "entradilla": "Its strait authority will bar ships calling at Israel from 1 January 2027; peace talks remain stalled.",
+    "titular": "Hormuz: two ships catch fire after being hit by projectiles; Iran says they struck mines",
+    "entradilla": "Britain's UKMTO agency does not name anyone responsible and reports no injuries; peace talks remain stalled.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "On Thursday 17, Iran's Revolutionary Guard and army said three tankers suffered explosions and fires east of the strait and that they shot down a US drone near Qeshm island; the news agency EFE says it could not verify this independently. The British agency UKMTO counts at least 16 maritime incidents in December, ten in and around Hormuz. On 10 December, Iran's Hormuz authority announced that, from 1 January 2027 and for 24 months, ships calling at Israeli ports will not be allowed through. According to EFE, peace talks remain stalled."
+     "On Sunday 20 December, two ships caught fire while sailing through the strait after being hit by projectiles, according to the British agency UKMTO, which did not name anyone responsible and said there were no injuries or environmental damage. The Iranian navy says the vessels struck naval mines in the restricted zone east of the strait. Three days earlier, Iran had claimed that three tankers suffered explosions and that it shot down a US drone, which EFE could not verify. On 10 December, Iran's Hormuz authority announced that, from 1 January 2027 and for 24 months, ships calling at Israeli ports will not be allowed through. According to EFE, peace talks remain stalled."
     ],
-    "nota_actualizacion": "On 17 December Iran said three tankers hit mines and that it shot down a US drone; EFE could not verify it."
+    "nota_actualizacion": "On 20 December two ships caught fire after being hit by projectiles; Iran blames mines."
    }
   },
   {
@@ -969,53 +912,34 @@
    "id": "barca-lider-madrid-gana-liga-clasico-25-octubre",
    "seccion": "dep",
    "dibujo": "wembley",
-   "titular": "El Madrid golea 5-0 al Osasuna y se queda a ocho puntos del Barça, líder de LaLiga",
-   "entradilla": "Mbappé abrió el marcador de penalti y Bernardo Silva, Güler, Vinícius y Espí completaron la goleada en el Bernabéu.",
+   "titular": "El Barça gana 3-0 a la Real Sociedad con diez y el Madrid 3-0 al Deportivo: el líder cierra 2026 con ocho puntos de ventaja",
+   "entradilla": "Raphinha marcó dos goles en cinco minutos y Mbappé otros dos en Riazor, el día de su 28.º cumpleaños.",
    "parrafos": [
     "El Real Madrid ganó 1-2 al Barcelona el domingo 25 de octubre en el Camp Nou, en el primer [[Clásico|clasico]] de la temporada, con dos goles de [[Kylian Mbappé|mbappe]]. Raphinha había empatado para el Barça. El Madrid jugó sin Vinícius, sancionado con cuatro partidos, y el Barcelona perdió así su primer partido de Liga tras nueve victorias seguidas. Una semana después, el Barça goleó 6-1 al Alavés y recuperó el liderato. El 5 de diciembre ganó 4-1 al Celta; al día siguiente el Madrid empató 1-1 en San Mamés, con diez jugadores desde la expulsión de Tchouaméni.",
-    "En la [[Champions League|champions]], el martes 8 el Barça venció 2-1 al Manchester City y el miércoles 9 el Madrid ganó 4-2 en casa del Arsenal, con lo que aseguró su pase a octavos. El sábado 12, el Barcelona goleó 0-6 al Málaga, colista, y llegó a 48 puntos. El domingo 13, el Madrid respondió en el Bernabéu con un 5-0 al Osasuna: Mbappé marcó de penalti y después anotaron Bernardo Silva, Arda Güler, Vinícius Júnior y Carlos Espí. Fue también la vuelta de Ferland Mendy tras casi siete meses lesionado. Con 40 puntos, el Madrid está a ocho del líder de [[LaLiga|laliga]], aunque con un partido menos."
+    "En la [[Champions League|champions]], el martes 8 el Barça venció 2-1 al Manchester City y el miércoles 9 el Madrid ganó 4-2 en casa del Arsenal, con lo que aseguró su pase a octavos. El sábado 19, el Barcelona ganó 3-0 a la Real Sociedad pese a jugar con diez desde la expulsión de Gerard Martín en el minuto 38: Raphinha marcó dos goles en los primeros cinco minutos y Cancelo cerró el marcador, y los azulgranas llegaron a 51 puntos, once más que el Madrid. El domingo 20, el Madrid ganó 0-3 en Riazor al Deportivo, con dos goles de Mbappé, uno de penalti, y otro de Bellingham, y se puso con 43 puntos, a ocho del líder de [[LaLiga|laliga]]."
    ],
    "busqueda_imagenes": "Atlético Barcelona Fermín López Metropolitano jornada 12",
    "fuentes": [
-    "ESPN",
-    "El Financiero",
-    "Clarosports",
-    "El Heraldo (Colombia)",
-    "El Espectador",
-    "Ámbito",
-    "Teleamazonas",
-    "Unitel",
-    "Marpensa TV",
-    "El Periódico de Ceuta",
-    "Emisoras Unidas",
-    "Bolavip",
-    "Diario Libre",
-    "Eurosport",
-    "TUDN",
-    "RPP",
+    "Al Jazeera",
+    "COPE",
+    "Estrella Digital",
     "Yahoo Sports",
-    "EFE",
-    "BioBioChile",
-    "El Desmarque",
-    "El Folio",
-    "La Nación",
-    "Milenio",
-    "beIN Sports",
+    "ESPN Deportes",
+    "ABC Noticias (EFE)",
     "VAVEL",
-    "ESPN (crónica Real Madrid-Osasuna)",
-    "Eurosport (Real Madrid-Osasuna)"
+    "Eurosport"
    ],
    "publicada": "2026-10-19",
-   "actualizada": "2026-12-14",
-   "nota_actualizacion": "El 13 de diciembre el Madrid ganó 5-0 al Osasuna y recortó a ocho puntos la ventaja del Barça.",
+   "actualizada": "2026-12-21",
+   "nota_actualizacion": "El Barça ganó 3-0 a la Real Sociedad (51 puntos) y el Madrid 0-3 en Riazor (43): el líder cierra el año con ocho puntos de ventaja.",
    "en": {
-    "titular": "Madrid thrash Osasuna 5-0 and move within eight points of LaLiga leaders Barça",
-    "entradilla": "Mbappé opened the scoring from the penalty spot and Bernardo Silva, Güler, Vinícius and Espí completed the rout at the Bernabéu.",
+    "titular": "Barça beat Real Sociedad 3-0 with ten men and Madrid win 3-0 at Deportivo: the leaders end 2026 eight points clear",
+    "entradilla": "Raphinha scored twice in five minutes and Mbappé twice at Riazor, on his 28th birthday.",
     "parrafos": [
      "Real Madrid won 2-1 away at Barcelona on Sunday 25 October, at the Camp Nou, in the first [[Clásico|clasico]] of the season, with two goals from [[Kylian Mbappé|mbappe]]. Raphinha had levelled for Barça. Madrid played without Vinícius, who is banned for four matches, and Barcelona thus lost their first league match after nine wins in a row. A week later, Barça thrashed Alavés 6-1 and regained the lead. On 5 December they beat Celta 4-1; the next day Madrid drew 1-1 at San Mamés, with ten men after Tchouaméni was sent off.",
-     "In the [[Champions League|champions]], Barça beat Manchester City 2-1 on Tuesday 8 and on Wednesday 9 Madrid won 4-2 at Arsenal, securing their place in the round of 16. On Saturday 12, Barcelona thrashed bottom side Málaga 6-0 to reach 48 points. On Sunday 13, Madrid answered at the Bernabéu with a 5-0 win over Osasuna: Mbappé scored from the penalty spot, followed by Bernardo Silva, Arda Güler, Vinícius Júnior and Carlos Espí. It was also the return of Ferland Mendy after almost seven months injured. On 40 points, Madrid are eight behind the leaders in [[LaLiga|laliga]], although with a game in hand."
+     "In the [[Champions League|champions]], Barça beat Manchester City 2-1 on Tuesday 8 and on Wednesday 9 Madrid won 4-2 at Arsenal, securing their place in the round of 16. On Saturday 19, Barcelona beat Real Sociedad 3-0 despite playing with ten men after Gerard Martín was sent off in the 38th minute: Raphinha scored twice in the first five minutes and Cancelo added the last goal, taking the Catalans to 51 points, eleven more than Madrid. On Sunday 20, Madrid won 3-0 at Deportivo's Riazor, with two goals from Mbappé, one from the penalty spot, and another from Bellingham, moving to 43 points, eight behind the leaders in [[LaLiga|laliga]]."
     ],
-    "nota_actualizacion": "On 13 December Madrid beat Osasuna 5-0 and cut Barça's lead to eight points."
+    "nota_actualizacion": "Barça beat Real Sociedad 3-0 (51 points) and Madrid won 3-0 at Riazor (43): the leaders end the year eight points clear."
    }
   },
   {
@@ -4367,9 +4291,9 @@
    }
   }
  },
- "edicion_en": "Saturday 19 December 2026",
+ "edicion_en": "Monday 21 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-19"
+  "fecha": "2026-12-21"
  }
 }
