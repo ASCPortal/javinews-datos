@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-22T07:30:00+01:00",
- "edicion": "Martes 22 de diciembre de 2026",
+ "actualizado": "2026-12-23T07:30:00+01:00",
+ "edicion": "Miércoles 23 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -225,11 +225,11 @@
    "id": "moreno-presupuesto-andalucia-2027-54716-millones",
    "seccion": "and",
    "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><ellipse class=\"d-y\" cx=\"32\" cy=\"74\" rx=\"20\" ry=\"7\"/><ellipse class=\"d-y\" cx=\"32\" cy=\"64\" rx=\"20\" ry=\"7\"/><ellipse class=\"d-y\" cx=\"32\" cy=\"54\" rx=\"20\" ry=\"7\"/><ellipse class=\"d-l\" cx=\"32\" cy=\"74\" rx=\"20\" ry=\"7\"/><ellipse class=\"d-l\" cx=\"32\" cy=\"64\" rx=\"20\" ry=\"7\"/><ellipse class=\"d-l\" cx=\"32\" cy=\"54\" rx=\"20\" ry=\"7\"/><text class=\"d-i\" x=\"26\" y=\"58\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"bold\">€</text><path class=\"d-a\" d=\"M62 38 L88 22 L114 38 Z\"/><rect class=\"d-b\" x=\"64\" y=\"38\" width=\"48\" height=\"6\"/><rect class=\"d-w\" x=\"68\" y=\"46\" width=\"7\" height=\"24\"/><rect class=\"d-w\" x=\"81\" y=\"46\" width=\"7\" height=\"24\"/><rect class=\"d-w\" x=\"94\" y=\"46\" width=\"7\" height=\"24\"/><rect class=\"d-a\" x=\"62\" y=\"70\" width=\"52\" height=\"7\"/><path class=\"d-l\" d=\"M62 38 L88 22 L114 38 Z M62 70 H114\"/></svg>",
-   "titular": "El Parlamento andaluz supera el debate de totalidad del presupuesto de 54.716 millones para 2027, el primero pactado con Vox, con la oposición ausente",
-   "entradilla": "PP y Vox rechazaron las tres enmiendas de la oposición, cuyos diputados dejaron vacíos sus escaños por la huelga general; el proyecto sigue ahora en comisión.",
+   "titular": "El Parlamento andaluz aprueba el presupuesto de 54.716 millones para 2027, el primero pactado por PP y Vox, con el rechazo de la oposición",
+   "entradilla": "PP y Vox, con 68 diputados, lo aprobaron el 22 de diciembre; entra en vigor el 1 de enero y el PP aceptó una sola enmienda de la oposición.",
    "parrafos": [
-    "El viernes 30 de octubre, el Consejo de Gobierno de la [[Junta de Andalucía|junta]] aprobó el proyecto de [[presupuesto|presupuesto]] para 2027: 54.716 millones de euros, la cifra más alta de su historia y un 6 % más que los 51.597 millones de este año. Es el primero que se pacta con [[Vox|vox]] y el octavo que presenta [[Juanma Moreno|moreno]]. Estaba previsto aprobarlo el 28, pero se aplazó tras el accidente de tren de Urda. El miércoles 11, día de la huelga general, el Parlamento debatió el proyecto: PSOE, Por Andalucía y Adelante Andalucía, con 41 diputados, no acudieron para apoyar el paro, y PP y Vox rechazaron las tres enmiendas de totalidad de la oposición.",
-    "Según la Junta, dos de cada tres euros, unos 35.246 millones, irán a políticas sociales. La sanidad recibiría unos 17.000 millones y la vivienda crecería un 22 %, el mayor aumento relativo. Un presupuesto decide, por ejemplo, cuántos médicos, profesores o ayudas habrá. La oposición discrepa: Adelante Andalucía critica que la sanidad pública encargue servicios, como el cribado del cáncer de mama, a empresas privadas, y Moreno defiende su gestión. Son las cifras del Gobierno andaluz: el proyecto sigue ahora en la Comisión de Economía, Hacienda y Fondos Europeos, donde pueden presentarse enmiendas y todavía pueden cambiar."
+    "El martes 22 de diciembre, el Parlamento de Andalucía aprobó de forma definitiva el [[presupuesto|presupuesto]] de la comunidad para 2027: 54.716 millones de euros, la cifra más alta de su historia y el primero que pactan PP y [[Vox|vox]] desde que gobierna [[Juanma Moreno|moreno]]. Los 68 diputados de ambos partidos votaron a favor y la oposición (PSOE, Por Andalucía y Adelante Andalucía) votó en contra. El PP aceptó solo una enmienda de la oposición, del PSOE, sobre empleo público en el área digital. Las cuentas entran en vigor el 1 de enero de 2027, y la actividad del Parlamento se reanuda en febrero.",
+    "Según la Junta, dos de cada tres euros, unos 35.246 millones, irán a políticas sociales; la sanidad recibiría unos 17.000 millones y la vivienda crecería un 22 %, el mayor aumento relativo. Un presupuesto decide, por ejemplo, cuántos médicos, profesores o ayudas habrá. Vox presume de su sello en el texto: su portavoz, Javier Cortés, lo resumió con lemas como «primero los nuestros» y el «fin de la agenda climática». La oposición discrepa: Adelante Andalucía critica que la sanidad pública encargue servicios a empresas privadas, y Moreno defiende su gestión. Son las cifras del Gobierno andaluz."
    ],
    "busqueda_imagenes": "presupuesto Andalucía 2027 Parlamento Moreno",
    "fuentes": [
@@ -247,16 +247,16 @@
     "Demócrata"
    ],
    "publicada": "2026-10-23",
-   "actualizada": "2026-11-12",
-   "nota_actualizacion": "El Parlamento andaluz superó el 11 de noviembre el debate de totalidad del presupuesto: PP y Vox rechazaron las tres enmiendas de la oposición, que no acudió por la huelga general.",
+   "actualizada": "2026-12-23",
+   "nota_actualizacion": "El 22 de diciembre el Parlamento aprobó de forma definitiva el presupuesto con los votos de PP y Vox y el rechazo de la oposición.",
    "en": {
-    "titular": "Andalusian Parliament clears the first debate on the 54,716 million budget for 2027, the first agreed with Vox, with the opposition absent",
-    "entradilla": "PP and Vox rejected the opposition's three amendments, whose MPs left their seats empty because of the general strike; the draft now moves to committee.",
+    "titular": "Andalusian Parliament approves the 54,716 million budget for 2027, the first agreed by PP and Vox, with the opposition voting against",
+    "entradilla": "PP and Vox, with 68 MPs, passed it on 22 December; it takes effect on 1 January and the PP accepted a single opposition amendment.",
     "parrafos": [
-     "On Friday 30 October, the Governing Council of the [[Junta de Andalucía|junta]] approved the draft [[budget|presupuesto]] for 2027: 54,716 million euros, the highest figure in its history and 6% more than this year's 51,597 million. It is the first to be agreed with [[Vox|vox]] and the eighth presented by [[Juanma Moreno|moreno]]. It was due to be approved on the 28th, but was postponed after the Urda train accident. On Wednesday 11, the day of the general strike, Parliament debated the draft: the PSOE, Por Andalucía and Adelante Andalucía, with 41 MPs, stayed away to back the strike, and PP and Vox rejected the opposition's three amendments seeking to send the budget back.",
-     "According to the Junta, two out of every three euros, about 35,246 million, will go on social policies. Health would receive about 17,000 million and housing would grow by 22%, the biggest relative increase. A budget decides, for example, how many doctors, teachers or grants there will be. The opposition disagrees: Adelante Andalucía criticises the public health service for hiring private companies for services such as breast cancer screening, and Moreno defends his record. These are the regional government's figures: the draft now moves to Parliament's Economy, Finance and EU Funds Committee, where amendments can be submitted and the figures can still change."
+     "On Tuesday 22 December, the Parliament of Andalusia gave final approval to the region's [[budget|presupuesto]] for 2027: 54,716 million euros, the highest figure in its history and the first that the PP and [[Vox|vox]] have agreed since [[Juanma Moreno|moreno]] came to govern. The 68 MPs of the two parties voted in favour and the opposition (PSOE, Por Andalucía and Adelante Andalucía) voted against. The PP accepted only one opposition amendment, from the PSOE, on public jobs in the digital area. The accounts take effect on 1 January 2027, and Parliament resumes its work in February.",
+     "According to the Junta, two out of every three euros, about 35,246 million, will go on social policies; health would receive about 17,000 million and housing would grow by 22%, the biggest relative increase. A budget decides, for example, how many doctors, teachers or grants there will be. Vox boasts of its mark on the text: its spokesman, Javier Cortés, summed it up with slogans such as 'our own people first' and the 'end of the climate agenda'. The opposition disagrees: Adelante Andalucía criticises the public health service for hiring private companies, and Moreno defends his record. These are the regional government's figures."
     ],
-    "nota_actualizacion": "On 11 November the Andalusian Parliament cleared the first debate on the budget: PP and Vox rejected the opposition's three amendments, and the opposition stayed away because of the general strike."
+    "nota_actualizacion": "On 22 December Parliament gave final approval to the budget with the votes of PP and Vox, and the opposition voted against."
    }
   },
   {
@@ -860,10 +860,10 @@
    "seccion": "es",
    "dibujo": "ballot",
    "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
-   "entradilla": "PP y Vox pactan repartirse el control del Congreso y el Senado antes de que las Cortes se constituyan el 23 de diciembre; el acuerdo de gobierno sigue abierto.",
+   "entradilla": "Vox asegura que votará a favor de Feijóo, pero el pacto de gobierno sigue abierto; las Cortes se constituyen hoy, 23 de diciembre.",
    "parrafos": [
     "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras pueden variar algo: el 12 de diciembre la Junta Electoral Central rechazó los recursos de Vox sobre el voto desde el extranjero y ordenó proclamar a los electos. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
-    "Según los medios, PP y Vox suman entre 184 y 186 escaños, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. El lunes 21 de diciembre cerraron el primer pacto de la legislatura: el PP presidirá el Congreso y el Senado, y Vox tendrá una vicepresidencia y una secretaría en la Mesa del Congreso, el órgano que organiza el trabajo de la cámara. Aún no hay acuerdo de gobierno: se negocia el programa y una posible entrada de Vox en el Ejecutivo, y la inmigración y la [[prioridad nacional|prioridadnacional]] son el principal escollo. La [[investidura|investidura]] no tiene fecha: el PP la quiere en enero. Mientras, el Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]]."
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. El lunes 21 de diciembre cerraron el primer pacto: el PP presidirá el Congreso y el Senado, y Vox tendrá una vicepresidencia y una secretaría en la Mesa del Congreso. Las [[Cortes Generales|cortes]] se constituyen este miércoles 23. El martes 22, Santiago Abascal, líder de Vox, dio por hecha la [[investidura|investidura]] de Feijóo, pero dijo que aún no está decidido si su partido entrará en el Gobierno, algo que depende del alcance del pacto. El Rey consultará a los partidos el 28 y 29 de diciembre. Mientras, el Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]]."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -896,16 +896,16 @@
     "EFE"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-12-22",
-   "nota_actualizacion": "El 21 de diciembre PP y Vox pactaron que el PP presida el Congreso y el Senado y que Vox tenga una vicepresidencia y una secretaría en la Mesa del Congreso.",
+   "actualizada": "2026-12-23",
+   "nota_actualizacion": "El 22 de diciembre Abascal aseguró que Vox votará a favor de la investidura de Feijóo, aunque falta el pacto programático; las Cortes se constituyen el 23.",
    "en": {
     "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
-    "entradilla": "PP and Vox agree to share control of Congress and the Senate before the new Cortes are constituted on 23 December; the deal to form a government remains open.",
+    "entradilla": "Vox says it will vote for Feijóo, but the government deal remains open; the new parliament (Cortes) is constituted today, 23 December.",
     "parrafos": [
      "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The figures may change slightly: on 12 December the Central Electoral Board rejected Vox's appeals over the vote from abroad and ordered the winners to be proclaimed. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
-     "According to the media, PP and Vox together have between 184 and 186 seats, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. On Monday 21 December they closed the first deal of the new term: the PP will preside over Congress and the Senate, and Vox will get one vice-presidency and one secretaryship on the Bureau of Congress, the body that organises the chamber's work. There is still no agreement on government: the programme and a possible entry of Vox into the Executive are under negotiation, and immigration and '[[national priority|prioridadnacional]]' are the main stumbling block. The [[investiture|investidura]] has no date: the PP wants it in January. Meanwhile Sánchez's Government remains [[caretaker|gobiernoenfunciones]]."
+     "According to the media, PP and Vox together hold between 184 and 186 seats, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. On Monday 21 December they sealed their first deal: the PP will chair the Congress and the Senate, and Vox will get a vice-presidency and a secretary's post on the Congress Bureau. The [[Cortes Generales|cortes]] are constituted this Wednesday 23. On Tuesday 22, Santiago Abascal, Vox's leader, said Feijóo's [[investiture vote|investidura]] was as good as done, but that it is not yet decided whether his party will join the Government, which depends on how far the deal goes. The King will consult the parties on 28 and 29 December. Meanwhile, Sánchez's Government remains [[caretaker|gobiernoenfunciones]]."
     ],
-    "nota_actualizacion": "On 21 December PP and Vox agreed that the PP will preside over Congress and the Senate and that Vox will get one vice-presidency and one secretaryship on the Bureau of Congress."
+    "nota_actualizacion": "On 22 December Abascal said Vox will vote for Feijóo's investiture, although the programme deal is still missing; the Cortes are constituted on the 23rd."
    }
   },
   {
@@ -4291,9 +4291,9 @@
    }
   }
  },
- "edicion_en": "Tuesday 22 December 2026",
+ "edicion_en": "Wednesday 23 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-22"
+  "fecha": "2026-12-23"
  }
 }
