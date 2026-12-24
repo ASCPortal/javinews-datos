@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-23T07:30:00+01:00",
- "edicion": "Miércoles 23 de diciembre de 2026",
+ "actualizado": "2026-12-24T07:00:00+01:00",
+ "edicion": "Jueves 24 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -328,11 +328,11 @@
    "id": "ormuz-el-estrecho-que-hace-temblar-al-mundo",
    "seccion": "int",
    "dibujo": "tanker",
-   "titular": "Ormuz: dos buques arden tras ser alcanzados por proyectiles; Irán dice que chocaron con minas",
-   "entradilla": "La agencia británica UKMTO no atribuye el ataque a nadie y no informa de heridos; las negociaciones de paz siguen estancadas.",
+   "titular": "Ormuz: Irán cuenta doce incidentes con petroleros desde el martes y dice haber capturado un dron de EEUU",
+   "entradilla": "Son datos de fuentes iraníes sin verificar; Estados Unidos mantiene su bloqueo naval y las negociaciones de paz siguen estancadas.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "El domingo 20 de diciembre, dos buques se incendiaron al navegar por el estrecho tras ser alcanzados por proyectiles, según la agencia británica UKMTO, que no señaló a ningún responsable y dijo que no hubo heridos ni daño ambiental. La Armada iraní sostiene que los barcos chocaron con minas navales en la zona restringida al este del estrecho. Tres días antes, Irán había afirmado que tres petroleros sufrieron explosiones y que derribó un dron estadounidense, algo que EFE no pudo verificar. El 10 de diciembre, la autoridad iraní de Ormuz anunció que, desde el 1 de enero de 2027 y durante 24 meses, no podrán cruzarlo los buques que hagan escala en puertos israelíes. Según EFE, las negociaciones de paz siguen estancadas."
+    "Desde el martes 22 de diciembre ya son doce los incidentes con petroleros en el estrecho, según Irán. El miércoles 23, la Guardia Revolucionaria dijo que otros dos buques chocaron con minas navales cerca de Omán al intentar cruzar con escolta estadounidense, que tres petroleros se incendiaron y que capturó un dron estadounidense MQM-170, derribado al sur de la isla de Qeshm. Teherán sostiene que solo es seguro pasar por las rutas que autorizan sus Fuerzas Armadas. Son datos de fuentes iraníes, no verificados de forma independiente. Estados Unidos mantiene su bloqueo a los puertos iraníes. El 20 de diciembre, la agencia británica UKMTO ya había informado del incendio de dos buques sin señalar a ningún responsable."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -347,19 +347,21 @@
     "Audacy",
     "Euronews",
     "Infobae",
-    "Moncloa.com"
+    "Moncloa.com",
+    "Prensa Latina",
+    "The Objective"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-21",
-   "nota_actualizacion": "El 20 de diciembre dos buques se incendiaron tras ser alcanzados por proyectiles; Irán atribuye los incendios a minas.",
+   "actualizada": "2026-12-24",
+   "nota_actualizacion": "El 23 de diciembre Irán habló de doce incidentes con petroleros desde el martes y dijo haber capturado un dron estadounidense.",
    "en": {
-    "titular": "Hormuz: two ships catch fire after being hit by projectiles; Iran says they struck mines",
-    "entradilla": "Britain's UKMTO agency does not name anyone responsible and reports no injuries; peace talks remain stalled.",
+    "titular": "Hormuz: Iran counts twelve tanker incidents since Tuesday and says it captured a US drone",
+    "entradilla": "These are unverified claims from Iranian sources; the United States keeps its naval blockade and peace talks remain stalled.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "On Sunday 20 December, two ships caught fire while sailing through the strait after being hit by projectiles, according to the British agency UKMTO, which did not name anyone responsible and said there were no injuries or environmental damage. The Iranian navy says the vessels struck naval mines in the restricted zone east of the strait. Three days earlier, Iran had claimed that three tankers suffered explosions and that it shot down a US drone, which EFE could not verify. On 10 December, Iran's Hormuz authority announced that, from 1 January 2027 and for 24 months, ships calling at Israeli ports will not be allowed through. According to EFE, peace talks remain stalled."
+     "Since Tuesday 22 December there have been twelve incidents involving tankers in the strait, according to Iran. On Wednesday 23, the Revolutionary Guard said two more ships hit naval mines near Oman while trying to cross with a US escort, that three tankers caught fire and that it captured a US MQM-170 drone shot down south of Qeshm island. Tehran maintains that passage is only safe along routes approved by its armed forces. These are claims from Iranian sources, not independently verified. The United States keeps its blockade of Iranian ports. On 20 December, the British agency UKMTO had already reported two ships on fire without naming anyone responsible."
     ],
-    "nota_actualizacion": "On 20 December two ships caught fire after being hit by projectiles; Iran blames mines."
+    "nota_actualizacion": "On 23 December Iran spoke of twelve tanker incidents since Tuesday and said it captured a US drone."
    }
   },
   {
@@ -859,11 +861,11 @@
    "id": "arranca-campana-29n-cis-psoe-40db-pp",
    "seccion": "es",
    "dibujo": "ballot",
-   "titular": "El PP gana las elecciones del 29N con unos 132 escaños y suma mayoría absoluta con Vox; Sánchez reconoce la derrota",
-   "entradilla": "Vox asegura que votará a favor de Feijóo, pero el pacto de gobierno sigue abierto; las Cortes se constituyen hoy, 23 de diciembre.",
+   "titular": "El PP preside el Congreso con 186 votos de PP, Vox y UPN, y el Rey abre el 28 las consultas para investir a Feijóo",
+   "entradilla": "Cayetana Álvarez de Toledo presidirá la Cámara; Vox tendrá la vicepresidencia primera, pero aún no está decidido si entrará en el Gobierno.",
    "parrafos": [
-    "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Las cifras pueden variar algo: el 12 de diciembre la Junta Electoral Central rechazó los recursos de Vox sobre el voto desde el extranjero y ordenó proclamar a los electos. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]].",
-    "Según los medios, PP y Vox suman entre 184 y 186 escaños, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. El lunes 21 de diciembre cerraron el primer pacto: el PP presidirá el Congreso y el Senado, y Vox tendrá una vicepresidencia y una secretaría en la Mesa del Congreso. Las [[Cortes Generales|cortes]] se constituyen este miércoles 23. El martes 22, Santiago Abascal, líder de Vox, dio por hecha la [[investidura|investidura]] de Feijóo, pero dijo que aún no está decidido si su partido entrará en el Gobierno, algo que depende del alcance del pacto. El Rey consultará a los partidos el 28 y 29 de diciembre. Mientras, el Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]]."
+    "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]]. El miércoles 23 de diciembre se constituyeron las [[Cortes Generales|cortes]]: la popular Cayetana Álvarez de Toledo fue elegida presidenta del Congreso con 186 votos, los de PP, Vox y UPN, frente a los 157 de la socialista Francina Armengol.",
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. Su primer pacto reparte la Mesa del Congreso: el PP se queda la presidencia y Vox la vicepresidencia primera, para la que se menciona a Pepa Millán. Santiago Abascal, líder de Vox, ha dicho que garantizará la [[investidura|investidura]], pero no ha aclarado si su partido entrará en el Gobierno. El Rey consultará a los partidos el 28 y 29 de diciembre, y Feijóo quiere el debate de investidura la semana del 11 de enero. Mientras, el Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]]."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -893,19 +895,22 @@
     "COPE",
     "infoLibre",
     "eldiario.es",
-    "EFE"
+    "EFE",
+    "Vozpópuli",
+    "COPE",
+    "Libertad Digital"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-12-23",
-   "nota_actualizacion": "El 22 de diciembre Abascal aseguró que Vox votará a favor de la investidura de Feijóo, aunque falta el pacto programático; las Cortes se constituyen el 23.",
+   "actualizada": "2026-12-24",
+   "nota_actualizacion": "El 23 de diciembre se constituyeron las Cortes: Cayetana Álvarez de Toledo (PP) preside el Congreso con 186 votos; el Rey consulta a los partidos el 28 y 29.",
    "en": {
-    "titular": "PP wins the 29 November election with about 132 seats and has an absolute majority with Vox; Sánchez concedes defeat",
-    "entradilla": "Vox says it will vote for Feijóo, but the government deal remains open; the new parliament (Cortes) is constituted today, 23 December.",
+    "titular": "PP takes the Congress chair with 186 votes from PP, Vox and UPN, and the King opens consultations on 28 December to choose Feijóo as candidate",
+    "entradilla": "Cayetana Álvarez de Toledo will preside over the chamber; Vox gets the first vice-presidency, but it is not yet decided whether it will join the Government.",
     "parrafos": [
-     "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. The figures may change slightly: on 12 December the Central Electoral Board rejected Vox's appeals over the vote from abroad and ordered the winners to be proclaimed. 176 deputies are needed for an absolute majority in [[Congress|congreso]].",
-     "According to the media, PP and Vox together hold between 184 and 186 seats, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. On Monday 21 December they sealed their first deal: the PP will chair the Congress and the Senate, and Vox will get a vice-presidency and a secretary's post on the Congress Bureau. The [[Cortes Generales|cortes]] are constituted this Wednesday 23. On Tuesday 22, Santiago Abascal, Vox's leader, said Feijóo's [[investiture vote|investidura]] was as good as done, but that it is not yet decided whether his party will join the Government, which depends on how far the deal goes. The King will consult the parties on 28 and 29 December. Meanwhile, Sánchez's Government remains [[caretaker|gobiernoenfunciones]]."
+     "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. 176 deputies are needed for an absolute majority in [[Congress|congreso]]. On Wednesday 23 December the [[Cortes Generales|cortes]] were constituted: the PP's Cayetana Álvarez de Toledo was elected president of Congress with 186 votes, from PP, Vox and UPN, against 157 for the Socialist Francina Armengol.",
+     "According to the media, PP and Vox together hold between 184 and 186 seats, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. Their first deal shares out the Congress Bureau: the PP keeps the presidency and Vox the first vice-presidency, for which Pepa Millán is mentioned. Santiago Abascal, Vox's leader, has said he will guarantee the [[investiture vote|investidura]], but has not made clear whether his party will join the Government. The King will consult the parties on 28 and 29 December, and Feijóo wants the investiture debate in the week of 11 January. Meanwhile, Sánchez's Government remains [[caretaker|gobiernoenfunciones]]."
     ],
-    "nota_actualizacion": "On 22 December Abascal said Vox will vote for Feijóo's investiture, although the programme deal is still missing; the Cortes are constituted on the 23rd."
+    "nota_actualizacion": "On 23 December the Cortes were constituted: Cayetana Álvarez de Toledo (PP) presides over Congress with 186 votes; the King consults the parties on 28 and 29 December."
    }
   },
   {
@@ -4291,9 +4296,9 @@
    }
   }
  },
- "edicion_en": "Wednesday 23 December 2026",
+ "edicion_en": "Thursday 24 December 2026",
  "destacada": {
   "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-23"
+  "fecha": "2026-12-24"
  }
 }
