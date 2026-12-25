@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-24T07:00:00+01:00",
- "edicion": "Jueves 24 de diciembre de 2026",
+ "actualizado": "2026-12-25T07:30:00+01:00",
+ "edicion": "Viernes 25 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -436,11 +436,11 @@
    "id": "ucrania-ataques-mientras-se-habla-de-paz",
    "seccion": "int",
    "dibujo": "sunflower",
-   "titular": "Ucrania: nuevo ataque ruso con 123 drones y 25 misiles deja al menos diez muertos, mientras la OTAN sigue sin consenso para derribar misiles rusos",
-   "entradilla": "Zelenski pide más defensa aérea; la UE advierte de posibles crímenes de guerra y Rutte dice que ni siquiera hay alto el fuego.",
+   "titular": "Ucrania: Rusia y Ucrania pactan tres treguas cortas, pero se acusan de romper la de Navidad",
+   "entradilla": "Los bombardeos de los días previos mataron a casi una veintena de civiles; el alto el fuego sigue en pie, con acusaciones cruzadas.",
    "parrafos": [
-    "En la madrugada del viernes 20 de noviembre, Rusia lanzó más de 110 misiles, 27 de ellos balísticos, y más de 400 drones contra varias ciudades ucranianas, según [[Zelenski|zelenski]], que lo calificó como uno de los mayores ataques desde la invasión de 2022. Murieron al menos ocho personas, seis en [[Kiev|kiev]] y dos en la región de Leópolis, y hubo apagones en la capital. Moscú asegura que atacó instalaciones militares. Era la respuesta anunciada por [[Vladímir Putin|putin]] al ataque ucraniano contra el [[puente de Crimea|crimea]] del 17 de noviembre, que según los medios hundió parte de la calzada: Putin dijo que tras esos ataques no habrá acuerdo.",
-    "Tres misiles de crucero rusos Kh-101 cayeron el 20 de noviembre en el sureste de Polonia, sin víctimas, y Tusk habló de «provocación intencionada». El 2 de diciembre, los ministros de Exteriores de la [[OTAN|otan]] terminaron su reunión en Bruselas sin acuerdo sobre la propuesta polaca de derribar misiles y drones rusos sobre Ucrania; el secretario general, Mark Rutte, dijo que no hay paz «ni siquiera un alto el fuego». En la noche del 4 al 5 de diciembre, Rusia lanzó otros 123 drones y 25 misiles, según Zelenski; las autoridades ucranianas cuentan al menos diez muertos, cuatro de ellos en una zona residencial de Zaporiyia. La UE advirtió de posibles crímenes de guerra."
+    "Rusia y Ucrania aceptaron, con mediación de Estados Unidos, tres pausas breves en la guerra: del 24 al 26 de diciembre por la Navidad, del 31 de diciembre al 2 de enero por el Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa. No es un alto el fuego permanente ni un acuerdo de paz. Horas antes de que empezara la primera, Rusia lanzó misiles y drones contra varias ciudades, entre ellas [[Kiev|kiev]] y Zaporiyia; según las fuentes, murieron entre 17 y 20 civiles. [[Zelenski|zelenski]] acusó a Moscú de programar los ataques justo antes de la Navidad.",
+    "El primer día de tregua, ambos bandos se acusaron de romperla. Según Zelenski, no hubo ataques masivos con misiles ni drones, pero su Estado Mayor anotó más de cien infracciones rusas, y las autoridades de Kramatorsk dijeron que un ataque dejó la ciudad sin electricidad. Moscú, por su parte, aseguró que Ucrania cometió 346 violaciones. Ninguna de las dos versiones se ha verificado de forma independiente. Antes, el 2 de diciembre, la [[OTAN|otan]] había acabado una reunión sin acuerdo para derribar misiles rusos sobre Ucrania, y su secretario general, Mark Rutte, dijo que no había ni alto el fuego."
    ],
    "busqueda_imagenes": "Kiev Ucrania",
    "fuentes": [
@@ -497,19 +497,24 @@
     "Infobae (Europa Press)",
     "Diario Siglo XXI (Europa Press)",
     "Semana",
-    "Total News Agency"
+    "Total News Agency",
+    "Infobae (EFE)",
+    "Swissinfo (EFE)",
+    "CNN en Español",
+    "Noticias RCN",
+    "Ecuavisa"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-06",
-   "nota_actualizacion": "En la noche del 4 al 5 de diciembre Rusia lanzó 123 drones y 25 misiles, según Zelenski, con al menos diez muertos según las autoridades ucranianas.",
+   "actualizada": "2026-12-25",
+   "nota_actualizacion": "Rusia y Ucrania pactaron tres treguas cortas (Navidad, Año Nuevo y Navidad ortodoxa) y se acusan de violar la primera.",
    "en": {
-    "titular": "Ukraine: new Russian attack with 123 drones and 25 missiles leaves at least ten dead, as NATO still lacks consensus on shooting down Russian missiles",
-    "entradilla": "Zelensky asks for more air defence; the EU warns of possible war crimes and Rutte says there is not even a ceasefire.",
+    "titular": "Ukraine: Russia and Ukraine agree three short truces, but accuse each other of breaking the Christmas one",
+    "entradilla": "Bombing in the previous days killed almost twenty civilians; the ceasefire is still holding, with accusations on both sides.",
     "parrafos": [
-     "In the early hours of Friday 20 November, Russia fired more than 110 missiles, 27 of them ballistic, and more than 400 drones at several Ukrainian cities, according to [[Zelensky|zelenski]], who called it one of the biggest attacks since the 2022 invasion. At least eight people died, six in [[Kyiv|kiev]] and two in the Lviv region, and there were power cuts in the capital. Moscow says it hit military facilities. It was the response announced by [[Vladimir Putin|putin]] to the Ukrainian attack on the [[Crimean Bridge|crimea]] on 17 November, which according to the media sank part of the roadway: Putin said there will be no deal after those attacks.",
-     "Three Russian Kh-101 cruise missiles fell on 20 November in south-eastern Poland, with no casualties, and Tusk spoke of an 'intentional provocation'. On 2 December, the foreign ministers of [[NATO|otan]] ended their Brussels meeting without agreement on Poland's proposal to shoot down Russian missiles and drones over Ukraine; secretary general Mark Rutte said there is no peace deal, 'not even a ceasefire'. On the night of 4 to 5 December, Russia launched another 123 drones and 25 missiles, according to Zelensky; Ukrainian authorities count at least ten dead, four of them in a residential area of Zaporizhzhia. The EU warned of possible war crimes."
+     "Russia and Ukraine agreed, with United States mediation, to three short pauses in the war: 24 to 26 December for Christmas, 31 December to 2 January for New Year and 6 to 8 January for Orthodox Christmas. It is neither a permanent ceasefire nor a peace deal. Hours before the first one began, Russia fired missiles and drones at several cities, including [[Kyiv|kiev]] and Zaporizhzhia; according to the sources, between 17 and 20 civilians died. [[Zelensky|zelenski]] accused Moscow of timing the attacks just before Christmas.",
+     "On the first day of the truce, both sides accused each other of breaking it. According to Zelensky, there were no mass missile or drone attacks, but his General Staff logged more than a hundred Russian violations, and the authorities in Kramatorsk said an attack left the city without electricity. Moscow, for its part, claimed that Ukraine committed 346 violations. Neither version has been independently verified. Earlier, on 2 December, [[NATO|otan]] had ended a meeting without agreement to shoot down Russian missiles over Ukraine, and its secretary general, Mark Rutte, said there was not even a ceasefire."
     ],
-    "nota_actualizacion": "On the night of 4 to 5 December Russia launched 123 drones and 25 missiles, according to Zelensky, with at least ten dead according to Ukrainian authorities."
+    "nota_actualizacion": "Russia and Ukraine agreed three short truces (Christmas, New Year and Orthodox Christmas) and accuse each other of breaking the first."
    }
   },
   {
@@ -4296,9 +4301,9 @@
    }
   }
  },
- "edicion_en": "Thursday 24 December 2026",
+ "edicion_en": "Friday 25 December 2026",
  "destacada": {
-  "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-24"
+  "id": "ucrania-ataques-mientras-se-habla-de-paz",
+  "fecha": "2026-12-25"
  }
 }
