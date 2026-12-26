@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-25T07:30:00+01:00",
- "edicion": "Viernes 25 de diciembre de 2026",
+ "actualizado": "2026-12-26T07:30:00+01:00",
+ "edicion": "Sábado 26 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -368,11 +368,11 @@
    "id": "gaza-un-alto-el-fuego-que-no-termina-de-llegar",
    "seccion": "int",
    "dibujo": "aid",
-   "titular": "Gaza: Israel mata a dos adolescentes de 13 y 15 años en un ataque aéreo, y Sanidad cuenta 1.788 muertos desde la tregua",
-   "entradilla": "Según Sanidad de Gaza, controlada por Hamás, hay además 6.480 heridos desde octubre de 2025; el ejército israelí no se pronunció sobre este ataque.",
+   "titular": "Gaza: Israel bombardea tres puntos tras ordenar evacuar a los vecinos, y Sanidad cuenta al menos 1.800 muertos desde la tregua",
+   "entradilla": "El ejército israelí dice que atacó fábricas de armas de Hamás; France 24 no informa de víctimas, pero hubo edificios residenciales dañados.",
    "parrafos": [
-    "El alto el fuego de octubre de 2025 sigue vigente sobre el papel, pero los ataques continúan. El viernes 18 de diciembre, un ataque aéreo israelí en el este de la ciudad de [[Gaza|gaza]] mató a dos adolescentes palestinos, de 13 y 15 años, según un funcionario de Sanidad citado por EFE; un tercer hombre murió a causa de las heridas de otro ataque. Según EFE, el ejército israelí no se pronunció sobre este ataque. Las cifras de Sanidad, que controla [[Hamás|hamas]], no se han verificado de forma independiente.",
-    "Sanidad contabiliza 1.788 muertos y 6.480 heridos desde que entró en vigor la tregua. En noviembre, el ejército israelí lanzó una operación terrestre al oeste de la [[Línea Amarilla|lineaamarilla]], una zona de la que se retiró con el [[alto el fuego|altoelfuego]]; dijo que buscaba destruir un túnel de Hamás y acusó al grupo de haber violado antes el acuerdo, mientras Hamás habló de «violación flagrante». Muchas familias, desplazadas varias veces desde 2023, huyeron de la zona. El 23 de noviembre murió en otro ataque Adel al-Helo, empleado de la UNRWA, la agencia de la ONU para los refugiados palestinos."
+    "El alto el fuego de octubre de 2025 sigue vigente sobre el papel, pero los ataques continúan: según AP, Israel realiza ataques casi a diario. El 25 de diciembre, tras avisar a los vecinos de que evacuaran, la aviación israelí bombardeó tres puntos de la Franja de [[Gaza|gaza]]. Según France 24 y BioBioChile no hubo víctimas, aunque algún medio habla de heridos leves; los ataques dañaron edificios residenciales y comercios. El ejército israelí afirmó que destruyó instalaciones de producción de armas del brazo militar de [[Hamás|hamas]]. Es la versión de una de las partes y no se ha verificado de forma independiente.",
+    "Según Sanidad de Gaza, que controla Hamás, al menos 1.800 palestinos han muerto desde que empezó la tregua; esas cifras no se han verificado de forma independiente. En noviembre, el ejército israelí lanzó una operación terrestre al oeste de la [[Línea Amarilla|lineaamarilla]], una zona de la que se retiró con el [[alto el fuego|altoelfuego]]; dijo que buscaba destruir un túnel de Hamás y acusó al grupo de haber violado antes el acuerdo, mientras Hamás habló de «violación flagrante». Muchas familias, desplazadas varias veces desde 2023, huyeron de la zona. El 18 de diciembre, otro ataque israelí había matado a dos adolescentes de 13 y 15 años, según EFE."
    ],
    "busqueda_imagenes": "Gaza ayuda humanitaria",
    "fuentes": [
@@ -417,30 +417,33 @@
     "Herqles",
     "Enlace Judío (ejército israelí)",
     "Noticias SIN",
-    "KCH FM"
+    "KCH FM",
+    "France 24",
+    "BioBioChile",
+    "AP"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-19",
-   "nota_actualizacion": "El 18 de diciembre un ataque israelí mató a dos adolescentes en Gaza; Sanidad cuenta 1.788 muertos desde la tregua.",
+   "actualizada": "2026-12-26",
+   "nota_actualizacion": "El 25 de diciembre Israel bombardeó tres puntos de Gaza tras ordenar evacuar; Sanidad cuenta al menos 1.800 muertos desde la tregua.",
    "en": {
-    "titular": "Gaza: Israel kills two teenagers aged 13 and 15 in an air strike, and health officials count 1,788 dead since the truce",
-    "entradilla": "According to Gaza's Hamas-run health ministry, a further 6,480 people have been wounded since October 2025; the Israeli army did not comment on this strike.",
+    "titular": "Gaza: Israel bombs three sites after ordering residents to evacuate, and health officials count at least 1,800 dead since the truce",
+    "entradilla": "The Israeli army says it hit Hamas weapons workshops; France 24 reports no casualties, but residential buildings were damaged.",
     "parrafos": [
-     "The October 2025 ceasefire is still in force on paper, but the attacks go on. On Friday 18 December, an Israeli air strike in the east of [[Gaza|gaza]] city killed two Palestinian teenagers, aged 13 and 15, according to a health official quoted by EFE; a third man died of wounds from another strike. According to EFE, the Israeli army did not comment on this strike. The figures from the health ministry, which [[Hamas|hamas]] controls, have not been independently verified.",
-     "The ministry counts 1,788 dead and 6,480 wounded since the truce took effect. In November, the Israeli army launched a ground operation west of the [[Yellow Line|lineaamarilla]], an area it withdrew from under the [[ceasefire|altoelfuego]]; it said it aimed to destroy a Hamas tunnel and accused the group of having broken the agreement first, while Hamas spoke of a 'flagrant violation'. Many families, displaced several times since 2023, fled the area. On 23 November Adel al-Helo, an employee of UNRWA, the UN agency for Palestinian refugees, died in another strike."
+     "The October 2025 ceasefire is still in force on paper, but the attacks go on: according to AP, Israel carries out strikes almost daily. On 25 December, after telling residents to evacuate, Israeli aircraft bombed three sites in the [[Gaza|gaza]] Strip. According to France 24 and BioBioChile there were no casualties, although one outlet speaks of minor injuries; the strikes damaged residential buildings and shops. The Israeli army said it destroyed weapons-production facilities belonging to the military wing of [[Hamas|hamas]]. This is one side's version and has not been independently verified.",
+     "According to Gaza's health ministry, which Hamas controls, at least 1,800 Palestinians have died since the truce began; these figures have not been independently verified. In November, the Israeli army launched a ground operation west of the [[Yellow Line|lineaamarilla]], an area it withdrew from under the [[ceasefire|altoelfuego]]; it said it aimed to destroy a Hamas tunnel and accused the group of having broken the agreement first, while Hamas spoke of a 'flagrant violation'. Many families, displaced several times since 2023, fled the area. On 18 December, another Israeli strike had killed two teenagers aged 13 and 15, according to EFE."
     ],
-    "nota_actualizacion": "On 18 December an Israeli strike killed two teenagers in Gaza; health officials count 1,788 dead since the truce."
+    "nota_actualizacion": "On 25 December Israel bombed three sites in Gaza after ordering evacuations; health officials count at least 1,800 dead since the truce."
    }
   },
   {
    "id": "ucrania-ataques-mientras-se-habla-de-paz",
    "seccion": "int",
    "dibujo": "sunflower",
-   "titular": "Ucrania: Rusia y Ucrania pactan tres treguas cortas, pero se acusan de romper la de Navidad",
-   "entradilla": "Los bombardeos de los días previos mataron a casi una veintena de civiles; el alto el fuego sigue en pie, con acusaciones cruzadas.",
+   "titular": "Ucrania: la tregua de Navidad termina sin prórroga, entre acusaciones cruzadas y civiles muertos en ambos bandos",
+   "entradilla": "Moscú descarta alargarla; quedan dos pausas más pactadas, del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
    "parrafos": [
-    "Rusia y Ucrania aceptaron, con mediación de Estados Unidos, tres pausas breves en la guerra: del 24 al 26 de diciembre por la Navidad, del 31 de diciembre al 2 de enero por el Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa. No es un alto el fuego permanente ni un acuerdo de paz. Horas antes de que empezara la primera, Rusia lanzó misiles y drones contra varias ciudades, entre ellas [[Kiev|kiev]] y Zaporiyia; según las fuentes, murieron entre 17 y 20 civiles. [[Zelenski|zelenski]] acusó a Moscú de programar los ataques justo antes de la Navidad.",
-    "El primer día de tregua, ambos bandos se acusaron de romperla. Según Zelenski, no hubo ataques masivos con misiles ni drones, pero su Estado Mayor anotó más de cien infracciones rusas, y las autoridades de Kramatorsk dijeron que un ataque dejó la ciudad sin electricidad. Moscú, por su parte, aseguró que Ucrania cometió 346 violaciones. Ninguna de las dos versiones se ha verificado de forma independiente. Antes, el 2 de diciembre, la [[OTAN|otan]] había acabado una reunión sin acuerdo para derribar misiles rusos sobre Ucrania, y su secretario general, Mark Rutte, dijo que no había ni alto el fuego."
+    "Rusia y Ucrania aceptaron, con mediación de Estados Unidos, tres pausas breves en la guerra: del 24 al 26 de diciembre por la Navidad, del 31 de diciembre al 2 de enero por el Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa. No es un alto el fuego permanente ni un acuerdo de paz. La primera terminó a las 00:01 del sábado 26 (hora de Moscú) y el Kremlin descartó prorrogarla, aunque [[Zelenski|zelenski]] había propuesto alargarla. Horas antes de que empezara, Rusia lanzó misiles y drones contra varias ciudades, entre ellas [[Kiev|kiev]] y Zaporiyia; según las fuentes, murieron entre 17 y 20 civiles.",
+    "Durante la pausa, ambos bandos se acusaron de romperla. Según Zelenski, la situación fue en general tranquila, sin ataques masivos con misiles ni drones, aunque denunció algunas violaciones rusas; el Ministerio de Defensa ruso acusó a Ucrania de miles de violaciones. La parte ucraniana informó de dos muertos en Donetsk, y Infobae habla de civiles muertos y heridos en los dos bandos. Moscú advirtió de que respondería de inmediato y a gran escala si Kiev rompía la tregua. Ninguna versión se ha verificado de forma independiente. Antes, el 2 de diciembre, la [[OTAN|otan]] había acabado una reunión sin acuerdo para derribar misiles rusos sobre Ucrania, y su secretario general, Mark Rutte, dijo que no había ni alto el fuego."
    ],
    "busqueda_imagenes": "Kiev Ucrania",
    "fuentes": [
@@ -502,19 +505,22 @@
     "Swissinfo (EFE)",
     "CNN en Español",
     "Noticias RCN",
-    "Ecuavisa"
+    "Ecuavisa",
+    "Diario Libre",
+    "El Nacional (Venezuela)",
+    "Yahoo Noticias"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-25",
-   "nota_actualizacion": "Rusia y Ucrania pactaron tres treguas cortas (Navidad, Año Nuevo y Navidad ortodoxa) y se acusan de violar la primera.",
+   "actualizada": "2026-12-26",
+   "nota_actualizacion": "La tregua de Navidad terminó el 26 de diciembre sin prórroga, con acusaciones de violaciones y civiles muertos en ambos bandos.",
    "en": {
-    "titular": "Ukraine: Russia and Ukraine agree three short truces, but accuse each other of breaking the Christmas one",
-    "entradilla": "Bombing in the previous days killed almost twenty civilians; the ceasefire is still holding, with accusations on both sides.",
+    "titular": "Ukraine: the Christmas truce ends without extension, amid mutual accusations and civilians killed on both sides",
+    "entradilla": "Moscow rules out prolonging it; two more agreed pauses remain, from 31 December to 2 January and from 6 to 8 January.",
     "parrafos": [
-     "Russia and Ukraine agreed, with United States mediation, to three short pauses in the war: 24 to 26 December for Christmas, 31 December to 2 January for New Year and 6 to 8 January for Orthodox Christmas. It is neither a permanent ceasefire nor a peace deal. Hours before the first one began, Russia fired missiles and drones at several cities, including [[Kyiv|kiev]] and Zaporizhzhia; according to the sources, between 17 and 20 civilians died. [[Zelensky|zelenski]] accused Moscow of timing the attacks just before Christmas.",
-     "On the first day of the truce, both sides accused each other of breaking it. According to Zelensky, there were no mass missile or drone attacks, but his General Staff logged more than a hundred Russian violations, and the authorities in Kramatorsk said an attack left the city without electricity. Moscow, for its part, claimed that Ukraine committed 346 violations. Neither version has been independently verified. Earlier, on 2 December, [[NATO|otan]] had ended a meeting without agreement to shoot down Russian missiles over Ukraine, and its secretary general, Mark Rutte, said there was not even a ceasefire."
+     "Russia and Ukraine agreed, with United States mediation, to three short pauses in the war: 24 to 26 December for Christmas, 31 December to 2 January for New Year and 6 to 8 January for Orthodox Christmas. It is neither a permanent ceasefire nor a peace deal. The first ended at 00:01 on Saturday 26 (Moscow time) and the Kremlin ruled out extending it, although [[Zelensky|zelenski]] had proposed prolonging it. Hours before it began, Russia fired missiles and drones at several cities, including [[Kyiv|kiev]] and Zaporizhzhia; according to the sources, between 17 and 20 civilians died.",
+     "During the pause, both sides accused each other of breaking it. According to Zelensky, the situation was generally calm, with no mass missile or drone attacks, although he reported some Russian violations; Russia's Defence Ministry accused Ukraine of thousands of violations. The Ukrainian side reported two dead in Donetsk, and Infobae speaks of civilians killed and wounded on both sides. Moscow warned that it would respond immediately and on a large scale if Kyiv broke the truce. Neither version has been independently verified. Earlier, on 2 December, [[NATO|otan]] had ended a meeting without agreement to shoot down Russian missiles over Ukraine, and its secretary general, Mark Rutte, said there was not even a ceasefire."
     ],
-    "nota_actualizacion": "Russia and Ukraine agreed three short truces (Christmas, New Year and Orthodox Christmas) and accuse each other of breaking the first."
+    "nota_actualizacion": "The Christmas truce ended on 26 December without extension, with accusations of violations and civilians killed on both sides."
    }
   },
   {
@@ -950,48 +956,6 @@
      "In the [[Champions League|champions]], Barça beat Manchester City 2-1 on Tuesday 8 and on Wednesday 9 Madrid won 4-2 at Arsenal, securing their place in the round of 16. On Saturday 19, Barcelona beat Real Sociedad 3-0 despite playing with ten men after Gerard Martín was sent off in the 38th minute: Raphinha scored twice in the first five minutes and Cancelo added the last goal, taking the Catalans to 51 points, eleven more than Madrid. On Sunday 20, Madrid won 3-0 at Deportivo's Riazor, with two goals from Mbappé, one from the penalty spot, and another from Bellingham, moving to 43 points, eight behind the leaders in [[LaLiga|laliga]]."
     ],
     "nota_actualizacion": "Barça beat Real Sociedad 3-0 (51 points) and Madrid won 3-0 at Riazor (43): the leaders end the year eight points clear."
-   }
-  },
-  {
-   "id": "petroleo-brent-cae-esperanza-acuerdo-eeuu-iran",
-   "seccion": "eco",
-   "dibujo": "tanker",
-   "titular": "El Brent cierra la semana en 92,57 dólares, tras tres semanas seguidas de caídas, antes de los nuevos ataques a petroleros en Ormuz",
-   "entradilla": "La Agencia Internacional de la Energía prevé más oferta que demanda a final de año; Ormuz sigue sin abrirse y el sábado hubo ataques a petroleros.",
-   "parrafos": [
-    "El Brent, el petróleo de referencia en Europa, cerró el viernes 20 de noviembre en 92,57 dólares por barril, un 0,64 % más, pero suma tres semanas seguidas de caídas, con el mercado atento a las mayores exportaciones de Oriente Medio y a un posible exceso de oferta. El jueves 12 había subido un 3,3 % hasta 95,82 dólares después de que Trump dijera que EE. UU. «no necesita un acuerdo» con [[Irán|iran]]. Frenan la subida las previsiones de la Agencia Internacional de la Energía, que espera más oferta que demanda de crudo en el último trimestre del año.",
-    "El [[petróleo|petroleo]] importa a una familia porque de él salen la gasolina y el gasóleo, y su precio influye en el transporte y en los precios de casi todo. Cuando baja el crudo, con el tiempo suele abaratarse también el combustible, aunque el precio en el surtidor tarda en reaccionar, y cuando sube ocurre lo contrario. Y no hay acuerdo: el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del crudo mundial, sigue cerrado casi por completo y Estados Unidos mantiene su bloqueo naval a Irán, así que el precio puede seguir moviéndose con cada noticia."
-   ],
-   "busqueda_imagenes": "precio petróleo Brent barril",
-   "fuentes": [
-    "MDZ",
-    "Nuevo Poder",
-    "Diario Libre",
-    "Unitel (agencias)",
-    "KCH FM",
-    "Infobae",
-    "Infobae (EFE)",
-    "El Periódico de la Energía",
-    "Bloomberg",
-    "Gestión (Perú)",
-    "Diario Siglo XXI (Europa Press)",
-    "Bloomberg Línea",
-    "Radio Agricultura",
-    "Euribor.com.es",
-    "Economía Responsable Finanzas",
-    "FM Luzu"
-   ],
-   "publicada": "2026-11-10",
-   "actualizada": "2026-11-22",
-   "nota_actualizacion": "El Brent cerró el 20 de noviembre en 92,57 dólares, un 0,64 % más, y suma tres semanas de caídas; el 21 hubo ataques a petroleros cerca de Ormuz.",
-   "en": {
-    "titular": "Brent ends the week at 92.57 dollars, after three straight weeks of falls, before the new tanker attacks in Hormuz",
-    "entradilla": "The International Energy Agency expects more supply than demand by year-end; Hormuz is still not open and on Saturday tankers were attacked.",
-    "parrafos": [
-     "Brent, the benchmark oil in Europe, closed on Friday 20 November at 92.57 dollars a barrel, up 0.64%, but has now fallen for three weeks in a row, with the market focused on higher Middle East exports and a possible glut. On Thursday 12 it had risen 3.3% to 95.82 dollars after Trump said the US 'does not need a deal' with [[Iran|iran]]. What holds the rise back are the forecasts of the International Energy Agency, which expects more supply than demand for crude in the last quarter of the year.",
-     "[[Oil|petroleo]] matters to a family because petrol and diesel are made from it, and its price affects transport and the cost of almost everything. When crude falls, fuel usually gets cheaper too in time, although the price at the pump is slow to react, and when it rises the opposite happens. And there is no deal: the [[Strait of Hormuz|ormuz]], through which a fifth of the world's crude passes, is still almost completely closed and the United States keeps its naval blockade on Iran, so the price can keep moving with every piece of news."
-    ],
-    "nota_actualizacion": "Brent closed on 20 November at 92.57 dollars, up 0.64%, after three weeks of falls; on the 21st tankers were attacked near Hormuz."
    }
   },
   {
@@ -1477,6 +1441,36 @@
     "parrafos": [
      "President [[Juanma Moreno|moreno]] announced on Tuesday 15 December that the Governing Council of the [[Junta de Andalucía|junta]] would approve on Wednesday 16 the 2026 [[public job offer|oep]] of the [[SAS|sas]]: 4,867 posts, according to the media. Of these, 3,361 are open competition and 1,506 internal promotion, for people already working in the system. The health categories total 3,488 posts, with 880 for Family Medicine in Primary Care and 809 for Nursing, according to Teleprensa. The offer had already gone through the Health Sectoral Board on 12 November, where it is negotiated with the unions.",
      "Added to the 2025 offer, the Junta calculates that 15,156 posts will be called in 2027, more than 15,000 according to Moreno's announcement. After approval, the terms must be published in the BOJA, the Andalusian official gazette, for the selection processes to begin. For a family this matters because more doctors and nurses in permanent posts can improve care at health centres; the opposition often criticises that posts take a long time to fill. Here we give the Andalusian Government's figures, and final approval still has to be confirmed."
+    ],
+    "nota_actualizacion": null
+   }
+  },
+  {
+   "id": "pensiones-2027-suben-3-5-minimas-14-2",
+   "seccion": "eco",
+   "dibujo": "calendar",
+   "titular": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 %, según el Gobierno",
+   "entradilla": "La subida de las pensiones contributivas se calcula con la media de la inflación de los últimos doce meses y se aplica desde el 1 de enero.",
+   "parrafos": [
+    "El Gobierno ha aprobado, mediante un [[real decreto-ley|rdl]] de mediados de diciembre, la revalorización de casi 13 millones de [[pensiones|pension]] y prestaciones para 2027. Las pensiones contributivas, las que se cobran por haber cotizado trabajando, subirán un 3,5 % desde el 1 de enero. Esa cifra no se decide a dedo: sale de la media del [[IPC|ipc]], el índice que mide cuánto suben los precios, entre diciembre de 2025 y noviembre de 2026, según el método fijado por ley. Así, quien cobra 1.000 euros al mes pasará a cobrar 1.035, aunque los precios subieron más en varios meses de 2026.",
+    "Las pensiones mínimas y las no contributivas, las que cobra quien no pudo cotizar lo suficiente, subirán más: entre un 8,8 % y un 14,2 %, según el tipo de pensión. El Ingreso Mínimo Vital, la ayuda para hogares con muy pocos recursos, aumentará un 14,1 %. Para una familia con abuelos jubilados, esto significa más dinero para gastos como la calefacción o la comida, pero también más gasto público, que se paga con las cotizaciones de quienes trabajan y con impuestos. Por eso las pensiones son uno de los temas más debatidos de la economía española. Son las cifras comunicadas por el Gobierno."
+   ],
+   "busqueda_imagenes": "revalorización pensiones 2027 Seguridad Social",
+   "fuentes": [
+    "La Moncloa",
+    "Ministerio de Inclusión, Seguridad Social y Migraciones",
+    "Diario de Avisos (El Español)",
+    "OKDiario"
+   ],
+   "publicada": "2026-12-26",
+   "actualizada": null,
+   "nota_actualizacion": null,
+   "en": {
+    "titular": "Pensions will rise 3.5% in 2027 and minimum pensions by up to 14.2%, according to the Government",
+    "entradilla": "The rise in contributory pensions is calculated from the average inflation of the last twelve months and applies from 1 January.",
+    "parrafos": [
+     "The Government has approved, through a [[royal decree-law|rdl]] in mid-December, the uprating of almost 13 million [[pensions|pension]] and benefits for 2027. Contributory pensions, paid to people who worked and paid in, will rise 3.5% from 1 January. That figure is not decided arbitrarily: it comes from the average of the [[CPI|ipc]], the index that measures how much prices rise, between December 2025 and November 2026, under the method set by law. So someone receiving 1,000 euros a month will receive 1,035, although prices rose by more in several months of 2026.",
+     "Minimum and non-contributory pensions, paid to people who could not pay in enough, will rise by more: between 8.8% and 14.2%, depending on the type of pension. The Minimum Living Income, the benefit for households with very few resources, will increase by 14.1%. For a family with retired grandparents, this means more money for costs such as heating or food, but also more public spending, which is paid for by the contributions of people who work and by taxes. That is why pensions are one of the most debated topics in the Spanish economy. These are the figures announced by the Government."
     ],
     "nota_actualizacion": null
    }
@@ -4301,9 +4295,9 @@
    }
   }
  },
- "edicion_en": "Friday 25 December 2026",
+ "edicion_en": "Saturday 26 December 2026",
  "destacada": {
   "id": "ucrania-ataques-mientras-se-habla-de-paz",
-  "fecha": "2026-12-25"
+  "fecha": "2026-12-26"
  }
 }
