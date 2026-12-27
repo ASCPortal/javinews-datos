@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-26T07:30:00+01:00",
- "edicion": "Sábado 26 de diciembre de 2026",
+ "actualizado": "2026-12-27T07:30:00+01:00",
+ "edicion": "Domingo 27 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -328,11 +328,11 @@
    "id": "ormuz-el-estrecho-que-hace-temblar-al-mundo",
    "seccion": "int",
    "dibujo": "tanker",
-   "titular": "Ormuz: Irán cuenta doce incidentes con petroleros desde el martes y dice haber capturado un dron de EEUU",
-   "entradilla": "Son datos de fuentes iraníes sin verificar; Estados Unidos mantiene su bloqueo naval y las negociaciones de paz siguen estancadas.",
+   "titular": "Ormuz: Irán dice que seis petroleros chocaron con minas el viernes, y Estados Unidos mantiene su bloqueo naval",
+   "entradilla": "Son versiones iraníes sin verificar: otros medios citan cuatro buques; las negociaciones de paz siguen estancadas.",
    "parrafos": [
     "El 28 de febrero, Estados Unidos e Israel bombardearon [[Irán|iran]]. En los primeros ataques murió el líder supremo, Alí Jamenei, y hubo miles de muertos, muchos civiles. Irán respondió y cerró casi por completo el [[estrecho de Ormuz|ormuz]], por donde pasa una quinta parte del [[petróleo|petroleo]] del mundo, y el precio del crudo subió un 40 %. En abril hubo un [[alto el fuego|altoelfuego]], pero las negociaciones fracasaron y en julio Estados Unidos impuso un [[bloqueo naval|bloqueo]] a Irán.",
-    "Desde el martes 22 de diciembre ya son doce los incidentes con petroleros en el estrecho, según Irán. El miércoles 23, la Guardia Revolucionaria dijo que otros dos buques chocaron con minas navales cerca de Omán al intentar cruzar con escolta estadounidense, que tres petroleros se incendiaron y que capturó un dron estadounidense MQM-170, derribado al sur de la isla de Qeshm. Teherán sostiene que solo es seguro pasar por las rutas que autorizan sus Fuerzas Armadas. Son datos de fuentes iraníes, no verificados de forma independiente. Estados Unidos mantiene su bloqueo a los puertos iraníes. El 20 de diciembre, la agencia británica UKMTO ya había informado del incendio de dos buques sin señalar a ningún responsable."
+    "Según las Fuerzas Armadas iraníes, el viernes 25 de diciembre seis petroleros chocaron con minas navales en el estrecho y se incendiaron; otros medios citan cuatro, atribuyéndolo a la Guardia Revolucionaria. Irán afirma que dos navegaban bajo cobertura de aviones de combate estadounidenses e intentaban sacar petróleo de contrabando, y sostiene que solo es seguro pasar por las rutas que autorizan sus Fuerzas Armadas. No ha identificado los buques ni dado datos de víctimas, y EFE no pudo verificarlo. El 23 de diciembre ya había dicho que capturó un dron estadounidense MQM-170. Estados Unidos mantiene su bloqueo a los puertos iraníes."
    ],
    "busqueda_imagenes": "estrecho de Ormuz mapa",
    "fuentes": [
@@ -349,19 +349,22 @@
     "Infobae",
     "Moncloa.com",
     "Prensa Latina",
-    "The Objective"
+    "The Objective",
+    "Cooperativa",
+    "Pauta",
+    "Yahoo Noticias"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-24",
-   "nota_actualizacion": "El 23 de diciembre Irán habló de doce incidentes con petroleros desde el martes y dijo haber capturado un dron estadounidense.",
+   "actualizada": "2026-12-27",
+   "nota_actualizacion": "El 25 de diciembre Irán dijo que seis petroleros chocaron con minas en Ormuz; otros medios hablan de cuatro y nada está verificado.",
    "en": {
-    "titular": "Hormuz: Iran counts twelve tanker incidents since Tuesday and says it captured a US drone",
-    "entradilla": "These are unverified claims from Iranian sources; the United States keeps its naval blockade and peace talks remain stalled.",
+    "titular": "Hormuz: Iran says six tankers hit mines on Friday, and the United States keeps its naval blockade",
+    "entradilla": "These are unverified Iranian claims: other outlets cite four ships; peace talks remain stalled.",
     "parrafos": [
      "On 28 February, the United States and Israel bombed [[Iran|iran]]. In the first attacks the supreme leader, Ali Khamenei, was killed, and thousands died, many of them civilians. Iran responded and almost completely closed the [[Strait of Hormuz|ormuz]], through which a fifth of the world's [[oil|petroleo]] passes, and the price of crude rose by 40%. In April there was a [[ceasefire|altoelfuego]], but negotiations failed and in July the United States imposed a [[naval blockade|bloqueo]] on Iran.",
-     "Since Tuesday 22 December there have been twelve incidents involving tankers in the strait, according to Iran. On Wednesday 23, the Revolutionary Guard said two more ships hit naval mines near Oman while trying to cross with a US escort, that three tankers caught fire and that it captured a US MQM-170 drone shot down south of Qeshm island. Tehran maintains that passage is only safe along routes approved by its armed forces. These are claims from Iranian sources, not independently verified. The United States keeps its blockade of Iranian ports. On 20 December, the British agency UKMTO had already reported two ships on fire without naming anyone responsible."
+     "According to Iran's armed forces, on Friday 25 December six tankers hit naval mines in the strait and caught fire; other outlets cite four, attributing it to the Revolutionary Guard. Iran claims two were sailing under cover of US fighter jets and trying to smuggle out oil, and maintains that passage is only safe along routes approved by its armed forces. It has not identified the ships or given casualty figures, and EFE could not verify it. On 23 December it had already said it captured a US MQM-170 drone. The United States keeps its blockade of Iranian ports."
     ],
-    "nota_actualizacion": "On 23 December Iran spoke of twelve tanker incidents since Tuesday and said it captured a US drone."
+    "nota_actualizacion": "On 25 December Iran said six tankers hit mines in Hormuz; other outlets say four and nothing is verified."
    }
   },
   {
@@ -439,11 +442,11 @@
    "id": "ucrania-ataques-mientras-se-habla-de-paz",
    "seccion": "int",
    "dibujo": "sunflower",
-   "titular": "Ucrania: la tregua de Navidad termina sin prórroga, entre acusaciones cruzadas y civiles muertos en ambos bandos",
-   "entradilla": "Moscú descarta alargarla; quedan dos pausas más pactadas, del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+   "titular": "Ucrania: Rusia ataca Kiev con misiles y drones nada más acabar la tregua de Navidad, y quedan dos pausas más",
+   "entradilla": "Hubo al menos un muerto y más de diez heridos, y amplias zonas de la capital sin agua ni luz; Moscú había descartado prorrogar la pausa.",
    "parrafos": [
-    "Rusia y Ucrania aceptaron, con mediación de Estados Unidos, tres pausas breves en la guerra: del 24 al 26 de diciembre por la Navidad, del 31 de diciembre al 2 de enero por el Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa. No es un alto el fuego permanente ni un acuerdo de paz. La primera terminó a las 00:01 del sábado 26 (hora de Moscú) y el Kremlin descartó prorrogarla, aunque [[Zelenski|zelenski]] había propuesto alargarla. Horas antes de que empezara, Rusia lanzó misiles y drones contra varias ciudades, entre ellas [[Kiev|kiev]] y Zaporiyia; según las fuentes, murieron entre 17 y 20 civiles.",
-    "Durante la pausa, ambos bandos se acusaron de romperla. Según Zelenski, la situación fue en general tranquila, sin ataques masivos con misiles ni drones, aunque denunció algunas violaciones rusas; el Ministerio de Defensa ruso acusó a Ucrania de miles de violaciones. La parte ucraniana informó de dos muertos en Donetsk, y Infobae habla de civiles muertos y heridos en los dos bandos. Moscú advirtió de que respondería de inmediato y a gran escala si Kiev rompía la tregua. Ninguna versión se ha verificado de forma independiente. Antes, el 2 de diciembre, la [[OTAN|otan]] había acabado una reunión sin acuerdo para derribar misiles rusos sobre Ucrania, y su secretario general, Mark Rutte, dijo que no había ni alto el fuego."
+    "Rusia y Ucrania aceptaron, con mediación de Estados Unidos, tres pausas breves en la guerra: del 24 al 26 de diciembre por la Navidad, del 31 de diciembre al 2 de enero por el Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa. No es un alto el fuego permanente ni un acuerdo de paz. El Kremlin descartó prorrogar la primera, aunque [[Zelenski|zelenski]] había propuesto alargarla. Nada más terminar, Rusia lanzó misiles balísticos y drones contra [[Kiev|kiev]]: según AP, murió una persona y más de una docena resultaron heridas, y amplias zonas de la ciudad se quedaron sin agua y con cortes de electricidad.",
+    "Moscú dijo que había atacado una central de cogeneración que, según su versión, abastecía al ejército ucraniano; Kiev habla de ataques contra infraestructuras de energía y de agua. Durante la pausa, ambos bandos se habían acusado de romperla, y Zelenski ha advertido de que habrá más ataques rusos. Ninguna versión se ha verificado de forma independiente. Antes, el 2 de diciembre, la [[OTAN|otan]] había acabado una reunión sin acuerdo para derribar misiles rusos sobre Ucrania, y su secretario general, Mark Rutte, dijo que no había ni alto el fuego."
    ],
    "busqueda_imagenes": "Kiev Ucrania",
    "fuentes": [
@@ -508,19 +511,22 @@
     "Ecuavisa",
     "Diario Libre",
     "El Nacional (Venezuela)",
-    "Yahoo Noticias"
+    "Yahoo Noticias",
+    "AP",
+    "Ámbito",
+    "Infobae (agencias)"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-26",
-   "nota_actualizacion": "La tregua de Navidad terminó el 26 de diciembre sin prórroga, con acusaciones de violaciones y civiles muertos en ambos bandos.",
+   "actualizada": "2026-12-27",
+   "nota_actualizacion": "Rusia atacó Kiev con misiles y drones nada más acabar la tregua de Navidad: al menos un muerto, más de diez heridos y cortes de agua y luz.",
    "en": {
-    "titular": "Ukraine: the Christmas truce ends without extension, amid mutual accusations and civilians killed on both sides",
-    "entradilla": "Moscow rules out prolonging it; two more agreed pauses remain, from 31 December to 2 January and from 6 to 8 January.",
+    "titular": "Ukraine: Russia hits Kyiv with missiles and drones just after the Christmas truce ends, with two more pauses to come",
+    "entradilla": "At least one person died and more than ten were hurt, and large parts of the capital lost water and power; Moscow had ruled out extending the pause.",
     "parrafos": [
-     "Russia and Ukraine agreed, with United States mediation, to three short pauses in the war: 24 to 26 December for Christmas, 31 December to 2 January for New Year and 6 to 8 January for Orthodox Christmas. It is neither a permanent ceasefire nor a peace deal. The first ended at 00:01 on Saturday 26 (Moscow time) and the Kremlin ruled out extending it, although [[Zelensky|zelenski]] had proposed prolonging it. Hours before it began, Russia fired missiles and drones at several cities, including [[Kyiv|kiev]] and Zaporizhzhia; according to the sources, between 17 and 20 civilians died.",
-     "During the pause, both sides accused each other of breaking it. According to Zelensky, the situation was generally calm, with no mass missile or drone attacks, although he reported some Russian violations; Russia's Defence Ministry accused Ukraine of thousands of violations. The Ukrainian side reported two dead in Donetsk, and Infobae speaks of civilians killed and wounded on both sides. Moscow warned that it would respond immediately and on a large scale if Kyiv broke the truce. Neither version has been independently verified. Earlier, on 2 December, [[NATO|otan]] had ended a meeting without agreement to shoot down Russian missiles over Ukraine, and its secretary general, Mark Rutte, said there was not even a ceasefire."
+     "Russia and Ukraine agreed, with United States mediation, to three short pauses in the war: 24 to 26 December for Christmas, 31 December to 2 January for New Year and 6 to 8 January for Orthodox Christmas. It is neither a permanent ceasefire nor a peace deal. The Kremlin ruled out extending the first one, although [[Zelensky|zelenski]] had proposed prolonging it. Right after it ended, Russia fired ballistic missiles and drones at [[Kyiv|kiev]]: according to AP, one person died and more than a dozen were injured, and large parts of the city were left without water and with power cuts.",
+     "Moscow said it had hit a cogeneration plant which, in its version, supplied the Ukrainian army; Kyiv speaks of attacks on energy and water infrastructure. During the pause, both sides had accused each other of breaking it, and Zelensky has warned of more Russian attacks. Neither version has been independently verified. Earlier, on 2 December, [[NATO|otan]] had ended a meeting without agreement to shoot down Russian missiles over Ukraine, and its secretary general, Mark Rutte, said there was not even a ceasefire."
     ],
-    "nota_actualizacion": "The Christmas truce ended on 26 December without extension, with accusations of violations and civilians killed on both sides."
+    "nota_actualizacion": "Russia attacked Kyiv with missiles and drones just after the Christmas truce ended: at least one dead, more than ten injured and water and power cuts."
    }
   },
   {
@@ -4295,9 +4301,9 @@
    }
   }
  },
- "edicion_en": "Saturday 26 December 2026",
+ "edicion_en": "Sunday 27 December 2026",
  "destacada": {
   "id": "ucrania-ataques-mientras-se-habla-de-paz",
-  "fecha": "2026-12-26"
+  "fecha": "2026-12-27"
  }
 }
