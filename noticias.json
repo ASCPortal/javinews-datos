@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-27T07:30:00+01:00",
- "edicion": "Domingo 27 de diciembre de 2026",
+ "actualizado": "2026-12-28T07:30:00+01:00",
+ "edicion": "Lunes 28 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -878,11 +878,11 @@
    "id": "arranca-campana-29n-cis-psoe-40db-pp",
    "seccion": "es",
    "dibujo": "ballot",
-   "titular": "El PP preside el Congreso con 186 votos de PP, Vox y UPN, y el Rey abre el 28 las consultas para investir a Feijóo",
-   "entradilla": "Cayetana Álvarez de Toledo presidirá la Cámara; Vox tendrá la vicepresidencia primera, pero aún no está decidido si entrará en el Gobierno.",
+   "titular": "El Rey abre las consultas para investir a Feijóo: ERC, Junts y Bildu no acuden y el debate se espera la semana del 11 de enero",
+   "entradilla": "Felipe VI recibe a los partidos el 28 y 29 de diciembre; Vox dice que la investidura está hecha, pero aún no aclara si entrará en el Gobierno.",
    "parrafos": [
     "El domingo 29 de noviembre se votó en las [[elecciones anticipadas|elecciones]] generales y el PP de [[Alberto Núñez Feijóo|feijoo]] fue el partido más votado. Según el escrutinio provisional, el PP logró unos 132 diputados y el 32,5 % de los votos, el PSOE de [[Pedro Sánchez|sanchez]] 116 y Vox 52, unos 19 más que antes. Hacen falta 176 diputados para la mayoría absoluta del [[Congreso|congreso]]. El miércoles 23 de diciembre se constituyeron las [[Cortes Generales|cortes]]: la popular Cayetana Álvarez de Toledo fue elegida presidenta del Congreso con 186 votos, los de PP, Vox y UPN, frente a los 157 de la socialista Francina Armengol.",
-    "Según los medios, PP y Vox suman entre 184 y 186 escaños, así que Feijóo necesita a Vox para ser investido; el PSOE descarta facilitarlo. Su primer pacto reparte la Mesa del Congreso: el PP se queda la presidencia y Vox la vicepresidencia primera, para la que se menciona a Pepa Millán. Santiago Abascal, líder de Vox, ha dicho que garantizará la [[investidura|investidura]], pero no ha aclarado si su partido entrará en el Gobierno. El Rey consultará a los partidos el 28 y 29 de diciembre, y Feijóo quiere el debate de investidura la semana del 11 de enero. Mientras, el Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]]."
+    "Según los medios, PP y Vox suman entre 184 y 186 escaños, así que [[Alberto Núñez Feijóo|feijoo]] necesita a Vox para ser investido; el PSOE descarta facilitarlo. Este lunes 28, el Rey empezó la ronda de consultas, que cierra el martes 29 con el propio Feijóo. Según varios medios, ERC, Junts y EH Bildu no acuden. Después, la presidenta del Congreso fijará la fecha del pleno: Feijóo quiere el debate la semana del 11 de enero. Santiago Abascal, líder de Vox, asegura que la [[investidura|investidura]] está garantizada, pero su partido no ha aclarado si entrará en el Gobierno. Mientras, el Gobierno de Sánchez sigue [[en funciones|gobiernoenfunciones]]."
    ],
    "busqueda_imagenes": "resultados elecciones generales 29N Feijóo Sánchez Abascal",
    "fuentes": [
@@ -915,19 +915,22 @@
     "EFE",
     "Vozpópuli",
     "COPE",
-    "Libertad Digital"
+    "Libertad Digital",
+    "Público",
+    "Telecinco",
+    "Ara"
    ],
    "publicada": "2026-11-13",
-   "actualizada": "2026-12-24",
-   "nota_actualizacion": "El 23 de diciembre se constituyeron las Cortes: Cayetana Álvarez de Toledo (PP) preside el Congreso con 186 votos; el Rey consulta a los partidos el 28 y 29.",
+   "actualizada": "2026-12-28",
+   "nota_actualizacion": "El 28 de diciembre el Rey empezó las consultas con los partidos; ERC, Junts y Bildu no acuden y la investidura se espera en enero.",
    "en": {
-    "titular": "PP takes the Congress chair with 186 votes from PP, Vox and UPN, and the King opens consultations on 28 December to choose Feijóo as candidate",
-    "entradilla": "Cayetana Álvarez de Toledo will preside over the chamber; Vox gets the first vice-presidency, but it is not yet decided whether it will join the Government.",
+    "titular": "The King opens consultations to choose Feijóo as candidate: ERC, Junts and Bildu stay away and the debate is expected the week of 11 January",
+    "entradilla": "Felipe VI sees the parties on 28 and 29 December; Vox says the investiture is settled, but has not made clear whether it will join the Government.",
     "parrafos": [
      "On Sunday 29 November Spain voted in the general [[early election|elecciones]] and the PP of [[Alberto Núñez Feijóo|feijoo]] was the most-voted party. According to the provisional count, the PP won about 132 deputies and 32.5% of the vote, the PSOE of [[Pedro Sánchez|sanchez]] 116 and Vox 52, around 19 more than before. 176 deputies are needed for an absolute majority in [[Congress|congreso]]. On Wednesday 23 December the [[Cortes Generales|cortes]] were constituted: the PP's Cayetana Álvarez de Toledo was elected president of Congress with 186 votes, from PP, Vox and UPN, against 157 for the Socialist Francina Armengol.",
-     "According to the media, PP and Vox together hold between 184 and 186 seats, so Feijóo needs Vox to be voted in as prime minister; the PSOE rules out helping him. Their first deal shares out the Congress Bureau: the PP keeps the presidency and Vox the first vice-presidency, for which Pepa Millán is mentioned. Santiago Abascal, Vox's leader, has said he will guarantee the [[investiture vote|investidura]], but has not made clear whether his party will join the Government. The King will consult the parties on 28 and 29 December, and Feijóo wants the investiture debate in the week of 11 January. Meanwhile, Sánchez's Government remains [[caretaker|gobiernoenfunciones]]."
+     "According to the media, PP and Vox together hold between 184 and 186 seats, so [[Alberto Núñez Feijóo|feijoo]] needs Vox to be voted in as prime minister; the PSOE rules out helping him. On Monday 28, the King began the round of consultations, which ends on Tuesday 29 with Feijóo himself. According to several outlets, ERC, Junts and EH Bildu are not attending. Afterwards, the president of Congress will set the date of the plenary session: Feijóo wants the debate in the week of 11 January. Santiago Abascal, Vox's leader, says the [[investiture vote|investidura]] is guaranteed, but his party has not made clear whether it will join the Government. Meanwhile, Sánchez's Government remains [[caretaker|gobiernoenfunciones]]."
     ],
-    "nota_actualizacion": "On 23 December the Cortes were constituted: Cayetana Álvarez de Toledo (PP) presides over Congress with 186 votes; the King consults the parties on 28 and 29 December."
+    "nota_actualizacion": "On 28 December the King began consultations with the parties; ERC, Junts and Bildu are not attending and the investiture is expected in January."
    }
   },
   {
@@ -4301,9 +4304,9 @@
    }
   }
  },
- "edicion_en": "Sunday 27 December 2026",
+ "edicion_en": "Monday 28 December 2026",
  "destacada": {
-  "id": "ucrania-ataques-mientras-se-habla-de-paz",
-  "fecha": "2026-12-27"
+  "id": "arranca-campana-29n-cis-psoe-40db-pp",
+  "fecha": "2026-12-28"
  }
 }
