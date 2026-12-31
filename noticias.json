@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-30T07:30:00+01:00",
- "edicion": "Miércoles 30 de diciembre de 2026",
+ "actualizado": "2026-12-31T07:30:00+01:00",
+ "edicion": "Jueves 31 de diciembre de 2026",
  "secciones": [
   {
    "id": "es",
@@ -442,11 +442,11 @@
    "id": "ucrania-ataques-mientras-se-habla-de-paz",
    "seccion": "int",
    "dibujo": "sunflower",
-   "titular": "Ucrania: Zelenski advierte de un ataque ruso masivo contra Kiev antes de la tregua de Año Nuevo",
-   "entradilla": "Según medios, Rusia reanudó los ataques sobre la capital horas antes de la segunda pausa, que debe empezar el 31 de diciembre.",
+   "titular": "Ucrania: arranca la tregua de Año Nuevo de 48 horas tras un intercambio de prisioneros, mientras Kiev pide una pausa de dos semanas",
+   "entradilla": "Rusia y Ucrania pararon el fuego a las 00:01 del jueves, hora de Moscú, pero Moscú se reserva responder a cualquier violación.",
    "parrafos": [
-    "Rusia y Ucrania aceptaron, con mediación de Estados Unidos, tres pausas breves en la guerra: del 24 al 26 de diciembre por la Navidad, del 31 de diciembre al 2 de enero por el Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa. No es un alto el fuego permanente ni un acuerdo de paz. Nada más terminar la primera, Rusia atacó [[Kiev|kiev]] con misiles y drones: según AP, murió una persona y más de una docena resultaron heridas, y amplias zonas quedaron sin agua ni luz.",
-    "El 29 de diciembre, [[Zelenski|zelenski]] advirtió, citando informes de inteligencia, de que Rusia prepara nuevos ataques masivos con decenas de misiles contra la infraestructura de Kiev antes de la segunda pausa, y dijo que la noche y el día siguientes podían ser «muy difíciles». Según algunos medios, Rusia reanudó los ataques sobre la capital horas después. Moscú afirmó que Ucrania intentó atacar con drones una residencia de Putin; Zelenski lo niega y dice que Moscú «inventó» el relato. Ninguna versión se ha verificado de forma independiente."
+    "Rusia y Ucrania aceptaron, con mediación de Estados Unidos, tres pausas breves en la guerra: del 24 al 26 de diciembre por la Navidad, de 48 horas por el Año Nuevo y el 6 y 7 de enero por la Navidad ortodoxa. No es un alto el fuego permanente ni un acuerdo de paz. Tras terminar la primera, Rusia atacó [[Kiev|kiev]] con misiles y drones: según AP, murió una persona y más de una docena resultaron heridas, y amplias zonas quedaron sin agua ni luz. El 29 de diciembre, [[Zelenski|zelenski]] había avisado de nuevos ataques masivos antes de la segunda pausa.",
+    "Según Infobae y EFE, la segunda tregua entró en vigor a las 00:01 del jueves 31, hora de Moscú, y dura 48 horas. Fue precedida por un intercambio de cientos de prisioneros; Ucrania anunció otro de 500 soldados por bando el día 7. El Ministerio de Defensa ruso ordenó parar artillería, aviación, misiles y drones, pero se reservó el derecho a responder si Kiev incumple o ataca regiones rusas. Kiev pidió un alto el fuego de al menos dos semanas y Moscú lo rechazó; Rusia exige que Ucrania se retire de las zonas del Donbás que aún controla, y Kiev se niega. Los datos de cada bando no se han verificado de forma independiente."
    ],
    "busqueda_imagenes": "Kiev Ucrania",
    "fuentes": [
@@ -514,19 +514,22 @@
     "Yahoo Noticias",
     "AP",
     "Ámbito",
-    "Infobae (agencias)"
+    "Infobae (agencias)",
+    "Univision",
+    "La Tercera",
+    "Perfil"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-12-30",
-   "nota_actualizacion": "El 29 de diciembre Zelenski advirtió de un ataque ruso masivo contra Kiev antes de la tregua de Año Nuevo; Moscú y Kiev se acusan mutuamente.",
+   "actualizada": "2026-12-31",
+   "nota_actualizacion": "El 31 de diciembre empezó la tregua de Año Nuevo de 48 horas, tras un canje de prisioneros; Kiev pedía dos semanas y Moscú lo rechazó.",
    "en": {
-    "titular": "Ukraine: Zelensky warns of a massive Russian attack on Kyiv before the New Year truce",
-    "entradilla": "According to media, Russia resumed attacks on the capital hours before the second pause, due to start on 31 December.",
+    "titular": "Ukraine: 48-hour New Year truce begins after a prisoner exchange, while Kyiv asks for a two-week pause",
+    "entradilla": "Russia and Ukraine stopped firing at 00:01 on Thursday, Moscow time, but Moscow reserves the right to respond to any violation.",
     "parrafos": [
-     "Russia and Ukraine agreed, with United States mediation, to three short pauses in the war: 24 to 26 December for Christmas, 31 December to 2 January for New Year and 6 to 8 January for Orthodox Christmas. It is neither a permanent ceasefire nor a peace deal. Right after the first one ended, Russia hit [[Kyiv|kiev]] with missiles and drones: according to AP, one person died and more than a dozen were injured, and large areas were left without water or power.",
-     "On 29 December, [[Zelensky|zelenski]] warned, citing intelligence reports, that Russia is preparing new massive attacks with dozens of missiles on Kyiv's infrastructure before the second pause, and said the coming night and day could be 'very difficult'. According to some outlets, Russia resumed attacks on the capital hours later. Moscow claimed Ukraine tried to attack a Putin residence with drones; Zelensky denies it and says Moscow 'invented' the story. None of the versions has been independently verified."
+     "Russia and Ukraine agreed, with United States mediation, to three short pauses in the war: 24 to 26 December for Christmas, 48 hours for New Year, and 6 and 7 January for Orthodox Christmas. It is neither a permanent ceasefire nor a peace deal. After the first one ended, Russia hit [[Kyiv|kiev]] with missiles and drones: according to AP, one person died and more than a dozen were injured, and large areas were left without water or power. On 29 December, [[Zelensky|zelenski]] had warned of new massive attacks before the second pause.",
+     "According to Infobae and EFE, the second truce took effect at 00:01 on Thursday 31, Moscow time, and lasts 48 hours. It was preceded by an exchange of hundreds of prisoners; Ukraine announced another of 500 soldiers per side on the 7th. Russia's Defence Ministry ordered artillery, aviation, missiles and drones to stop, but reserved the right to respond if Kyiv breaks it or attacks Russian regions. Kyiv asked for a ceasefire of at least two weeks and Moscow refused; Russia demands that Ukraine withdraw from the parts of the Donbas it still controls, and Kyiv refuses. Each side's claims have not been independently verified."
     ],
-    "nota_actualizacion": "On 29 December Zelensky warned of a massive Russian attack on Kyiv before the New Year truce; Moscow and Kyiv accuse each other."
+    "nota_actualizacion": "On 31 December the 48-hour New Year truce began after a prisoner exchange; Kyiv asked for two weeks and Moscow refused."
    }
   },
   {
@@ -749,32 +752,32 @@
    "id": "ipc-septiembre-2026-sube-49",
    "seccion": "eco",
    "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><path class=\"d-l\" d=\"M12 18 H26 L36 58 H88 L98 28 H30\"/><rect class=\"d-b\" x=\"40\" y=\"30\" width=\"16\" height=\"22\"/><rect class=\"d-y\" x=\"60\" y=\"34\" width=\"14\" height=\"18\"/><rect class=\"d-g\" x=\"76\" y=\"38\" width=\"10\" height=\"14\"/><circle class=\"d-i\" cx=\"42\" cy=\"70\" r=\"6\"/><circle class=\"d-i\" cx=\"82\" cy=\"70\" r=\"6\"/><path class=\"d-a\" d=\"M96 6 L110 6 L110 20 M110 6 L94 22\"/><path class=\"d-l\" d=\"M96 6 L110 6 L110 20 M110 6 L94 22\"/></svg>",
-   "titular": "La inflación baja al 4,1 % en noviembre, según el avance del INE, por el abaratamiento de los carburantes",
-   "entradilla": "Los precios cayeron un 0,6 % respecto a octubre; el dato definitivo, con el detalle por productos, llegará el 15 de diciembre.",
+   "titular": "La inflación cierra 2026 en el 3,5 % en diciembre, según el avance del INE, por la bajada de los carburantes",
+   "entradilla": "Es cinco décimas menos que en noviembre; la media del año es del 3,6 % y la cesta de la compra sigue subiendo casi un 5 %.",
    "parrafos": [
-    "El viernes 27 de noviembre, el [[INE|ine]] publicó su estimación adelantada del [[IPC|ipc]] de noviembre: los precios están un 4,1 % más altos que hace un año, ocho décimas menos que el 4,9 % de octubre. Respecto al mes anterior bajaron un 0,6 %. Según el INE, el descenso se debe sobre todo al abaratamiento de los carburantes. Es un dato provisional: el definitivo, con el desglose por productos, se publicará el 15 de diciembre. La [[inflación|inflacion]] baja, pero sigue por encima del 4 % por cuarto mes seguido, en niveles que no se veían desde febrero de 2023. La guerra con Irán ha disparado el precio del [[petróleo|petroleo]].",
-    "Esto importa porque, con el mismo dinero, se compran menos cosas, y los sueldos no siempre suben al mismo ritmo. Que los precios bajen en un mes alivia el gasto en gasolina, pero no devuelve lo que ya ha subido. También afecta a las [[pensiones|pension]]: por ley, cada año suben según la inflación media entre diciembre y noviembre, así que el dato definitivo de noviembre completará ese cálculo para la subida de 2027. Subir las pensiones con la inflación protege el poder de compra de los pensionistas, pero supone más gasto para el Estado."
+    "El miércoles 30 de diciembre, el [[INE|ine]] publicó su estimación adelantada del [[IPC|ipc]] de diciembre: los precios están un 3,5 % más altos que hace un año, cinco décimas menos que en noviembre. Respecto al mes anterior bajaron un 0,2 %, y la inflación subyacente, que deja fuera la energía y los alimentos frescos, se mantiene en el 2,6 %. Según el INE, la moderación se debe sobre todo al abaratamiento de los carburantes. Es un dato provisional: el definitivo se publicará el 14 de enero. La media de 2026 queda en el 3,6 %, nueve décimas más que en 2025.",
+    "Para una familia, un 3,5 % significa que con el mismo dinero compra menos que hace un año, y los sueldos no siempre suben igual. Según varios medios, los alimentos frescos siguen más caros, con la cesta de la compra subiendo cerca de un 5 %, así que el alivio en la gasolina no se nota igual en el supermercado. La guerra con Irán ha encarecido el [[petróleo|petroleo]] y la [[inflación|inflacion]] se mantiene por encima del 3 %. También influye en las [[pensiones|pension]], que se revalorizan según la inflación."
    ],
-   "busqueda_imagenes": "IPC noviembre 2026 INE adelantado 4,1%",
+   "busqueda_imagenes": "IPC diciembre 2026 INE adelantado 3,5%",
    "fuentes": [
     "INE",
     "Rankia",
-    "El Diario de Madrid",
-    "Merca2",
+    "El Salto",
     "Que.es",
-    "Onda Aragonesa"
+    "Consumidor Global",
+    "Diario Crítico"
    ],
    "publicada": "2026-10-02",
-   "actualizada": "2026-11-28",
-   "nota_actualizacion": "El 27 de noviembre el INE adelantó que la inflación bajó en noviembre al 4,1 %, desde el 4,9 % de octubre, por los carburantes.",
+   "actualizada": "2026-12-31",
+   "nota_actualizacion": "El 30 de diciembre el INE adelantó que la inflación bajó en diciembre al 3,5 %, desde el 4 % de noviembre, por los carburantes.",
    "en": {
-    "titular": "Inflation falls to 4.1% in November, according to the INE's flash estimate, as fuel gets cheaper",
-    "entradilla": "Prices fell 0.6% compared with October; the final figure, with the breakdown by product, will be published on 15 December.",
+    "titular": "Inflation closes 2026 at 3.5% in December, according to the INE's flash estimate, as fuel prices fall",
+    "entradilla": "It is five tenths of a point below November; the average for the year is 3.6% and the shopping basket is still rising almost 5%.",
     "parrafos": [
-     "On Friday 27 November, the [[INE|ine]] published its flash estimate of November [[CPI|ipc]]: prices are 4.1% higher than a year ago, eight tenths of a point below October's 4.9%. Compared with the previous month they fell by 0.6%. According to the INE, the drop is mainly due to cheaper fuel. It is a provisional figure: the final one, with the breakdown by product, will be published on 15 December. [[Inflation|inflacion]] is falling, but it remains above 4% for a fourth month in a row, at levels not seen since February 2023. The war with Iran has sent the price of [[oil|petroleo]] soaring.",
-     "This matters because the same money buys fewer things, and wages do not always rise at the same pace. Prices falling in a single month eases the cost of petrol, but does not give back what has already risen. It also affects [[pensions|pension]]: by law, each year they rise in line with average inflation between December and November, so the final November figure will complete that calculation for the 2027 increase. Raising pensions with inflation protects pensioners' purchasing power, but means more spending for the State."
+     "On Wednesday 30 December, the [[INE|ine]] published its flash estimate of December [[CPI|ipc]]: prices are 3.5% higher than a year ago, five tenths of a point below November. Compared with the previous month they fell by 0.2%, and core inflation, which leaves out energy and fresh food, stays at 2.6%. According to the INE, the easing is mainly due to cheaper fuel. It is a provisional figure: the final one will be published on 14 January. The average for 2026 comes to 3.6%, nine tenths of a point more than in 2025.",
+     "For a family, 3.5% means that the same money buys less than a year ago, and wages do not always rise as much. According to several outlets, fresh food remains more expensive, with the shopping basket rising close to 5%, so the relief at the petrol pump is not felt the same way in the supermarket. The war with Iran has made [[oil|petroleo]] dearer and [[inflation|inflacion]] stays above 3%. It also matters for [[pensions|pension]], which are adjusted according to inflation."
     ],
-    "nota_actualizacion": "On 27 November the INE's flash estimate showed inflation fell in November to 4.1%, from 4.9% in October, because of fuel."
+    "nota_actualizacion": "On 30 December the INE's flash estimate showed inflation fell in December to 3.5%, from 4% in November, because of fuel."
    }
   },
   {
@@ -996,54 +999,6 @@
      "For now, according to the spokesperson, there is no evidence of a breach of [[personal data|datospersonales]] affecting the staff as a whole, and the Commission does not attribute the attack to any particular actor. The case shows that AI is not only there to help: it can also be used to attack, which is why the [[cybersecurity|ciberseguridad]] of public institutions, which hold information about many people, matters more and more. The investigation remains open."
     ],
     "nota_actualizacion": null
-   }
-  },
-  {
-   "id": "cop31-antalya-cumbre-clima-financiacion",
-   "seccion": "int",
-   "svg": "<svg viewBox=\"0 0 120 90\" aria-hidden=\"true\"><circle class=\"d-b\" cx=\"52\" cy=\"46\" r=\"32\"/><path class=\"d-g\" d=\"M34 36 Q42 26 54 30 Q60 36 52 42 Q44 46 40 54 Q32 50 34 36 Z\"/><path class=\"d-g\" d=\"M60 54 Q70 48 76 56 Q74 68 64 72 Q58 64 60 54 Z\"/><circle class=\"d-l\" cx=\"52\" cy=\"46\" r=\"32\"/><rect class=\"d-p\" x=\"92\" y=\"12\" width=\"10\" height=\"52\" rx=\"5\"/><rect class=\"d-a\" x=\"95\" y=\"32\" width=\"4\" height=\"34\"/><circle class=\"d-a\" cx=\"97\" cy=\"68\" r=\"8\"/><rect class=\"d-l\" x=\"92\" y=\"12\" width=\"10\" height=\"52\" rx=\"5\"/><circle class=\"d-l\" cx=\"97\" cy=\"68\" r=\"8\"/></svg>",
-   "titular": "La COP31 termina sin acuerdo: la UE y otros países rechazan un pacto final que no menciona los combustibles fósiles",
-   "entradilla": "Tras dos semanas y casi dos días de prórroga, la cumbre del clima de la ONU, la más larga de la historia, se cierra sin texto común.",
-   "parrafos": [
-    "La [[COP31|cop31]], la conferencia de la ONU sobre el [[cambio climático|cambioclimatico]] celebrada en [[Antalya|antalya]] (Turquía), terminó el domingo 22 de noviembre sin un acuerdo global. Duró dos semanas más unas 44 horas de prórroga, y según los medios es la más larga de la historia. Su presidente, el ministro turco Murat Kurum, admitió que el texto final, llamado Pacto de Antalya, no reunió el consenso necesario: en estas cumbres no se aprueba nada si algún país se opone con firmeza. La propuesta no mencionaba directamente los [[combustibles fósiles|fosiles]], es decir, el petróleo, el gas y el carbón.",
-    "Lo rechazaron en la plenaria final la [[Unión Europea|ue]], el Reino Unido, Panamá y varios países insulares del Pacífico, entre otros, que querían una referencia clara a dejar los fósiles, algo ya aceptado en la COP28. Según el borrador del domingo, además, no había cifra para triplicar la ayuda a la adaptación antes de 2035 y se creaba una hoja de ruta hasta la COP32, que será en Adís Abeba para buscar dinero público. Queda por ver qué ocurre con esas propuestas, ya que sin acuerdo no hay decisión formal."
-   ],
-   "busqueda_imagenes": "COP31 Antalya cumbre clima 2026",
-   "fuentes": [
-    "CMNUCC (ONU)",
-    "Moncloa.com",
-    "EcoAvant",
-    "Pacto Mundial",
-    "Yahoo Noticias",
-    "Metro Puerto Rico",
-    "Crónica del Henares",
-    "MCN",
-    "econews",
-    "France 24",
-    "Infobae (agencias)",
-    "Portafolio",
-    "elDiario.es",
-    "Moncloa.com",
-    "Infobae",
-    "Al-Monitor",
-    "Democrata",
-    "Vozpópuli",
-    "El Cronista",
-    "El Argentino",
-    "KCH FM",
-    "Crónica Económica"
-   ],
-   "publicada": "2026-11-09",
-   "actualizada": "2026-11-23",
-   "nota_actualizacion": "El 22 de noviembre la COP31 terminó sin acuerdo: la UE, el Reino Unido, Panamá y países insulares del Pacífico rechazaron un pacto que no mencionaba los combustibles fósiles.",
-   "en": {
-    "titular": "COP31 ends without a deal: the EU and other countries reject a final pact that does not mention fossil fuels",
-    "entradilla": "After two weeks and almost two extra days, the UN climate summit, the longest in history, closes without a common text.",
-    "parrafos": [
-     "The [[COP31|cop31]], the UN conference on [[climate change|cambioclimatico]] held in [[Antalya|antalya]] (Turkey), ended on Sunday 22 November without a global agreement. It lasted two weeks plus about 44 hours of extra time, and according to the media it is the longest in history. Its president, Turkish minister Murat Kurum, admitted that the final text, called the Antalya Pact, did not win the necessary consensus: at these summits nothing is adopted if any country firmly objects. The proposal did not directly mention [[fossil fuels|fosiles]], that is, oil, gas and coal.",
-     "It was rejected in the final plenary session by the [[European Union|ue]], the United Kingdom, Panama and several Pacific island states, among others, who wanted a clear reference to moving away from fossil fuels, something already accepted at COP28. According to Sunday's draft, there was also no figure for tripling aid for adaptation by 2035 and it set up a roadmap until COP32, which will be held in Addis Ababa, to look for public money. It remains to be seen what happens to those proposals, since without an agreement there is no formal decision."
-    ],
-    "nota_actualizacion": "On 22 November COP31 ended without a deal: the EU, the UK, Panama and Pacific island states rejected a pact that did not mention fossil fuels."
    }
   },
   {
@@ -1480,6 +1435,39 @@
     "parrafos": [
      "The Government has approved, through a [[royal decree-law|rdl]] in mid-December, the uprating of almost 13 million [[pensions|pension]] and benefits for 2027. Contributory pensions, paid to people who worked and paid in, will rise 3.5% from 1 January. That figure is not decided arbitrarily: it comes from the average of the [[CPI|ipc]], the index that measures how much prices rise, between December 2025 and November 2026, under the method set by law. So someone receiving 1,000 euros a month will receive 1,035, although prices rose by more in several months of 2026.",
      "Minimum and non-contributory pensions, paid to people who could not pay in enough, will rise by more: between 8.8% and 14.2%, depending on the type of pension. The Minimum Living Income, the benefit for households with very few resources, will increase by 14.1%. For a family with retired grandparents, this means more money for costs such as heating or food, but also more public spending, which is paid for by the contributions of people who work and by taxes. That is why pensions are one of the most debated topics in the Spanish economy. These are the figures announced by the Government."
+    ],
+    "nota_actualizacion": null
+   }
+  },
+  {
+   "id": "eeuu-bombardea-la-habana-cuba-rechaza-rendirse",
+   "seccion": "int",
+   "dibujo": "tanker",
+   "titular": "EE. UU. bombardea una instalación militar y un astillero en La Habana; Cuba rechaza rendirse y niega que haya negociaciones",
+   "entradilla": "Trump justificó el ataque del lunes con una supuesta amenaza de drones, pero admitió que no tenía pruebas directas.",
+   "parrafos": [
+    "En la madrugada del lunes 28 de diciembre, aviones de combate de Estados Unidos bombardearon una instalación militar y un astillero del puerto de La Habana, capital de [[Cuba|cuba]]. [[Donald Trump|trump]] dijo a Fox News que se lanzaron 32 bombas y que allí se construían y probaban drones de ataque, aunque reconoció que no tenía pruebas directas de que Cuba preparara una agresión. Sobre las víctimas hay versiones contradictorias: [[Miguel Díaz-Canel|diazcanel]], presidente cubano, habló de un herido y daños en un edificio; el embajador de EE. UU. ante la [[ONU|onu]], Mike Waltz, dijo que no hubo víctimas.",
+    "Trump amenazó con un ataque «contundente» si La Habana responde. Díaz-Canel rechazó rendirse y puso en duda las pruebas estadounidenses. El miércoles 30, un viceministro cubano aseguró que ahora no hay negociación ni diálogo estructurado con Washington; la Casa Blanca sostiene que ya ha transmitido sus condiciones. Las reacciones en la región se dividen: según medios, México y Brasil condenaron el ataque, y Argentina y Colombia lo respaldaron. Desde comienzos de 2026, EE. UU. frena petroleros con destino a la isla, un [[bloqueo naval|bloqueo]] que agrava su crisis de energía."
+   ],
+   "busqueda_imagenes": "La Habana puerto bombardeo Estados Unidos Cuba",
+   "fuentes": [
+    "elDiario.es",
+    "CNN en Español",
+    "La Nación",
+    "Expansión",
+    "Infobae",
+    "El Tiempo",
+    "Ámbito"
+   ],
+   "publicada": "2026-12-31",
+   "actualizada": null,
+   "nota_actualizacion": null,
+   "en": {
+    "titular": "US bombs a military facility and shipyard in Havana; Cuba refuses to surrender and denies any negotiations",
+    "entradilla": "Trump justified Monday's attack with an alleged drone threat, but admitted he had no direct evidence.",
+    "parrafos": [
+     "In the early hours of Monday 28 December, United States fighter jets bombed a military facility and a shipyard in the port of Havana, the capital of [[Cuba|cuba]]. [[Donald Trump|trump]] told Fox News that 32 bombs were dropped and that attack drones were being built and tested there, although he admitted he had no direct evidence that Cuba was preparing an aggression. There are conflicting accounts of casualties: [[Miguel Díaz-Canel|diazcanel]], the Cuban president, spoke of one person injured and damage to a building; the US ambassador to the [[UN|onu]], Mike Waltz, said there were no casualties.",
+     "Trump threatened a 'forceful' attack if Havana retaliates. Díaz-Canel refused to surrender and questioned the American evidence. On Wednesday 30, a Cuban deputy minister said there are currently no negotiations or structured dialogue with Washington; the White House maintains it has already conveyed its conditions. Reactions in the region are split: according to media, Mexico and Brazil condemned the attack, and Argentina and Colombia backed it. Since early 2026, the US has been stopping tankers heading to the island, a [[naval blockade|bloqueo]] that deepens its energy crisis."
     ],
     "nota_actualizacion": null
    }
@@ -4302,11 +4290,29 @@
     "n": "Public deficit",
     "x": "The amount by which the State spends more than it takes in during a year. To cover it, it has to borrow money."
    }
+  },
+  "cuba": {
+   "t": "lugar",
+   "n": "Cuba",
+   "x": "Isla del Caribe gobernada desde 1959 por un partido comunista único. Está a solo unos 150 km de Florida (EE. UU.) y sufre desde hace décadas sanciones estadounidenses.",
+   "en": {
+    "n": "Cuba",
+    "x": "A Caribbean island governed since 1959 by a single communist party. It lies only about 150 km from Florida (USA) and has faced US sanctions for decades."
+   }
+  },
+  "diazcanel": {
+   "t": "persona",
+   "n": "Miguel Díaz-Canel",
+   "x": "Presidente de Cuba desde 2019 y líder del Partido Comunista cubano.",
+   "en": {
+    "n": "Miguel Díaz-Canel",
+    "x": "President of Cuba since 2019 and leader of the Cuban Communist Party."
+   }
   }
  },
- "edicion_en": "Wednesday 30 December 2026",
+ "edicion_en": "Thursday 31 December 2026",
  "destacada": {
-  "id": "arranca-campana-29n-cis-psoe-40db-pp",
-  "fecha": "2026-12-30"
+  "id": "eeuu-bombardea-la-habana-cuba-rechaza-rendirse",
+  "fecha": "2026-12-31"
  }
 }
